@@ -1,0 +1,12 @@
+*.chk
+*.npy
+*.h5
+*.json
+table.txt
+
+# Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+# Caches
+.Python/

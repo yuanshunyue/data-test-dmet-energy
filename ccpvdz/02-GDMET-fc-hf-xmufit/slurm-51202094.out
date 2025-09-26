@@ -1,0 +1,2709 @@
+sbatch: error: Batch script is empty!
+/resnick/groups/changroup/members/syuan/data/beta-eff/CCO/0GPa/test-energy/ccpvdz/GDMET-hf-xmufit
+Fri Jul  4 05:44:05 PM PDT 2025
+
+       libmamba version : 2.1.0
+          mamba version : 2.1.0
+           curl version : libcurl/8.13.0 OpenSSL/3.5.0 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.64.0
+     libarchive version : libarchive 3.7.7 zlib/1.3.1 liblzma/5.6.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.6
+       envs directories : /central/groups/changroup/scratch/syuan/miniconda3/envs
+          package cache : /central/groups/changroup/scratch/syuan/miniconda3/pkgs
+                          /central/home/syuan/.mamba/pkgs
+            environment : fftisdf (active)
+           env location : /central/groups/changroup/scratch/syuan/miniconda3/envs/fftisdf
+      user config files : /home/syuan/.mambarc
+ populated config files : /home/syuan/.condarc
+                          /central/groups/changroup/scratch/syuan/miniconda3/.condarc
+       virtual packages : __unix=0=0
+                          __linux=5.14.0=0
+                          __glibc=2.34=0
+                          __archspec=1=x86_64_v4
+               channels : https://repo.anaconda.com/pkgs/main/linux-64
+                          https://repo.anaconda.com/pkgs/main/noarch
+                          https://repo.anaconda.com/pkgs/r/linux-64
+                          https://repo.anaconda.com/pkgs/r/noarch
+                          https://conda.anaconda.org/conda-forge/linux-64
+                          https://conda.anaconda.org/conda-forge/noarch
+                          https://repo.anaconda.com/pkgs/main/linux-64
+                          https://repo.anaconda.com/pkgs/main/noarch
+                          https://repo.anaconda.com/pkgs/r/linux-64
+                          https://repo.anaconda.com/pkgs/r/noarch
+       base environment : /central/groups/changroup/scratch/syuan/miniconda3
+               platform : linux-64
+List of packages in environment: "/central/groups/changroup/scratch/syuan/miniconda3/envs/fftisdf"
+
+  Name                       Version       Build                    Channel    
+─────────────────────────────────────────────────────────────────────────────────
+  _libgcc_mutex              0.1           main                     pkgs/main  
+  _openmp_mutex              5.1           1_gnu                    pkgs/main  
+  alsa-lib                   1.2.13        hb9d3cd8_0               conda-forge
+  binutils                   2.43          h4852527_4               conda-forge
+  binutils_impl_linux-64     2.43          h4bf12b8_4               conda-forge
+  binutils_linux-64          2.43          h4852527_4               conda-forge
+  blas                       1.0           openblas                 pkgs/main  
+  block2-mpi                 0.5.4rc4      pypi_0                   pypi       
+  brotli                     1.1.0         hb9d3cd8_2               conda-forge
+  brotli-bin                 1.1.0         hb9d3cd8_2               conda-forge
+  bzip2                      1.0.8         h5eee18b_6               pkgs/main  
+  c-ares                     1.34.5        hb9d3cd8_0               conda-forge
+  c-compiler                 1.9.0         h2b85faf_0               conda-forge
+  ca-certificates            2025.2.25     h06a4308_0               pkgs/main  
+  cached-property            1.5.2         hd8ed1ab_1               conda-forge
+  cached_property            1.5.2         pyha770c72_1             conda-forge
+  cairo                      1.18.4        h3394656_0               conda-forge
+  cmake                      4.0.1         h74e3db0_0               conda-forge
+  compilers                  1.9.0         ha770c72_0               conda-forge
+  contourpy                  1.3.1         py310h3788b33_0          conda-forge
+  cxx-compiler               1.9.0         h1a2810e_0               conda-forge
+  cycler                     0.12.1        pyhd8ed1ab_1             conda-forge
+  cyrus-sasl                 2.1.27        h54b06d7_7               conda-forge
+  dbus                       1.13.6        h5008d03_3               conda-forge
+  double-conversion          3.3.1         h5888daf_0               conda-forge
+  expat                      2.7.0         h5888daf_0               conda-forge
+  font-ttf-dejavu-sans-mono  2.37          hab24e00_0               conda-forge
+  font-ttf-inconsolata       3.000         h77eed37_0               conda-forge
+  font-ttf-source-code-pro   2.038         h77eed37_0               conda-forge
+  font-ttf-ubuntu            0.83          h77eed37_3               conda-forge
+  fontconfig                 2.15.0        h7e30c49_1               conda-forge
+  fonts-conda-ecosystem      1             0                        conda-forge
+  fonts-conda-forge          1             0                        conda-forge
+  fonttools                  4.57.0        py310h89163eb_0          conda-forge
+  fortran-compiler           1.9.0         h36df796_0               conda-forge
+  freetype                   2.13.3        h48d6fc4_0               conda-forge
+  gcc                        13.3.0        h9576a4e_2               conda-forge
+  gcc_impl_linux-64          13.3.0        h1e990d8_2               conda-forge
+  gcc_linux-64               13.3.0        hc28eda2_8               conda-forge
+  gfortran                   13.3.0        h9576a4e_2               conda-forge
+  gfortran_impl_linux-64     13.3.0        h84c1745_2               conda-forge
+  gfortran_linux-64          13.3.0        hb919d3a_8               conda-forge
+  graphite2                  1.3.13        h59595ed_1003            conda-forge
+  gxx                        13.3.0        h9576a4e_2               conda-forge
+  gxx_impl_linux-64          13.3.0        hae580e1_2               conda-forge
+  gxx_linux-64               13.3.0        h6834431_8               conda-forge
+  h5py                       3.13.0        nompi_py310h60e0fe6_100  conda-forge
+  harfbuzz                   11.0.0        h76408a6_0               conda-forge
+  hdf5                       1.14.3        nompi_h2d575fe_109       conda-forge
+  icu                        75.1          he02047a_0               conda-forge
+  jax                        0.6.0         pypi_0                   pypi       
+  kernel-headers_linux-64    3.10.0        he073ed8_18              conda-forge
+  keyutils                   1.6.1         h166bdaf_0               conda-forge
+  kiwisolver                 1.4.7         py310h3788b33_0          conda-forge
+  krb5                       1.21.3        h659f571_0               conda-forge
+  lcms2                      2.17          h717163a_0               conda-forge
+  ld_impl_linux-64           2.43          h712a8e2_4               conda-forge
+  lerc                       4.0.0         h27087fc_0               conda-forge
+  libaec                     1.1.3         h59595ed_0               conda-forge
+  libbrotlicommon            1.1.0         hb9d3cd8_2               conda-forge
+  libbrotlidec               1.1.0         hb9d3cd8_2               conda-forge
+  libbrotlienc               1.1.0         hb9d3cd8_2               conda-forge
+  libclang-cpp20.1           20.1.2        default_hb5137d0_0       conda-forge
+  libclang13                 20.1.2        default_h9c6a7e4_0       conda-forge
+  libcups                    2.3.3         h4637d8d_4               conda-forge
+  libcurl                    8.13.0        h332b0f4_0               conda-forge
+  libdeflate                 1.23          h4ddbbb0_0               conda-forge
+  libdrm                     2.4.124       hb9d3cd8_0               conda-forge
+  libedit                    3.1.20250104  pl5321h7949ede_0         conda-forge
+  libegl                     1.7.0         ha4b6fd6_2               conda-forge
+  libev                      4.33          hd590300_2               conda-forge
+  libexpat                   2.7.0         h5888daf_0               conda-forge
+  libffi                     3.4.4         h6a678d5_1               pkgs/main  
+  libgcc                     14.2.0        h767d61c_2               conda-forge
+  libgcc-devel_linux-64      13.3.0        hc03c837_102             conda-forge
+  libgcc-ng                  14.2.0        h69a702a_2               conda-forge
+  libgfortran                14.2.0        h69a702a_2               conda-forge
+  libgfortran-ng             14.2.0        h69a702a_2               conda-forge
+  libgfortran5               14.2.0        hf1ad2bd_2               conda-forge
+  libgl                      1.7.0         ha4b6fd6_2               conda-forge
+  libglib                    2.84.0        h2ff4ddf_0               conda-forge
+  libglvnd                   1.7.0         ha4b6fd6_2               conda-forge
+  libglx                     1.7.0         ha4b6fd6_2               conda-forge
+  libgomp                    14.2.0        h767d61c_2               conda-forge
+  libiconv                   1.18          h4ce23a2_1               conda-forge
+  libjpeg-turbo              3.0.0         hd590300_1               conda-forge
+  libllvm20                  20.1.2        ha7bfdaf_0               conda-forge
+  liblzma                    5.8.1         hb9d3cd8_0               conda-forge
+  libnghttp2                 1.64.0        h161d5f1_0               conda-forge
+  libnsl                     2.0.1         hd590300_0               conda-forge
+  libntlm                    1.8           hb9d3cd8_0               conda-forge
+  libopenblas                0.3.21        h043d6bf_0               pkgs/main  
+  libopengl                  1.7.0         ha4b6fd6_2               conda-forge
+  libpciaccess               0.18          hd590300_0               conda-forge
+  libpng                     1.6.47        h943b412_0               conda-forge
+  libpq                      17.4          h27ae623_1               conda-forge
+  libsanitizer               13.3.0        he8ea267_2               conda-forge
+  libsqlite                  3.49.1        hee588c1_2               conda-forge
+  libssh2                    1.11.1        hf672d98_0               conda-forge
+  libstdcxx                  14.2.0        h8f9b012_2               conda-forge
+  libstdcxx-devel_linux-64   13.3.0        hc03c837_102             conda-forge
+  libstdcxx-ng               14.2.0        h4852527_2               conda-forge
+  libtiff                    4.7.0         hd9ff511_3               conda-forge
+  libuuid                    2.38.1        h0b41bf4_0               conda-forge
+  libuv                      1.50.0        hb9d3cd8_0               conda-forge
+  libwebp-base               1.5.0         h851e524_0               conda-forge
+  libxcb                     1.17.0        h8a09558_0               conda-forge
+  libxcrypt                  4.4.36        hd590300_1               conda-forge
+  libxkbcommon               1.8.1         hc4a0caf_0               conda-forge
+  libxml2                    2.13.7        h4bc477f_1               conda-forge
+  libxslt                    1.1.39        h76b75d6_0               conda-forge
+  libzlib                    1.3.1         hb9d3cd8_2               conda-forge
+  line_profiler              4.2.0         pypi_0                   pypi       
+  matplotlib                 3.10.1        py310hff52083_0          conda-forge
+  matplotlib-base            3.10.1        py310h68603db_0          conda-forge
+  mpi4py                     4.0.3         pypi_0                   pypi       
+  munkres                    1.1.4         pyh9f0ad1d_0             conda-forge
+  mysql-common               9.0.1         h266115a_6               conda-forge
+  mysql-libs                 9.0.1         he0572af_6               conda-forge
+  ncurses                    6.5           h2d0b736_3               conda-forge
+  numpy                      2.2.4         py310h210a465_0          pkgs/main  
+  numpy-base                 2.2.4         py310h80f3631_0          pkgs/main  
+  openjpeg                   2.5.3         h5fbd93e_0               conda-forge
+  openldap                   2.6.9         he970967_0               conda-forge
+  openssl                    3.5.0         h7b32b05_0               conda-forge
+  packaging                  24.2          pyhd8ed1ab_2             conda-forge
+  pandas                     2.2.3         py310h5eaa309_1          conda-forge
+  pcre2                      10.44         hba22ea6_2               conda-forge
+  pillow                     11.1.0        py310h7e6dc6c_0          conda-forge
+  pip                        25.0          py310h06a4308_0          pkgs/main  
+  pixman                     0.44.2        h29eaf8c_0               conda-forge
+  pthread-stubs              0.4           hb9d3cd8_1002            conda-forge
+  pyparsing                  3.2.3         pyhd8ed1ab_1             conda-forge
+  pyscf                      2.9.0         pypi_0                   pypi       
+  pyside6                    6.9.0         py310hfd10a26_0          conda-forge
+  pytest                     8.3.5         pypi_0                   pypi       
+  python                     3.10.17       hd6af730_0_cpython       conda-forge
+  python-dateutil            2.9.0.post0   pyhff2d567_1             conda-forge
+  python-tzdata              2025.2        pyhd8ed1ab_0             conda-forge
+  python_abi                 3.10          6_cp310                  conda-forge
+  pytz                       2024.1        pyhd8ed1ab_0             conda-forge
+  qhull                      2020.2        h434a139_5               conda-forge
+  qt6-main                   6.9.0         h6441bc3_0               conda-forge
+  readline                   8.2           h5eee18b_0               pkgs/main  
+  requests                   2.32.4        pypi_0                   pypi       
+  rhash                      1.4.5         hb9d3cd8_0               conda-forge
+  scipy                      1.15.2        py310h210a465_1          pkgs/main  
+  setuptools                 72.1.0        py310h06a4308_0          pkgs/main  
+  six                        1.17.0        pyhd8ed1ab_0             conda-forge
+  sqlite                     3.49.1        h9eae976_2               conda-forge
+  sysroot_linux-64           2.17          h0157908_18              conda-forge
+  tabulate                   0.9.0         pypi_0                   pypi       
+  tk                         8.6.13        noxft_h4845f30_101       conda-forge
+  tornado                    6.4.2         py310ha75aee5_0          conda-forge
+  tzdata                     2025a         h04d1e81_0               pkgs/main  
+  unicodedata2               16.0.0        py310ha75aee5_0          conda-forge
+  wayland                    1.23.1        h3e06ad9_0               conda-forge
+  wheel                      0.45.1        py310h06a4308_0          pkgs/main  
+  xcb-util                   0.4.1         hb711507_2               conda-forge
+  xcb-util-cursor            0.1.5         hb9d3cd8_0               conda-forge
+  xcb-util-image             0.4.0         hb711507_2               conda-forge
+  xcb-util-keysyms           0.4.1         hb711507_0               conda-forge
+  xcb-util-renderutil        0.3.10        hb711507_0               conda-forge
+  xcb-util-wm                0.4.2         hb711507_0               conda-forge
+  xkeyboard-config           2.43          hb9d3cd8_0               conda-forge
+  xorg-libice                1.1.2         hb9d3cd8_0               conda-forge
+  xorg-libsm                 1.2.6         he73a12e_0               conda-forge
+  xorg-libx11                1.8.12        h4f16b4b_0               conda-forge
+  xorg-libxau                1.0.12        hb9d3cd8_0               conda-forge
+  xorg-libxcomposite         0.4.6         hb9d3cd8_2               conda-forge
+  xorg-libxcursor            1.2.3         hb9d3cd8_0               conda-forge
+  xorg-libxdamage            1.1.6         hb9d3cd8_0               conda-forge
+  xorg-libxdmcp              1.1.5         hb9d3cd8_0               conda-forge
+  xorg-libxext               1.3.6         hb9d3cd8_0               conda-forge
+  xorg-libxfixes             6.0.1         hb9d3cd8_0               conda-forge
+  xorg-libxi                 1.8.2         hb9d3cd8_0               conda-forge
+  xorg-libxrandr             1.5.4         hb9d3cd8_0               conda-forge
+  xorg-libxrender            0.9.12        hb9d3cd8_0               conda-forge
+  xorg-libxtst               1.2.5         hb9d3cd8_3               conda-forge
+  xorg-libxxf86vm            1.1.6         hb9d3cd8_0               conda-forge
+  xz                         5.6.4         h5eee18b_1               pkgs/main  
+  zlib                       1.3.1         hb9d3cd8_2               conda-forge
+  zstd                       1.5.7         hb8e6e7a_2               conda-forge
+PYTHONPATH: /central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/libdmet2-20250207
+WARNING!
+  Very diffused basis functions are found in the basis set. They may lead to severe
+  linear dependence and numerical instability.  You can set  cell.exp_to_discard=0.1
+  to remove the diffused Gaussians whose exponents are less than 0.1.
+
+#INFO: **** input file is /resnick/groups/changroup/members/syuan/data/beta-eff/CCO/0GPa/test-energy/ccpvdz/GDMET-hf-xmufit/CCO-GDMET.py ****
+#!/usr/bin/env python
+
+"""
+CCO using SC cell. UDMET. 
+"""
+
+use_mpi = False
+if use_mpi:
+    from mpi4pyscf.tools import mpi
+import os, sys
+import time
+import numpy as np
+from pyscf.pbc import gto, scf, df, dft, cc
+from pyscf import lib
+from pyscf.pbc.lib import chkfile
+
+from libdmet.system import lattice
+from libdmet.utils.misc import mdot, max_abs, search_idx1d
+from libdmet.utils.iotools import read_poscar
+import libdmet.utils.logger as log
+from libdmet.basis import trans_1e
+
+from libdmet.lo import iao, make_lo, lowdin
+from libdmet.lo.lowdin import check_orthogonal, check_orthonormal, check_span_same_space
+from libdmet.mean_field import pbc_helper as pbc_hp
+from libdmet.mean_field import mfd, vcor
+from libdmet.solver import scf_solver, cc_solver
+from libdmet.dmet import rdmet, udmet, gdmet
+
+np.set_printoptions(4, linewidth=1000, suppress=True)
+log.verbose = "DEBUG1"
+lib.logger.TIMER_LEVEL = 5
+
+start = time.time()
+
+cell = read_poscar(fname="./CCO-2x2-frac.vasp")
+cell.basis = {'Cu1':'cc-pvdz.dat', 'Cu2': 'cc-pvdz.dat', 'O1': 'cc-pvdz.dat',
+              'Ca':'cc-pvdz.dat'}
+cell.pseudo = {'Cu1': 'gth-pbe-q19', 'Cu2': 'gth-pbe-q19', 'O1': 'gth-pbe',
+               'Ca': 'gth-pbe'}
+
+cell.spin = 0
+cell.verbose = 5
+cell.max_memory = 400000
+cell.precision = 1e-14
+cell.build()
+
+kmesh = [2, 2, 2]
+nkpts = np.prod(kmesh)
+ncell = 1
+
+# half-filling 
+x_dop = 0.0
+nelec_dop = np.round(x_dop * 4 * ncell * nkpts).astype(int)
+if nelec_dop > 0:
+    nelec_dop = nelec_dop // 2 * 2
+else:
+    nelec_dop = (nelec_dop + 1) // 2 * 2
+
+doping = nelec_dop / (nkpts * 4 * ncell)
+nelec0 = int(cell.nelectron)
+cell.nelectron = (nelec0 * nkpts - nelec_dop) / nkpts
+
+cell.space_group_symmetry = True
+cell.symmorphic = True
+cell.build(dump_input=False)
+
+print ("doping:             ", doping)
+print ("doping nelec:       ", nelec_dop)
+print ("total electrons:    ", cell.tot_electrons(nkpts))
+print ("nelec per cell:     ", cell.nelectron)
+print ("total spin:         ", cell.spin)
+print ("atom charges:       ", cell.atom_charges())
+print ("atom charges total: ", cell.atom_charges().sum())
+
+# kpts_symm = cell.make_kpts(kmesh, with_gamma_point=True, wrap_around=True, 
+#                            space_group_symmetry=True, time_reversal_symmetry=True)
+
+Lat = lattice.Lattice(cell, kmesh)
+kpts = Lat.kpts
+nao = Lat.nao
+nkpts = Lat.nkpts
+
+gdf_fname = '/central/groups/changroup/scratch/syuan/cuprate_doping/pressure/CCO/gth-cc_new_2/ab_0.000/gdf_ints_CCO_222.h5'
+gdf = df.GDF(cell, kpts)
+gdf._cderi_to_save = gdf_fname
+gdf.use_mpi = use_mpi
+
+# kmf = scf.KUKS(cell, kpts_symm, exxdiv=None).density_fit()
+# kmf.grids.level = 5
+# kmf.xc = "pbe0"
+kmf = scf.KUHF(cell, kpts, exxdiv=None).density_fit()
+kmf.init_guess_breaksym = False
+# from pyscf.data.nist import HARTREE2EV
+# sigma = 0.2 / HARTREE2EV
+# beta = 1000.0
+# kmf = pbc_hp.smearing_(kmf, sigma=sigma, method="fermi", tol=1e-12)
+kmf.with_df = gdf
+kmf.with_df._cderi = gdf_fname
+kmf.conv_tol = 1e-8
+chk_fname = './CCO_UHF.chk'
+kmf.chkfile = chk_fname
+kmf.diis_space = 15
+kmf.max_cycle = 50
+kmf.init_guess_breaksym = False
+
+# kmf_no_symm = pbc_hp.kmf_symm_(kmf)
+# dm0 = kmf_no_symm.get_init_guess(key='atom')
+# dm0 = dm0[kpts_symm.ibz2bz]
+# print("dm0.shape", dm0.shape)
+
+# kmf.kernel(dm0=dm0)
+# kmf = pbc_hp.kmf_symm_(kmf)
+# np.save("ovlp_mf.npy", kmf.get_ovlp())
+# np.save("hcore_mf.npy", kmf.get_hcore())
+# assert False
+
+###########################################################################
+scf_path = "../scf/"
+data = chkfile.load(scf_path + "/CCO_UHF.chk", "scf")
+kmf.__dict__.update(data)
+
+kmf = pbc_hp.kmf_symm_(kmf)
+
+kmf = Lat.symmetrize_kmf(kmf)
+ovlp = Lat.symmetrize_lo(np.load(scf_path+"./ovlp.npy"))
+hcore = Lat.symmetrize_lo(np.load(scf_path+"./hcore.npy"))
+rdm1 = np.asarray(kmf.make_rdm1())
+rdm1 = Lat.symmetrize_lo(rdm1)
+
+print("rdm1.shape", rdm1.shape) # (2, 32, 308, 308)
+
+kmf.get_hcore = lambda *args: hcore
+kmf.get_ovlp = lambda *args: ovlp
+
+mo_coeff = np.asarray(kmf.mo_coeff)
+mo_occ = np.asarray(kmf.mo_occ)
+
+# ***********************
+# Construct IAO
+# ***********************
+minao = 'ccpvdz-atom-iao.dat'
+basis_core = "ccpvdz-atom-iao-core.dat"
+basis_val = "ccpvdz-atom-iao-val.dat"
+
+pmol = iao.reference_mol(cell, minao=minao)
+pmol_core, pmol_val = iao.build_pmol_core_val(pmol, basis_core, basis_val)
+
+C_ao_iao, idx_core, idx_val, idx_virt = \
+        make_lo.get_iao(kmf, minao=minao,
+                        pmol_core=pmol_core, pmol_val=pmol_val,
+                        tol=1e-9, full_return=True)
+
+ncore = len(idx_core)
+nval = len(idx_val)
+nvirt = len(idx_virt)
+print ("ncore: ", ncore) # 40
+print ("nval: ", nval) # 64
+print ("nvirt: ", nvirt) # 204
+print ("C_ao_iao shape: ", C_ao_iao.shape)
+
+# Prepare  and save integrals
+kmf.verbose = 6
+(gkmf, E0, hcore_hf_add,
+    ghcore_xcore, govlp, grdm1_core, grdm1_xcore,
+    gvj_xcore, gvk_xcore, gvxc_ao, exc,
+    C_ao_lo_xcore, idx_val_xcore, idx_virt_xcore, labels_xcore,
+    nelec_xcore, mu) = \
+    gdmet.prepare_integral(kmf, C_ao_iao, idx_core, idx_val, idx_virt) # , beta=beta)
+
+# ***********************
+# Prepare the indices of fitting orbitals
+# ***********************
+print("idx_val_xcore", idx_val_xcore)
+print("idx_virt_xcore", idx_virt_xcore)
+idx_spec_val = iao.get_idx_each(cell, labels=labels_xcore[idx_val_xcore], kind='atom')
+Cu_idx_val = list(idx_spec_val["Cu1"]) + list(idx_spec_val["Cu2"])
+O1_idx_val = idx_spec_val["O1"]
+Cu_O1_idx_val = idx_val_xcore[:len(Cu_idx_val) + len(O1_idx_val)]
+ion_idx_val = idx_val_xcore[len(Cu_idx_val) + len(O1_idx_val):]
+
+idx_spec_virt = iao.get_idx_each(cell, labels=labels_xcore[idx_virt_xcore], kind='atom')
+Cu_idx_virt = list(idx_spec_virt["Cu1"]) + list(idx_spec_virt["Cu2"])
+O1_idx_virt = idx_spec_virt["O1"]
+# Cu_O1_idx_virt = idx_virt_xcore[:len(Cu_idx_virt) + len(O1_idx_virt)]
+ion_idx_virt = idx_virt_xcore[len(Cu_idx_virt) + len(O1_idx_virt):]
+
+# freeze virtual orbitals to be consistent with GDMET
+frozen = ["Cu1 4f", "Cu2 4f",
+          "O1 3d", "O2 3d"]
+Cu_O1_idx_virt = []
+idx_spec = iao.get_idx_each(cell, labels=labels_xcore, kind='atom')
+Cu_idx = list(idx_spec["Cu1"]) + list(idx_spec["Cu2"])
+O1_idx = idx_spec["O1"]
+Cu_O1_idx = np.append(Cu_idx, O1_idx)
+count = 0
+for idx in Cu_O1_idx:
+    if not idx in Cu_O1_idx_val:
+        fr = np.any([lab in labels_xcore[idx] for lab in frozen])
+        if fr:
+            count += 1
+            pass
+        else:
+            Cu_O1_idx_virt.append(idx)
+print ("count frozen virtual orbitals: ", count) # 68
+
+# vcor only fit t_band
+idx_all = iao.get_idx_each(cell, labels=labels_xcore, kind='all')
+idx_x = iao.get_idx_each(cell, labels=labels_xcore, kind='atom nlm')
+Cu_3band = list(idx_x["Cu1 3dx2-y2"]) + list(idx_x["Cu2 3dx2-y2"])
+
+tband_idx = Cu_3band \
+          + list(idx_all["4 O1 2py   "])     + list(idx_all["5 O1 2px   "])\
+          + list(idx_all["6 O1 2py   "])     + list(idx_all["7 O1 2px   "])\
+          + list(idx_all["8 O1 2px   "])     + list(idx_all["9 O1 2py   "])\
+          + list(idx_all["10 O1 2px   "])     + list(idx_all["11 O1 2py   "])
+
+
+# ***********************
+# Separate Cu_O1 and Ca
+# ***********************
+NCORE = ncore
+NLO = nval + nvirt
+nlo = NLO
+
+cell_lo = cell.copy()
+cell_lo.nelectron = cell_lo.nelectron - NCORE * 2
+cell_lo.nao_nr = lambda *args: NLO
+cell_lo.build()
+print ("original nelectron (LO)", cell_lo.nelectron)
+
+Lat = lattice.Lattice(cell_lo, kmesh)
+Lat_ion = lattice.Lattice(cell_lo, kmesh)
+
+# SY FIXME: warning: imp_idx is beyond the first cell nlo
+Lat.build(idx_val=Cu_O1_idx_val, idx_virt=Cu_O1_idx_virt, labels=labels_xcore)
+Lat_ion.build(idx_val=ion_idx_val, idx_virt=ion_idx_virt, labels=labels_xcore)
+
+# print("Lat.imp_idx", Lat.imp_idx)
+# print("Lat_ion.imp_idx", Lat_ion.imp_idx)
+
+imp_idx_fit = tband_idx
+print("imp_idx_fit", imp_idx_fit)
+
+Cu_O1_vcor = vcor.UBVcor(nao=nlo, imp_idx=tband_idx)
+print("Cu_O1_vcor.get().shape", Cu_O1_vcor.get().shape)
+
+beta = 1000
+common_kwargs = {'restricted': False, 'ghf': True,
+                 'verbose': cell.verbose, "max_memory": cell.max_memory}
+solver = scf_solver.SCFSolver(beta=beta, tol=1e-8, **common_kwargs)
+solvers = solver
+
+
+mydmet = gdmet.GDMET(Lat, 
+                     gkmf, 
+                     solvers=solvers, 
+                     C_ao_lo=C_ao_lo_xcore, 
+                     vcor=Cu_O1_vcor, 
+                     h0=E0, hcore_hf_add=hcore_hf_add,
+                     govlp_ao=govlp, ghcore_ao=ghcore_xcore,
+                     grdm1_ao=grdm1_xcore,
+                     gvj_ao=gvj_xcore, gvk_ao=gvk_xcore,
+                     gvxc_ao=gvxc_ao,
+                     nelec=nelec_xcore,
+                     load_mu_history=True,
+                     grdm1_core_ao=grdm1_core,
+                     mu=mu
+                     )
+mydmet.beta = beta
+mydmet.verbose = 5
+mydmet.use_mpi = use_mpi
+
+mydmet.int_bath = True
+mydmet.charge_self_consistency = False
+mydmet.check_rdm1_without_diis = True
+
+mydmet.mu_fit = False
+mydmet.nelec_embs_given = 'val'
+# mydmet.mu_solver_args['init_step'] = 0.02
+# mydmet.mu_solver_args['max_step'] = 1.0
+# mydmet.mu_solver_args['tol'] = 1e-3
+# mydmet.mu_solver_args['nquad_max'] = 2
+
+# fit
+mydmet.fit_vcor_dual = True
+mydmet.imp_idx = imp_idx_fit
+mydmet.imp_fit = True
+mydmet.fit_method = "BFGS"
+mydmet.ytol = 1e-1
+mydmet.gtol = 1e-1
+mydmet.fit_max_cycle = 300
+mydmet.fit_kwargs = {"max_stepsize": 0.001}
+mydmet.fit_kwargs["bogo_only"] = False
+mydmet.fit_kwargs["test_grad"] = True
+mydmet.fit_kwargs["full_param"] = True
+mydmet.fit_kwargs['fit_nelec_from_rdm1'] = False # SY NOTE: for dual fit
+
+mydmet.find_eff_beta = False
+
+# mydmet.calc_e_tot = False
+mydmet.max_cycle = 1
+mydmet.tol_energy = 1e-5
+mydmet.tol_rdm1 = 1e-4
+
+mydmet.dump_flags()
+
+mydmet.kernel()
+mydmet._finalize()
+
+print("\nE (DMET): %s \n" % (mydmet.e_tot))#INFO: ******************** input file end ********************
+
+
+System: uname_result(system='Linux', node='hpc-81-37.cm.cluster', release='5.14.0-427.13.1.el9_4.x86_64', version='#1 SMP PREEMPT_DYNAMIC Wed Apr 10 10:29:16 EDT 2024', machine='x86_64')  Threads 16
+Python 3.10.17 | packaged by conda-forge | (main, Apr 10 2025, 22:19:12) [GCC 13.3.0]
+numpy 2.2.4  scipy 1.15.2  h5py 3.13.0
+Date: Fri Jul  4 17:44:19 2025
+PySCF version 2.9.0
+PySCF path  /central/groups/changroup/scratch/syuan/miniconda3/envs/fftisdf/lib/python3.10/site-packages/pyscf
+
+[ENV] PYSCF_EXT_PATH /central/groups/changroup/members/syuan/pyscf-forge
+[CONFIG] conf_file None
+[INPUT] verbose = 5
+[INPUT] max_memory = 400000 
+[INPUT] num. atoms = 16
+[INPUT] num. electrons = 164
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = A
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 Cu1    1.927800000000   1.927800000000   1.590250000000 AA    3.643014022937   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT]  2 Cu1    5.783400000000   5.783400000000   1.590250000000 AA   10.929042068810  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT]  3 Cu2    1.927800000000   5.783400000000   1.590250000000 AA    3.643014022937  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT]  4 Cu2    5.783400000000   1.927800000000   1.590250000000 AA   10.929042068810   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT]  5 O1     1.927800000000   3.855600000000   1.590250000000 AA    3.643014022937   7.286028045873   3.005136969590 Bohr   0.0
+[INPUT]  6 O1     3.855600000000   5.783400000000   1.590250000000 AA    7.286028045873  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT]  7 O1     5.783400000000   3.855600000000   1.590250000000 AA   10.929042068810   7.286028045873   3.005136969590 Bohr   0.0
+[INPUT]  8 O1     3.855600000000   1.927800000000   1.590250000000 AA    7.286028045873   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT]  9 O1     0.000000000000   1.927800000000   1.590250000000 AA    0.000000000000   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT] 10 O1     1.927800000000   7.711200000000   1.590250000000 AA    3.643014022937  14.572056091746   3.005136969590 Bohr   0.0
+[INPUT] 11 O1     7.711200000000   5.783400000000   1.590250000000 AA   14.572056091746  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT] 12 O1     5.783400000000   0.000000000000   1.590250000000 AA   10.929042068810   0.000000000000   3.005136969590 Bohr   0.0
+[INPUT] 13 Ca     0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT] 14 Ca     3.855600000000   3.855600000000   0.000000000000 AA    7.286028045873   7.286028045873   0.000000000000 Bohr   0.0
+[INPUT] 15 Ca     7.711200000000   3.855600000000   0.000000000000 AA   14.572056091746   7.286028045873   0.000000000000 Bohr   0.0
+[INPUT] 16 Ca     3.855600000000   7.711200000000   0.000000000000 AA    7.286028045873  14.572056091746   0.000000000000 Bohr   0.0
+[INPUT] ---------------- BASIS SET ---------------- 
+[INPUT] l, kappa, [nprim/nctr], expnt,             c_1 c_2 ...
+[INPUT] Cu1
+[INPUT] 0    0    [4    /2   ]  9.083669          -0.3622183 0.1093857
+                                2.375895          0.7613242 -0.1645715
+                                0.936687          0.5169596 0.03951353
+                                0.116029          -0.08984813 -0.6615456
+[INPUT] 0    0    [1    /1   ]  0.041075             1
+[INPUT] 1    0    [5    /2   ]  11.566615         -0.1354626 0.02324231
+                                4.918638          0.4749338 -0.075312
+                                2.290556          0.709813 -0.02250031
+                                1.043427          0.4923407 -0.1498897
+                                0.429044          0.09926123 0.1645767
+[INPUT] 1    0    [1    /1   ]  0.13904              1
+[INPUT] 2    0    [3    /1   ]  8.082843          -0.3663286
+                                3.149999          -0.5868172
+                                1.067441          -0.6124219
+[INPUT] 2    0    [1    /1   ]  0.308911             1
+[INPUT] 3    0    [2    /1   ]  4.078302          -0.4962922
+                                1.072255          -0.8681555
+[INPUT] Cu2
+[INPUT] 0    0    [4    /2   ]  9.083669          -0.3622183 0.1093857
+                                2.375895          0.7613242 -0.1645715
+                                0.936687          0.5169596 0.03951353
+                                0.116029          -0.08984813 -0.6615456
+[INPUT] 0    0    [1    /1   ]  0.041075             1
+[INPUT] 1    0    [5    /2   ]  11.566615         -0.1354626 0.02324231
+                                4.918638          0.4749338 -0.075312
+                                2.290556          0.709813 -0.02250031
+                                1.043427          0.4923407 -0.1498897
+                                0.429044          0.09926123 0.1645767
+[INPUT] 1    0    [1    /1   ]  0.13904              1
+[INPUT] 2    0    [3    /1   ]  8.082843          -0.3663286
+                                3.149999          -0.5868172
+                                1.067441          -0.6124219
+[INPUT] 2    0    [1    /1   ]  0.308911             1
+[INPUT] 3    0    [2    /1   ]  4.078302          -0.4962922
+                                1.072255          -0.8681555
+[INPUT] O1
+[INPUT] 0    0    [5    /1   ]  14.482841         -0.03658934
+                                6.284704          -0.1303224
+                                1.164884          0.3769821
+                                0.468441          0.5431582
+                                0.184961          0.208414
+[INPUT] 0    0    [1    /1   ]  0.221262             1
+[INPUT] 1    0    [5    /1   ]  10.213949         0.06086918
+                                3.622324          0.1870524
+                                1.299051          0.3714779
+                                0.463791          0.4256889
+                                0.157848          0.208873
+[INPUT] 1    0    [1    /1   ]  0.27467              1
+[INPUT] 2    0    [1    /1   ]  1.200187             1
+[INPUT] Ca
+[INPUT] 0    0    [4    /2   ]  7.213557          -0.04811677 0.06509227
+                                3.953199          0.2795449 -0.3375291
+                                0.887945          -0.5055939 0.5085903
+                                0.381928          -0.4403097 0.318967
+[INPUT] 0    0    [1    /1   ]  0.044801             1
+[INPUT] 1    0    [4    /2   ]  5.522531          0.06327636 0.004842917
+                                1.446307          -0.5437431 -0.003188125
+                                0.605733          -0.788295 -0.06033881
+                                0.239083          -0.280026 0.09655471
+[INPUT] 1    0    [1    /1   ]  0.062765             1
+[INPUT] 2    0    [4    /1   ]  3.010924          0.04928622
+                                1.064269          0.1087188
+                                0.31668           0.210131
+                                0.175804          -0.03737671
+[INPUT] 2    0    [1    /1   ]  0.073715             1
+
+Ewald components = 96.2242724605132, -724.295164592826, 10.9783441854392
+nuclear repulsion = -617.092547946874
+number of shells = 92
+number of NR pGTOs = 640
+number of NR cGTOs = 308
+basis = {'Cu1': 'cc-pvdz.dat', 'Cu2': 'cc-pvdz.dat', 'O1': 'cc-pvdz.dat', 'Ca': 'cc-pvdz.dat'}
+ecp = {}
+CPU time:         3.33
+lattice vectors  a1 [14.572056092, 0.000000000, 0.000000000]
+                 a2 [0.000000000, 14.572056092, 0.000000000]
+                 a3 [0.000000000, 0.000000000, 6.010273939]
+dimension = 3
+low_dim_ft_type = None
+Cell volume = 1276.25
+rcut = 42.793069493205984 (nimgs = [3 3 8])
+lattice sum = 1161 cells
+precision = 1e-14
+pseudo = {'Cu1': 'gth-pbe-q19', 'Cu2': 'gth-pbe-q19', 'O1': 'gth-pbe', 'Ca': 'gth-pbe'}
+ke_cutoff = 1850.6697527313756
+    = [285 285 119] mesh (9665775 PWs)
+WARNING!
+  Very diffused basis functions are found in the basis set. They may lead to severe
+  linear dependence and numerical instability.  You can set  cell.exp_to_discard=0.1
+  to remove the diffused Gaussians whose exponents are less than 0.1.
+
+doping:              0.0
+doping nelec:        0
+total electrons:     1312
+nelec per cell:      164.0
+total spin:          0
+atom charges:        [19 19 19 19  6  6  6  6  6  6  6  6 10 10 10 10]
+atom charges total:  164
+-----------------------------------------------------------
+Impose the reality and time reversal symm of orbitals.
+Maximal difference between k and -k orbitals: 0.00e+00
+Imaginary part of orbitals: 0.00e+00
+-----------------------------------------------------------
+-----------------------------------------------------------
+Impose the reality and time reversal symm of orbitals.
+Maximal difference between k and -k orbitals: 0.00e+00
+Imaginary part of orbitals: 0.00e+00
+-----------------------------------------------------------
+-----------------------------------------------------------
+Impose the reality and time reversal symm of orbitals.
+Maximal difference between k and -k orbitals: 0.00e+00
+Imaginary part of orbitals: 0.00e+00
+-----------------------------------------------------------
+rdm1.shape (2, 8, 308, 308)
+
+Use customized pmol_core and pmol_val...
+------------------------------------------------------------------------------------------------------------------------
+IAO info   ncore                  40       nval                   64       nvirt                  204      nao  308  
+------------------------------------------------------------------------------------------------------------------------
+ element   core shell                      valence shell                   virtual shell                           
+     Cu1   3s 3p                           4s 4p 3d                        5s 5p 4d 4f                             
+     Cu2   3s 3p                           4s 4p 3d                        5s 5p 4d 4f                             
+      O1   2s                              2p                              3s 3p 3d                                
+      Ca   3s 3p                           4s                              5s 4p 5p 3d 4d                          
+------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+IAO core
+-------------------------------------------------------------------------------
+0 Cu1 3s    
+0 Cu1 3px   
+0 Cu1 3py   
+0 Cu1 3pz   
+1 Cu1 3s    
+1 Cu1 3px   
+1 Cu1 3py   
+1 Cu1 3pz   
+2 Cu2 3s    
+2 Cu2 3px   
+2 Cu2 3py   
+2 Cu2 3pz   
+3 Cu2 3s    
+3 Cu2 3px   
+3 Cu2 3py   
+3 Cu2 3pz   
+4 O1 2s    
+5 O1 2s    
+6 O1 2s    
+7 O1 2s    
+8 O1 2s    
+9 O1 2s    
+10 O1 2s    
+11 O1 2s    
+12 Ca 3s    
+12 Ca 3px   
+12 Ca 3py   
+12 Ca 3pz   
+13 Ca 3s    
+13 Ca 3px   
+13 Ca 3py   
+13 Ca 3pz   
+14 Ca 3s    
+14 Ca 3px   
+14 Ca 3py   
+14 Ca 3pz   
+15 Ca 3s    
+15 Ca 3px   
+15 Ca 3py   
+15 Ca 3pz   
+-------------------------------------------------------------------------------
+IAO valence
+-------------------------------------------------------------------------------
+0 Cu1 4s    
+0 Cu1 4px   
+0 Cu1 4py   
+0 Cu1 4pz   
+0 Cu1 3dxy  
+0 Cu1 3dyz  
+0 Cu1 3dz^2 
+0 Cu1 3dxz  
+0 Cu1 3dx2-y2
+1 Cu1 4s    
+1 Cu1 4px   
+1 Cu1 4py   
+1 Cu1 4pz   
+1 Cu1 3dxy  
+1 Cu1 3dyz  
+1 Cu1 3dz^2 
+1 Cu1 3dxz  
+1 Cu1 3dx2-y2
+2 Cu2 4s    
+2 Cu2 4px   
+2 Cu2 4py   
+2 Cu2 4pz   
+2 Cu2 3dxy  
+2 Cu2 3dyz  
+2 Cu2 3dz^2 
+2 Cu2 3dxz  
+2 Cu2 3dx2-y2
+3 Cu2 4s    
+3 Cu2 4px   
+3 Cu2 4py   
+3 Cu2 4pz   
+3 Cu2 3dxy  
+3 Cu2 3dyz  
+3 Cu2 3dz^2 
+3 Cu2 3dxz  
+3 Cu2 3dx2-y2
+4 O1 2px   
+4 O1 2py   
+4 O1 2pz   
+5 O1 2px   
+5 O1 2py   
+5 O1 2pz   
+6 O1 2px   
+6 O1 2py   
+6 O1 2pz   
+7 O1 2px   
+7 O1 2py   
+7 O1 2pz   
+8 O1 2px   
+8 O1 2py   
+8 O1 2pz   
+9 O1 2px   
+9 O1 2py   
+9 O1 2pz   
+10 O1 2px   
+10 O1 2py   
+10 O1 2pz   
+11 O1 2px   
+11 O1 2py   
+11 O1 2pz   
+12 Ca 4s    
+13 Ca 4s    
+14 Ca 4s    
+15 Ca 4s    
+-------------------------------------------------------------------------------
+IAO virtual
+-------------------------------------------------------------------------------
+0 Cu1 5s    
+0 Cu1 5px   
+0 Cu1 5py   
+0 Cu1 5pz   
+0 Cu1 4dxy  
+0 Cu1 4dyz  
+0 Cu1 4dz^2 
+0 Cu1 4dxz  
+0 Cu1 4dx2-y2
+0 Cu1 4f-3  
+0 Cu1 4f-2  
+0 Cu1 4f-1  
+0 Cu1 4f+0  
+0 Cu1 4f+1  
+0 Cu1 4f+2  
+0 Cu1 4f+3  
+1 Cu1 5s    
+1 Cu1 5px   
+1 Cu1 5py   
+1 Cu1 5pz   
+1 Cu1 4dxy  
+1 Cu1 4dyz  
+1 Cu1 4dz^2 
+1 Cu1 4dxz  
+1 Cu1 4dx2-y2
+1 Cu1 4f-3  
+1 Cu1 4f-2  
+1 Cu1 4f-1  
+1 Cu1 4f+0  
+1 Cu1 4f+1  
+1 Cu1 4f+2  
+1 Cu1 4f+3  
+2 Cu2 5s    
+2 Cu2 5px   
+2 Cu2 5py   
+2 Cu2 5pz   
+2 Cu2 4dxy  
+2 Cu2 4dyz  
+2 Cu2 4dz^2 
+2 Cu2 4dxz  
+2 Cu2 4dx2-y2
+2 Cu2 4f-3  
+2 Cu2 4f-2  
+2 Cu2 4f-1  
+2 Cu2 4f+0  
+2 Cu2 4f+1  
+2 Cu2 4f+2  
+2 Cu2 4f+3  
+3 Cu2 5s    
+3 Cu2 5px   
+3 Cu2 5py   
+3 Cu2 5pz   
+3 Cu2 4dxy  
+3 Cu2 4dyz  
+3 Cu2 4dz^2 
+3 Cu2 4dxz  
+3 Cu2 4dx2-y2
+3 Cu2 4f-3  
+3 Cu2 4f-2  
+3 Cu2 4f-1  
+3 Cu2 4f+0  
+3 Cu2 4f+1  
+3 Cu2 4f+2  
+3 Cu2 4f+3  
+4 O1 3s    
+4 O1 3px   
+4 O1 3py   
+4 O1 3pz   
+4 O1 3dxy  
+4 O1 3dyz  
+4 O1 3dz^2 
+4 O1 3dxz  
+4 O1 3dx2-y2
+5 O1 3s    
+5 O1 3px   
+5 O1 3py   
+5 O1 3pz   
+5 O1 3dxy  
+5 O1 3dyz  
+5 O1 3dz^2 
+5 O1 3dxz  
+5 O1 3dx2-y2
+6 O1 3s    
+6 O1 3px   
+6 O1 3py   
+6 O1 3pz   
+6 O1 3dxy  
+6 O1 3dyz  
+6 O1 3dz^2 
+6 O1 3dxz  
+6 O1 3dx2-y2
+7 O1 3s    
+7 O1 3px   
+7 O1 3py   
+7 O1 3pz   
+7 O1 3dxy  
+7 O1 3dyz  
+7 O1 3dz^2 
+7 O1 3dxz  
+7 O1 3dx2-y2
+8 O1 3s    
+8 O1 3px   
+8 O1 3py   
+8 O1 3pz   
+8 O1 3dxy  
+8 O1 3dyz  
+8 O1 3dz^2 
+8 O1 3dxz  
+8 O1 3dx2-y2
+9 O1 3s    
+9 O1 3px   
+9 O1 3py   
+9 O1 3pz   
+9 O1 3dxy  
+9 O1 3dyz  
+9 O1 3dz^2 
+9 O1 3dxz  
+9 O1 3dx2-y2
+10 O1 3s    
+10 O1 3px   
+10 O1 3py   
+10 O1 3pz   
+10 O1 3dxy  
+10 O1 3dyz  
+10 O1 3dz^2 
+10 O1 3dxz  
+10 O1 3dx2-y2
+11 O1 3s    
+11 O1 3px   
+11 O1 3py   
+11 O1 3pz   
+11 O1 3dxy  
+11 O1 3dyz  
+11 O1 3dz^2 
+11 O1 3dxz  
+11 O1 3dx2-y2
+12 Ca 5s    
+12 Ca 4px   
+12 Ca 4py   
+12 Ca 4pz   
+12 Ca 5px   
+12 Ca 5py   
+12 Ca 5pz   
+12 Ca 3dxy  
+12 Ca 3dyz  
+12 Ca 3dz^2 
+12 Ca 3dxz  
+12 Ca 3dx2-y2
+12 Ca 4dxy  
+12 Ca 4dyz  
+12 Ca 4dz^2 
+12 Ca 4dxz  
+12 Ca 4dx2-y2
+13 Ca 5s    
+13 Ca 4px   
+13 Ca 4py   
+13 Ca 4pz   
+13 Ca 5px   
+13 Ca 5py   
+13 Ca 5pz   
+13 Ca 3dxy  
+13 Ca 3dyz  
+13 Ca 3dz^2 
+13 Ca 3dxz  
+13 Ca 3dx2-y2
+13 Ca 4dxy  
+13 Ca 4dyz  
+13 Ca 4dz^2 
+13 Ca 4dxz  
+13 Ca 4dx2-y2
+14 Ca 5s    
+14 Ca 4px   
+14 Ca 4py   
+14 Ca 4pz   
+14 Ca 5px   
+14 Ca 5py   
+14 Ca 5pz   
+14 Ca 3dxy  
+14 Ca 3dyz  
+14 Ca 3dz^2 
+14 Ca 3dxz  
+14 Ca 3dx2-y2
+14 Ca 4dxy  
+14 Ca 4dyz  
+14 Ca 4dz^2 
+14 Ca 4dxz  
+14 Ca 4dx2-y2
+15 Ca 5s    
+15 Ca 4px   
+15 Ca 4py   
+15 Ca 4pz   
+15 Ca 5px   
+15 Ca 5py   
+15 Ca 5pz   
+15 Ca 3dxy  
+15 Ca 3dyz  
+15 Ca 3dz^2 
+15 Ca 3dxz  
+15 Ca 3dx2-y2
+15 Ca 4dxy  
+15 Ca 4dyz  
+15 Ca 4dz^2 
+15 Ca 4dxz  
+15 Ca 4dx2-y2
+-------------------------------------------------------------------------------
+IAO core electron number: [    40.00000000,     40.00000000]  reference [40, 40]
+IAO val  electron number: [    42.00000000,     42.00000000]  reference [42, 42]
+ncore:  40
+nval:  64
+nvirt:  204
+C_ao_iao shape:  (2, 8, 308, 308)
+
+gdmet: prepare integral:
+Ewald components = 96.2242724605132, -724.295164592826, 10.9783441854392
+Overwritten attributes  nao_nr  of <class 'pyscf.pbc.gto.cell.Cell'>
+WARNING!
+  Very diffused basis functions are found in the basis set. They may lead to severe
+  linear dependence and numerical instability.  You can set  cell.exp_to_discard=0.1
+  to remove the diffused Gaussians whose exponents are less than 0.1.
+
+/central/groups/changroup/scratch/syuan/miniconda3/envs/fftisdf/lib/python3.10/site-packages/pyscf/pbc/gto/cell.py:127: UserWarning: Function cell.dumps drops attribute nao_nr because it is not JSON-serializable
+  warnings.warn(msg)
+gdmet: apply p-h transformation:
+glo, govlp
+gh1, gh0, gvxc
+load gv1, gv0, gvjk from gdmet_ph_int.h5
+gh0 = -2.416026171814643
+gv0 = 232.80552344945534
+gv1.shape = (8, 616, 616)
+gv1 = 
+[[[11.4319-0.j -4.7587+0.j  2.5708-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [-4.7587-0.j  2.7474-0.j -1.485 +0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [ 2.5708+0.j -1.485 -0.j  0.4805-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  ...
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ...  2.2079+0.j -0.    -0.j -0.    -0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.0305-0.j  0.    +0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.    -0.j  2.4341+0.j]]
+
+ [[11.4824-0.j -4.4887+0.j  0.9294-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [-4.4887-0.j  2.6423-0.j -0.6573+0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [ 0.9294+0.j -0.6573-0.j  0.1936-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  ...
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ...  2.7413+0.j -0.    -0.j -0.    -0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.5039-0.j  0.    +0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.    -0.j  1.0866+0.j]]
+
+ [[11.4319-0.j -4.7587+0.j  2.5687-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [-4.7587-0.j  2.7473-0.j -1.4839+0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [ 2.5687+0.j -1.4839-0.j  0.4566-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  ...
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ...  2.1556+0.j -0.    -0.j -0.1057-0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.0305-0.j  0.    +0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.1057+0.j  0.    -0.j  2.2089+0.j]]
+
+ ...
+
+ [[11.4824-0.j -4.4887+0.j  0.9288-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [-4.4887-0.j  2.6423-0.j -0.6557+0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [ 0.9288+0.j -0.6557-0.j  0.1839-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  ...
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ...  2.6879+0.j -0.    -0.j  0.0638+0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.5658-0.j  0.    +0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ...  0.0638-0.j  0.    -0.j  1.0096+0.j]]
+
+ [[11.4319-0.j -4.7587+0.j  2.5667-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [-4.7587-0.j  2.7473-0.j -1.4828+0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [ 2.5667+0.j -1.4828-0.j  0.4339-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  ...
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ...  2.1038+0.j -0.    -0.j -0.    -0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.0317-0.j  0.    +0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.    -0.j  1.9836+0.j]]
+
+ [[11.4824-0.j -4.4887+0.j  0.9282-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [-4.4887-0.j  2.6423-0.j -0.6541+0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  [ 0.9282+0.j -0.6541-0.j  0.1748-0.j ...  0.    +0.j  0.    +0.j  0.    +0.j]
+  ...
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ...  2.6347+0.j -0.    -0.j -0.    -0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.5645-0.j  0.    +0.j]
+  [ 0.    -0.j  0.    -0.j  0.    -0.j ... -0.    +0.j  0.    -0.j  0.9326+0.j]]]
+E0 = -393.2373737208087
+E1 = -584.0277774443321
+E2 = 56.20211713693179
+E3 = -123.06558233561749
+E_mf re (GSO): -1044.1286163638151
+E_mf re (GSO) - E_mf (ref): 1.0400071914773434e-09
+    CPU time for prepare_integral     12.77 sec, wall time      2.78 sec
+WARNING!
+  Very diffused basis functions are found in the basis set. They may lead to severe
+  linear dependence and numerical instability.  You can set  cell.exp_to_discard=0.1
+  to remove the diffused Gaussians whose exponents are less than 0.1.
+
+idx_val_xcore [  0   2   3   4   8   9  10  11  12  25  27  28  29  33  34  35  36  37  50  52  53  54  58  59  60  61  62  75  77  78  79  83  84  85  86  87 101 102 103 113 114 115 125 126 127 137 138 139 149 150 151 161 162 163 173 174 175 185 186 187 196 214 232 250]
+idx_virt_xcore [  1   5   6   7  13  14  15  16  17  18  19  20  21  22  23  24  26  30  31  32  38  39  40  41  42  43  44  45  46  47  48  49  51  55  56  57  63  64  65  66  67  68  69  70  71  72  73  74  76  80  81  82  88  89  90  91  92  93  94  95  96  97  98  99 100 104 105 106 107 108 109 110 111 112 116 117 118 119 120 121 122 123 124 128 129 130 131 132 133 134 135 136 140 141 142 143 144 145 146 147 148 152 153 154 155 156 157 158 159 160 164 165 166 167 168 169 170 171 172 176 177 178 179 180 181 182 183 184 188 189 190 191 192 193 194 195 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267]
+count frozen virtual orbitals:  68
+original nelectron (LO) 84.0
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: lattice build: ncore (0) + nval (60) + nvirt (68) != nlo (268)
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: lattice build: ncore (0) + nval (4) + nvirt (68) != nlo (268)
+
+--------------------------------------------------------------------------------
+
+imp_idx_fit [12, 37, 62, 87, 102, 113, 126, 137, 149, 162, 173, 186]
+Cu_O1_vcor.get().shape (3, 268, 268)
+loading chemical potential fitting history from mu_history.json
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: loading chemical potential fitting history fails,
+     file mu_history.json does not exists
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: nlo 268 != nimp_tot 128 ([128])
+
+--------------------------------------------------------------------------------
+
+
+@---------------------------------------------------------------------------------------------------@
+|****************************************** DMET SETTINGS ******************************************|
+@---------------------------------------------------------------------------------------------------@
+
+nkpts          =               8
+nao            =             308
+nlo            =             268
+nelec per cell =            84.0
+smearing beta  =            1000
+frac occ orbs  =            None
+h0             =      -393.23737
+tol_energy     =           1e-05
+tol_rdm1       =          0.0001
+max_cycle      =               1
+number of impurity problems =     1
+
+@-------------------------------------------------------------------------------@
+|-------------------------------- Impurity     0 -------------------------------|
+@-------------------------------------------------------------------------------@
+
+DMET lattice information:
+
+
+******** <class 'libdmet.system.lattice.Lattice'> ********
+model    = False
+kmesh    = [2, 2, 2]
+nkpts    = 8
+nao      = 268
+nao_latt = 2144
+nlo      = 268
+nlo_latt = 2144
+nimp     = 128
+imp_idx  = 0-17, 25-42, 50-67, 75-92, 100-106, 112-118, 124-130, 136-142, 148-154, 160-166, 172-178, 184-190
+---------------------------------------------------------------------------------
+nval     = 60
+val_idx  = 0, 2-4, 8-12, 25, 27-29, 33-37, 50, 52-54, 58-62, 75, 77-79, 83-87, 101-103, 113-115, 125-127, 137-139, 149-151, 161-163, 173-175, 185-187
+---------------------------------------------------------------------------------
+val idx   label          
+---------------------------------------------------------------------------------
+    0     0 Cu1 4s       
+    2     0 Cu1 4px      
+    3     0 Cu1 4py      
+    4     0 Cu1 4pz      
+    8     0 Cu1 3dxy     
+    9     0 Cu1 3dyz     
+    10    0 Cu1 3dz^2    
+    11    0 Cu1 3dxz     
+    12    0 Cu1 3dx2-y2  
+    25    1 Cu1 4s       
+    27    1 Cu1 4px      
+    28    1 Cu1 4py      
+    29    1 Cu1 4pz      
+    33    1 Cu1 3dxy     
+    34    1 Cu1 3dyz     
+    35    1 Cu1 3dz^2    
+    36    1 Cu1 3dxz     
+    37    1 Cu1 3dx2-y2  
+    50    2 Cu2 4s       
+    52    2 Cu2 4px      
+    53    2 Cu2 4py      
+    54    2 Cu2 4pz      
+    58    2 Cu2 3dxy     
+    59    2 Cu2 3dyz     
+    60    2 Cu2 3dz^2    
+    61    2 Cu2 3dxz     
+    62    2 Cu2 3dx2-y2  
+    75    3 Cu2 4s       
+    77    3 Cu2 4px      
+    78    3 Cu2 4py      
+    79    3 Cu2 4pz      
+    83    3 Cu2 3dxy     
+    84    3 Cu2 3dyz     
+    85    3 Cu2 3dz^2    
+    86    3 Cu2 3dxz     
+    87    3 Cu2 3dx2-y2  
+    101   4 O1 2px       
+    102   4 O1 2py       
+    103   4 O1 2pz       
+    113   5 O1 2px       
+    114   5 O1 2py       
+    115   5 O1 2pz       
+    125   6 O1 2px       
+    126   6 O1 2py       
+    127   6 O1 2pz       
+    137   7 O1 2px       
+    138   7 O1 2py       
+    139   7 O1 2pz       
+    149   8 O1 2px       
+    150   8 O1 2py       
+    151   8 O1 2pz       
+    161   9 O1 2px       
+    162   9 O1 2py       
+    163   9 O1 2pz       
+    173   10 O1 2px      
+    174   10 O1 2py      
+    175   10 O1 2pz      
+    185   11 O1 2px      
+    186   11 O1 2py      
+    187   11 O1 2pz      
+---------------------------------------------------------------------------------
+nvirt    = 68
+virt_idx = 1, 5-7, 13-17, 26, 30-32, 38-42, 51, 55-57, 63-67, 76, 80-82, 88-92, 100, 104-106, 112, 116-118, 124, 128-130, 136, 140-142, 148, 152-154, 160, 164-166, 172, 176-178, 184, 188-190
+---------------------------------------------------------------------------------
+virt idx   label          
+---------------------------------------------------------------------------------
+     1     0 Cu1 5s       
+     5     0 Cu1 5px      
+     6     0 Cu1 5py      
+     7     0 Cu1 5pz      
+     13    0 Cu1 4dxy     
+     14    0 Cu1 4dyz     
+     15    0 Cu1 4dz^2    
+     16    0 Cu1 4dxz     
+     17    0 Cu1 4dx2-y2  
+     26    1 Cu1 5s       
+     30    1 Cu1 5px      
+     31    1 Cu1 5py      
+     32    1 Cu1 5pz      
+     38    1 Cu1 4dxy     
+     39    1 Cu1 4dyz     
+     40    1 Cu1 4dz^2    
+     41    1 Cu1 4dxz     
+     42    1 Cu1 4dx2-y2  
+     51    2 Cu2 5s       
+     55    2 Cu2 5px      
+     56    2 Cu2 5py      
+     57    2 Cu2 5pz      
+     63    2 Cu2 4dxy     
+     64    2 Cu2 4dyz     
+     65    2 Cu2 4dz^2    
+     66    2 Cu2 4dxz     
+     67    2 Cu2 4dx2-y2  
+     76    3 Cu2 5s       
+     80    3 Cu2 5px      
+     81    3 Cu2 5py      
+     82    3 Cu2 5pz      
+     88    3 Cu2 4dxy     
+     89    3 Cu2 4dyz     
+     90    3 Cu2 4dz^2    
+     91    3 Cu2 4dxz     
+     92    3 Cu2 4dx2-y2  
+     100   4 O1 3s        
+     104   4 O1 3px       
+     105   4 O1 3py       
+     106   4 O1 3pz       
+     112   5 O1 3s        
+     116   5 O1 3px       
+     117   5 O1 3py       
+     118   5 O1 3pz       
+     124   6 O1 3s        
+     128   6 O1 3px       
+     129   6 O1 3py       
+     130   6 O1 3pz       
+     136   7 O1 3s        
+     140   7 O1 3px       
+     141   7 O1 3py       
+     142   7 O1 3pz       
+     148   8 O1 3s        
+     152   8 O1 3px       
+     153   8 O1 3py       
+     154   8 O1 3pz       
+     160   9 O1 3s        
+     164   9 O1 3px       
+     165   9 O1 3py       
+     166   9 O1 3pz       
+     172   10 O1 3s       
+     176   10 O1 3px      
+     177   10 O1 3py      
+     178   10 O1 3pz      
+     184   11 O1 3s       
+     188   11 O1 3px      
+     189   11 O1 3py      
+     190   11 O1 3pz      
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+DMET solver information:
+solver = <libdmet.solver.scf_solver.SCFSolver object at 0x7f756c8a28f0>
+---------------------------------------------------------------------------------
+DMET vcor information:
+<class 'libdmet.mean_field.vcor.UBVcor'>
+norb = 268 
+idx_range = 12, 37, 62, 87, 102, 113, 126, 137, 149, 162, 173, 186 length = 12
+res = False bogo = True bogo_res = True
+[[[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]]
+
+ [[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]]
+
+ [[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]]]
+*****************************************************************************************************
+    CPU time for initialize dmet kernel      0.19 sec, wall time      0.01 sec
+
+@---------------------------------------------------------------------------------------------------@
+|***************************************** ITERATION     0 *****************************************|
+@---------------------------------------------------------------------------------------------------@
+
+
+DMET: lattice mean-field problem (F + u):
+nkpts  =          8
+nlo    =        268
+nelec  =       84.0
+beta   =       1000
+nfrac  =       None
+vcor   = 
+[[[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]]
+
+ [[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]]
+
+ [[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]]]
+chemical potential fitting, target =       0.156716417910
+before fitting, mu =       0.434755296190
+before fitting, f(x) =       0.156716417910
+after fitting, mu =       0.434755296190
+after fitting, f(x) =       0.156716417910
+
+local density matrix (mean-field): alpha, beta and pairing 
+[[ 0.105  -0.      0.     ...  0.      0.      0.    ]
+ [-0.      0.     -0.     ...  0.     -0.      0.    ]
+ [ 0.     -0.      0.1058 ...  0.     -0.      0.    ]
+ ...
+ [ 0.      0.      0.     ...  0.      0.      0.    ]
+ [ 0.     -0.     -0.     ...  0.      0.      0.    ]
+ [ 0.      0.      0.     ...  0.      0.      0.    ]]
+[[ 0.122  -0.     -0.     ... -0.      0.     -0.    ]
+ [-0.      0.     -0.     ... -0.     -0.      0.    ]
+ [-0.     -0.      0.1212 ... -0.      0.     -0.    ]
+ ...
+ [-0.     -0.     -0.     ...  0.      0.      0.    ]
+ [ 0.     -0.      0.     ...  0.      0.     -0.    ]
+ [-0.      0.     -0.     ...  0.     -0.      0.    ]]
+[[ 0.  0.  0. ...  0.  0. -0.]
+ [ 0.  0.  0. ...  0.  0.  0.]
+ [ 0.  0.  0. ...  0.  0.  0.]
+ ...
+ [ 0.  0.  0. ...  0.  0.  0.]
+ [ 0.  0.  0. ...  0.  0.  0.]
+ [ 0.  0.  0. ...  0.  0.  0.]]
+e_mf  =      -1044.1286
+homo  =     -0.15018995
+lumo  =      0.15018995
+gap   =      0.30037989
+nelec =              84
+
+ ** Mulliken pop            alpha | beta         magnetism **
+pop of  0 Cu1 4s          0.10496 | 0.12203       -0.01707
+pop of  0 Cu1 5s          0.00000 | 0.00000        0.00000
+pop of  0 Cu1 4px         0.10579 | 0.12125       -0.01545
+pop of  0 Cu1 4py         0.10579 | 0.12125       -0.01545
+pop of  0 Cu1 4pz         0.09054 | 0.09234       -0.00180
+pop of  0 Cu1 5px         0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 5py         0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 5pz         0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 3dxy        0.99995 | 0.99994        0.00001
+pop of  0 Cu1 3dyz        0.99978 | 0.99970        0.00009
+pop of  0 Cu1 3dz^2       0.97513 | 0.97166        0.00347
+pop of  0 Cu1 3dxz        0.99978 | 0.99970        0.00009
+pop of  0 Cu1 3dx2-y2     0.97474 | 0.11801        0.85672
+pop of  0 Cu1 4dxy        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dyz        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dxz        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f-3        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f-2        0.00000 | -0.00000       0.00000
+pop of  0 Cu1 4f-1        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f+0        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f+1        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f+2        0.00000 | -0.00000       0.00000
+pop of  0 Cu1 4f+3        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4s          0.10496 | 0.12203       -0.01707
+pop of  1 Cu1 5s          0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4px         0.10579 | 0.12125       -0.01545
+pop of  1 Cu1 4py         0.10579 | 0.12125       -0.01545
+pop of  1 Cu1 4pz         0.09054 | 0.09234       -0.00180
+pop of  1 Cu1 5px         0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 5py         0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 5pz         0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 3dxy        0.99995 | 0.99994        0.00001
+pop of  1 Cu1 3dyz        0.99978 | 0.99970        0.00009
+pop of  1 Cu1 3dz^2       0.97513 | 0.97166        0.00347
+pop of  1 Cu1 3dxz        0.99978 | 0.99970        0.00009
+pop of  1 Cu1 3dx2-y2     0.97474 | 0.11801        0.85672
+pop of  1 Cu1 4dxy        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dyz        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dxz        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4f-3        0.00000 | 0.00000        0.00000
+pop of  1 Cu1 4f-2        0.00000 | -0.00000       0.00000
+pop of  1 Cu1 4f-1        0.00000 | -0.00000       0.00000
+pop of  1 Cu1 4f+0        0.00000 | -0.00000       0.00000
+pop of  1 Cu1 4f+1        0.00000 | 0.00000        0.00000
+pop of  1 Cu1 4f+2        0.00000 | 0.00000        0.00000
+pop of  1 Cu1 4f+3        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4s          0.12203 | 0.10496        0.01707
+pop of  2 Cu2 5s          0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4px         0.12125 | 0.10579        0.01545
+pop of  2 Cu2 4py         0.12125 | 0.10579        0.01545
+pop of  2 Cu2 4pz         0.09234 | 0.09054        0.00180
+pop of  2 Cu2 5px         0.00000 | 0.00000        0.00000
+pop of  2 Cu2 5py         0.00000 | 0.00000        0.00000
+pop of  2 Cu2 5pz         0.00000 | 0.00000        0.00000
+pop of  2 Cu2 3dxy        0.99994 | 0.99995       -0.00001
+pop of  2 Cu2 3dyz        0.99970 | 0.99978       -0.00009
+pop of  2 Cu2 3dz^2       0.97166 | 0.97513       -0.00347
+pop of  2 Cu2 3dxz        0.99970 | 0.99978       -0.00009
+pop of  2 Cu2 3dx2-y2     0.11801 | 0.97474       -0.85672
+pop of  2 Cu2 4dxy        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dyz        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dz^2       0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dxz        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4f-3        0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4f-2        0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4f-1        0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4f+0        0.00000 | -0.00000       0.00000
+pop of  2 Cu2 4f+1        0.00000 | -0.00000       0.00000
+pop of  2 Cu2 4f+2        0.00000 | -0.00000       0.00000
+pop of  2 Cu2 4f+3        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4s          0.12203 | 0.10496        0.01707
+pop of  3 Cu2 5s          0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4px         0.12125 | 0.10579        0.01545
+pop of  3 Cu2 4py         0.12125 | 0.10579        0.01545
+pop of  3 Cu2 4pz         0.09234 | 0.09054        0.00180
+pop of  3 Cu2 5px         0.00000 | 0.00000        0.00000
+pop of  3 Cu2 5py         0.00000 | 0.00000        0.00000
+pop of  3 Cu2 5pz         0.00000 | -0.00000       0.00000
+pop of  3 Cu2 3dxy        0.99994 | 0.99995       -0.00001
+pop of  3 Cu2 3dyz        0.99970 | 0.99978       -0.00009
+pop of  3 Cu2 3dz^2       0.97166 | 0.97513       -0.00347
+pop of  3 Cu2 3dxz        0.99970 | 0.99978       -0.00009
+pop of  3 Cu2 3dx2-y2     0.11801 | 0.97474       -0.85672
+pop of  3 Cu2 4dxy        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dyz        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dz^2       0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dxz        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4f-3        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f-2        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4f-1        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f+0        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f+1        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f+2        0.00000 | 0.00000       -0.00000
+pop of  3 Cu2 4f+3        0.00000 | 0.00000       -0.00000
+pop of  4 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  4 O1 2px          0.97225 | 0.97225        0.00000
+pop of  4 O1 2py          0.82830 | 0.82830        0.00000
+pop of  4 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  4 O1 3px          0.00000 | 0.00000        0.00000
+pop of  4 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  4 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  4 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  4 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  4 O1 3dz^2        0.00000 | 0.00000        0.00000
+pop of  4 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  4 O1 3dx2-y2      0.00000 | 0.00000       -0.00000
+pop of  5 O1 3s           0.00000 | 0.00000        0.00000
+pop of  5 O1 2px          0.82830 | 0.82830        0.00000
+pop of  5 O1 2py          0.97225 | 0.97225       -0.00000
+pop of  5 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  5 O1 3px          0.00000 | 0.00000        0.00000
+pop of  5 O1 3py          0.00000 | 0.00000        0.00000
+pop of  5 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  5 O1 3dxy         0.00000 | -0.00000       0.00000
+pop of  5 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  5 O1 3dz^2        0.00000 | 0.00000       -0.00000
+pop of  5 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  5 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  6 O1 3s           0.00000 | 0.00000        0.00000
+pop of  6 O1 2px          0.97225 | 0.97225       -0.00000
+pop of  6 O1 2py          0.82830 | 0.82830        0.00000
+pop of  6 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  6 O1 3px          0.00000 | 0.00000        0.00000
+pop of  6 O1 3py          0.00000 | 0.00000        0.00000
+pop of  6 O1 3pz          0.00000 | 0.00000       -0.00000
+pop of  6 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  6 O1 3dyz         0.00000 | 0.00000       -0.00000
+pop of  6 O1 3dz^2        0.00000 | 0.00000       -0.00000
+pop of  6 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  6 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  7 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  7 O1 2px          0.82830 | 0.82830        0.00000
+pop of  7 O1 2py          0.97225 | 0.97225        0.00000
+pop of  7 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  7 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  7 O1 3py          0.00000 | 0.00000        0.00000
+pop of  7 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  7 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  7 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  7 O1 3dz^2        0.00000 | -0.00000       0.00000
+pop of  7 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  7 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  8 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  8 O1 2px          0.82830 | 0.82830        0.00000
+pop of  8 O1 2py          0.97225 | 0.97225       -0.00000
+pop of  8 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  8 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  8 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  8 O1 3pz          0.00000 | 0.00000       -0.00000
+pop of  8 O1 3dxy         0.00000 | 0.00000       -0.00000
+pop of  8 O1 3dyz         0.00000 | 0.00000        0.00000
+pop of  8 O1 3dz^2        0.00000 | 0.00000        0.00000
+pop of  8 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  8 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  9 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  9 O1 2px          0.97225 | 0.97225        0.00000
+pop of  9 O1 2py          0.82830 | 0.82830        0.00000
+pop of  9 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  9 O1 3px          0.00000 | 0.00000        0.00000
+pop of  9 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  9 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  9 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  9 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  9 O1 3dz^2        0.00000 | -0.00000       0.00000
+pop of  9 O1 3dxz         0.00000 | -0.00000       0.00000
+pop of  9 O1 3dx2-y2      0.00000 | 0.00000       -0.00000
+pop of  10 O1 3s          0.00000 | 0.00000        0.00000
+pop of  10 O1 2px         0.82830 | 0.82830        0.00000
+pop of  10 O1 2py         0.97225 | 0.97225        0.00000
+pop of  10 O1 2pz         0.93682 | 0.93682        0.00000
+pop of  10 O1 3px         0.00000 | 0.00000        0.00000
+pop of  10 O1 3py         0.00000 | 0.00000        0.00000
+pop of  10 O1 3pz         0.00000 | 0.00000        0.00000
+pop of  10 O1 3dxy        0.00000 | 0.00000        0.00000
+pop of  10 O1 3dyz        0.00000 | -0.00000       0.00000
+pop of  10 O1 3dz^2       0.00000 | 0.00000       -0.00000
+pop of  10 O1 3dxz        0.00000 | 0.00000        0.00000
+pop of  10 O1 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  11 O1 3s          0.00000 | 0.00000        0.00000
+pop of  11 O1 2px         0.97225 | 0.97225        0.00000
+pop of  11 O1 2py         0.82830 | 0.82830        0.00000
+pop of  11 O1 2pz         0.93682 | 0.93682        0.00000
+pop of  11 O1 3px         0.00000 | 0.00000       -0.00000
+pop of  11 O1 3py         0.00000 | 0.00000        0.00000
+pop of  11 O1 3pz         0.00000 | 0.00000        0.00000
+pop of  11 O1 3dxy        0.00000 | 0.00000        0.00000
+pop of  11 O1 3dyz        0.00000 | 0.00000        0.00000
+pop of  11 O1 3dz^2       0.00000 | 0.00000       -0.00000
+pop of  11 O1 3dxz        0.00000 | 0.00000        0.00000
+pop of  11 O1 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  12 Ca 4s          0.07410 | 0.07410       -0.00000
+pop of  12 Ca 5s          0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4px         0.00000 | 0.00000        0.00000
+pop of  12 Ca 4py         0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  12 Ca 5px         0.00000 | 0.00000        0.00000
+pop of  12 Ca 5py         0.00000 | 0.00000       -0.00000
+pop of  12 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  12 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  12 Ca 3dyz        0.00000 | 0.00000       -0.00000
+pop of  12 Ca 3dz^2       0.00000 | -0.00000       0.00000
+pop of  12 Ca 3dxz        0.00000 | 0.00000        0.00000
+pop of  12 Ca 3dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4dxy        0.00000 | 0.00000        0.00000
+pop of  12 Ca 4dyz        0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  12 Ca 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  13 Ca 4s          0.07410 | 0.07410        0.00000
+pop of  13 Ca 5s          0.00000 | -0.00000       0.00000
+pop of  13 Ca 4px         0.00000 | 0.00000       -0.00000
+pop of  13 Ca 4py         0.00000 | 0.00000        0.00000
+pop of  13 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  13 Ca 5px         0.00000 | 0.00000        0.00000
+pop of  13 Ca 5py         0.00000 | 0.00000       -0.00000
+pop of  13 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  13 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 3dyz        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 3dz^2       0.00000 | 0.00000        0.00000
+pop of  13 Ca 3dxz        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  13 Ca 4dxy        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 4dyz        0.00000 | 0.00000        0.00000
+pop of  13 Ca 4dz^2       0.00000 | -0.00000       0.00000
+pop of  13 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  13 Ca 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  14 Ca 4s          0.07410 | 0.07410        0.00000
+pop of  14 Ca 5s          0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4px         0.00000 | 0.00000        0.00000
+pop of  14 Ca 4py         0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  14 Ca 5px         0.00000 | 0.00000        0.00000
+pop of  14 Ca 5py         0.00000 | 0.00000        0.00000
+pop of  14 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  14 Ca 3dyz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dz^2       0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dxz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4dxy        0.00000 | 0.00000        0.00000
+pop of  14 Ca 4dyz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  15 Ca 4s          0.07410 | 0.07410       -0.00000
+pop of  15 Ca 5s          0.00000 | 0.00000        0.00000
+pop of  15 Ca 4px         0.00000 | 0.00000       -0.00000
+pop of  15 Ca 4py         0.00000 | 0.00000        0.00000
+pop of  15 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  15 Ca 5px         0.00000 | 0.00000       -0.00000
+pop of  15 Ca 5py         0.00000 | 0.00000        0.00000
+pop of  15 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  15 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  15 Ca 3dyz        0.00000 | 0.00000       -0.00000
+pop of  15 Ca 3dz^2       0.00000 | 0.00000        0.00000
+pop of  15 Ca 3dxz        0.00000 | 0.00000       -0.00000
+pop of  15 Ca 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dxy        0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dyz        0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dz^2       0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dx2-y2     0.00000 | 0.00000       -0.00000
+In total                 42.00000 | 42.00000       0.00000
+ ** Mulliken atomic charges    ( Nelec_alpha | Nelec_beta )    magnetism **
+charge of    0Cu1 =      9.09767  (     5.35646      4.54587 )      0.81059
+charge of    1Cu1 =      9.09767  (     5.35646      4.54587 )      0.81059
+charge of    2Cu2 =      9.09767  (     4.54587      5.35646 )     -0.81059
+charge of    3Cu2 =      9.09767  (     4.54587      5.35646 )     -0.81059
+charge of    4O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of    5O1 =      0.52526  (     2.73737      2.73737 )     -0.00000
+charge of    6O1 =      0.52526  (     2.73737      2.73737 )     -0.00000
+charge of    7O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of    8O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of    9O1 =      0.52526  (     2.73737      2.73737 )     -0.00000
+charge of   10O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of   11O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of   12Ca =      9.85181  (     0.07410      0.07410 )     -0.00000
+charge of   13Ca =      9.85181  (     0.07410      0.07410 )      0.00000
+charge of   14Ca =      9.85181  (     0.07410      0.07410 )      0.00000
+charge of   15Ca =      9.85181  (     0.07410      0.07410 )     -0.00000
+
+@-------------------------------------------------------------------------------@
+|---------------------- Iteration     0     Impurity     0 ---------------------|
+@-------------------------------------------------------------------------------@
+
+ham_imp_0.h5 found, try to load saved bath and ham
+
+DMET: bath construction using SVD:
+imp_idx for bath : 0, 2-4, 8-12, 25, 27-29, 33-37, 50, 52-54, 58-62, 75, 77-79, 83-87, 101-103, 113-115, 125-127, 137-139, 149-151, 161-163, 173-175, 185-187, 268, 270-272, 276-280, 293, 295-297, 301-305, 318, 320-322, 326-330, 343, 345-347, 351-355, 369-371, 381-383, 393-395, 405-407, 417-419, 429-431, 441-443, 453-455 [val  : 0, 2-4, 8-12, 25, 27-29, 33-37, 50, 52-54, 58-62, 75, 77-79, 83-87, 101-103, 113-115, 125-127, 137-139, 149-151, 161-163, 173-175, 185-187, 268, 270-272, 276-280, 293, 295-297, 301-305, 318, 320-322, 326-330, 343, 345-347, 351-355, 369-371, 381-383, 393-395, 405-407, 417-419, 429-431, 441-443, 453-455] 
+env_idx for bath : 1, 5-7, 13-24, 26, 30-32, 38-49, 51, 55-57, 63-74, 76, 80-82, 88-100, 104-112, 116-124, 128-136, 140-148, 152-160, 164-172, 176-184, 188-267, 269, 273-275, 281-292, 294, 298-300, 306-317, 319, 323-325, 331-342, 344, 348-350, 356-368, 372-380, 384-392, 396-404, 408-416, 420-428, 432-440, 444-452, 456-4287 [virt : 1, 5-7, 13-17, 26, 30-32, 38-42, 51, 55-57, 63-67, 76, 80-82, 88-92, 100, 104-106, 112, 116-118, 124, 128-130, 136, 140-142, 148, 152-154, 160, 164-166, 172, 176-178, 184, 188-190, 269, 273-275, 281-285, 294, 298-300, 306-310, 319, 323-325, 331-335, 344, 348-350, 356-360, 368, 372-374, 380, 384-386, 392, 396-398, 404, 408-410, 416, 420-422, 428, 432-434, 440, 444-446, 452, 456-458] 
+Singular values:
+[0.3143 0.3143 0.3135 0.3135 0.3134 0.3134 0.3126 0.3126 0.2595 0.2595 0.2593 0.2593 0.2577 0.2577 0.2546 0.2546 0.2291 0.2291 0.2192 0.2192 0.2044 0.2044 0.2036 0.2036 0.2026 0.2026 0.185  0.185  0.1649 0.1649 0.1644 0.1644 0.1641 0.1641 0.1608 0.1608 0.1589 0.1589 0.1571 0.1571 0.1557 0.1557 0.143  0.143  0.1221 0.1221 0.1181 0.1181 0.1003 0.1003 0.0956 0.0956 0.0928 0.0928 0.0902 0.0902 0.0896 0.0896 0.0891 0.0891 0.0885 0.0885 0.0877 0.0877 0.0866 0.0866 0.0861 0.0861 0.0803 0.0803 0.0699 0.0699 0.0593 0.0593 0.0558 0.0558 0.0484 0.0484 0.0463 0.0463 0.0454 0.0454 0.044  0.044  0.0364 0.0364 0.0355 0.0355 0.0315 0.0315 0.0298 0.0298 0.0194 0.0194 0.0169 0.0169 0.0152 0.0152 0.0135 0.0135 0.0128 0.0128 0.0123 0.0123 0.0097 0.0097 0.0094 0.0094 0.0092 0.0092 0.0054 0.0054 0.0054 0.0054 0.0042 0.0042 0.004  0.004  0.0037 0.0037]
+Singular values discarded (tol 0):
+[]
+Zero singular values number: 0
+particle character:
+spin A max 1.00 min 1.00 mean 1.00
+spin B max 1.00 min 1.00 mean 1.00
+nimp  =   256
+nbath =   120
+neo   =   376
+Using given nelec and spin for embedding problem...
+    0 th embedding problem nelec = 188, spin = 0
+    CPU time for construct ham_emb 0     57.24 sec, wall time     71.77 sec
+
+****************************************************************************************************
+HF solver
+restricted = False
+ghf = True
+norb  = 376
+nelec = 188
+spin  = 0
+smearing: beta: 1000 , fix_mu_smear: False
+
+
+******** <class 'libdmet.solver.scf.GGHF'> ********
+method = GGHF
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 20
+diis_damp = 0
+SCF conv_tol = 1e-08
+SCF conv_tol_grad = None
+SCF max_cycles = 200
+direct_scf = False
+chkfile to save SCF result = /central/scratch/syuan/tmpz12f03wl
+max_memory 4000 MB (current use 41644 MB)
+cond(S) = 1.0000000000098526
+Overwritten attributes  get_ovlp energy_nuc get_grad get_occ energy_tot get_hcore  of <class 'libdmet.solver.scf.GGHF'>
+Set gradient conv threshold to 0.0001
+E1 = -271.27784898522714  E_coul = 12.071034718265555
+init E= -259.206814266962
+/central/groups/changroup/scratch/syuan/miniconda3/envs/fftisdf/lib/python3.10/site-packages/pyscf/gto/mole.py:1293: UserWarning: Function mol.dumps drops attribute tot_electrons because it is not JSON-serializable
+  warnings.warn(msg)
+    CPU time for initialize scf     29.01 sec, wall time      2.12 sec
+  HOMO = -0.179308974628943  LUMO = 0.179308974657881
+  mo_energy =
+[-12.9173 -12.5957 -12.5675 -12.5022  -3.633   -3.5913  -3.5896  -3.4706  -3.4018  -3.2995  -3.2988  -3.2597  -2.8219  -2.7728  -2.7563  -2.7105  -2.6758  -2.6757  -2.673   -2.6682  -2.5978  -2.5579  -2.4994  -2.4861  -2.4789  -2.3271  -2.3192  -2.2833  -2.2665  -2.2625  -2.2523  -2.2135  -2.1295  -2.1075  -2.0814  -2.0806  -2.0446  -2.0445  -2.0398  -2.0263  -2.0046  -1.9994  -1.9945  -1.9933  -1.9727  -1.9726  -1.969   -1.966   -1.9658  -1.9542  -1.907   -1.9039  -1.5523  -1.5386  -1.5306  -1.5278  -1.4328  -1.4173  -1.4163  -1.3982  -1.3837  -1.3778  -1.376   -1.3599  -1.3346  -1.3187  -1.3177  -1.3168  -0.8637  -0.8493  -0.8446  -0.7775  -0.7756  -0.7741  -0.7692  -0.7662  -0.7507  -0.7455  -0.743   -0.7365  -0.7349  -0.7316  -0.7313  -0.706   -0.7016  -0.6896  -0.6887  -0.6866  -0.6835  -0.6812  -0.6802  -0.6789  -0.6764  -0.675   -0.6741  -0.6562  -0.6558  -0.6552  -0.633   -0.6314  -0.6103  -0.6039  -0.5897  -0.588   -0.5879  -0.5849  -0.5798  -0.5775  -0.5623  -0.5465  -0.5358
+  -0.5287  -0.5199  -0.5183  -0.5137  -0.5107  -0.5022  -0.4973  -0.4967  -0.495   -0.4949  -0.4945  -0.4945  -0.4819  -0.4783  -0.4622  -0.4497  -0.4493  -0.4492  -0.4486  -0.4486  -0.4411  -0.4389  -0.4352  -0.4237  -0.4203  -0.4112  -0.4015  -0.4008  -0.3921  -0.3871  -0.3838  -0.3774  -0.3722  -0.3672  -0.359   -0.3575  -0.3402  -0.3304  -0.3291  -0.3211  -0.3199  -0.3129  -0.3103  -0.2982  -0.2957  -0.2895  -0.285   -0.2788  -0.2766  -0.2731  -0.2711  -0.2695  -0.2676  -0.2655  -0.2635  -0.2626  -0.2497  -0.2456  -0.2384  -0.2295  -0.2284  -0.2278  -0.2267  -0.2267  -0.2243  -0.2239  -0.2194  -0.2181  -0.2172  -0.2168  -0.2167  -0.2112  -0.2043  -0.1993  -0.1932  -0.1797  -0.1793   0.1793   0.1797   0.1932   0.1993   0.2043   0.2112   0.2167   0.2168   0.2172   0.2181   0.2194   0.2239   0.2243   0.2267   0.2267   0.2278   0.2284   0.2295   0.2384   0.2456   0.2497   0.2626   0.2635   0.2655   0.2676   0.2695   0.2711   0.2731   0.2766   0.2788   0.285    0.2895   0.2957   0.2982
+   0.3103   0.3129   0.3199   0.3211   0.3291   0.3304   0.3402   0.3575   0.359    0.3672   0.3722   0.3774   0.3838   0.3871   0.3921   0.4008   0.4015   0.4112   0.4203   0.4237   0.4352   0.4389   0.4411   0.4486   0.4486   0.4492   0.4493   0.4497   0.4622   0.4783   0.4819   0.4945   0.4945   0.4949   0.495    0.4967   0.4973   0.5022   0.5107   0.5137   0.5183   0.5199   0.5287   0.5358   0.5465   0.5623   0.5775   0.5798   0.5849   0.5879   0.588    0.5897   0.6039   0.6103   0.6314   0.633    0.6552   0.6558   0.6562   0.6741   0.675    0.6764   0.6789   0.6802   0.6812   0.6835   0.6866   0.6887   0.6896   0.7016   0.706    0.7313   0.7316   0.7349   0.7365   0.743    0.7455   0.7507   0.7662   0.7692   0.7741   0.7756   0.7775   0.8446   0.8493   0.8637   1.3168   1.3177   1.3187   1.3346   1.3599   1.376    1.3778   1.3837   1.3982   1.4163   1.4173   1.4328   1.5278   1.5306   1.5386   1.5523   1.9039   1.907    1.9542   1.9658   1.966    1.969    1.9726   1.9727   1.9933
+   1.9945   1.9994   2.0046   2.0263   2.0398   2.0445   2.0446   2.0806   2.0814   2.1075   2.1295   2.2135   2.2523   2.2625   2.2665   2.2833   2.3192   2.3271   2.4789   2.4861   2.4994   2.5579   2.5978   2.6682   2.673    2.6757   2.6758   2.7105   2.7563   2.7728   2.8219   3.2597   3.2988   3.2995   3.4018   3.4706   3.5896   3.5913   3.633   12.5022  12.5675  12.5957  12.9173]
+multiplicity <S^2> = 97.549324  2S+1 = 19.778708
+    Fermi level 2.1416335371782225e-10  Sum mo_occ_kpts = 188.0  should equal nelec = 188
+    sigma = 0.001  Optimized mu = 2.1416335371782225e-10  entropy = -0
+E1 = -271.27784833479626  E_coul = 12.071034067818175
+    Total E(T) = -259.206814266978  Free energy = -259.206814266978  E0 = -259.206814266978
+cycle= 1 E= -259.206814266978  delta_E= -1.65e-11  |g|= 5.47e-07  |ddm|= 1.29e-06
+    CPU time for cycle= 1     28.51 sec, wall time      1.79 sec
+  HOMO = -0.179308937894276  LUMO = 0.179308937913212
+  mo_energy =
+[-12.9173 -12.5957 -12.5675 -12.5022  -3.633   -3.5913  -3.5896  -3.4706  -3.4018  -3.2995  -3.2988  -3.2597  -2.8219  -2.7728  -2.7563  -2.7105  -2.6758  -2.6757  -2.673   -2.6682  -2.5978  -2.5579  -2.4994  -2.4861  -2.4789  -2.3271  -2.3192  -2.2833  -2.2665  -2.2625  -2.2523  -2.2135  -2.1295  -2.1075  -2.0814  -2.0806  -2.0446  -2.0445  -2.0398  -2.0263  -2.0046  -1.9994  -1.9945  -1.9933  -1.9727  -1.9726  -1.969   -1.966   -1.9658  -1.9542  -1.907   -1.9039  -1.5523  -1.5386  -1.5306  -1.5278  -1.4328  -1.4173  -1.4163  -1.3982  -1.3837  -1.3778  -1.376   -1.3599  -1.3346  -1.3187  -1.3177  -1.3168  -0.8637  -0.8493  -0.8446  -0.7775  -0.7756  -0.7741  -0.7692  -0.7662  -0.7507  -0.7455  -0.743   -0.7365  -0.7349  -0.7316  -0.7313  -0.706   -0.7016  -0.6896  -0.6887  -0.6866  -0.6835  -0.6812  -0.6802  -0.6789  -0.6764  -0.675   -0.6741  -0.6562  -0.6558  -0.6552  -0.633   -0.6314  -0.6103  -0.6039  -0.5897  -0.588   -0.5879  -0.5849  -0.5798  -0.5775  -0.5623  -0.5465  -0.5358
+  -0.5287  -0.5199  -0.5183  -0.5137  -0.5107  -0.5022  -0.4973  -0.4967  -0.495   -0.4949  -0.4945  -0.4945  -0.4819  -0.4783  -0.4622  -0.4497  -0.4493  -0.4492  -0.4486  -0.4486  -0.4411  -0.4389  -0.4352  -0.4237  -0.4203  -0.4112  -0.4015  -0.4008  -0.3921  -0.3871  -0.3838  -0.3774  -0.3722  -0.3672  -0.359   -0.3575  -0.3402  -0.3304  -0.3291  -0.3211  -0.3199  -0.3129  -0.3103  -0.2982  -0.2957  -0.2895  -0.285   -0.2788  -0.2766  -0.2731  -0.2711  -0.2695  -0.2676  -0.2655  -0.2635  -0.2626  -0.2497  -0.2456  -0.2384  -0.2295  -0.2284  -0.2278  -0.2267  -0.2267  -0.2243  -0.2239  -0.2194  -0.2181  -0.2172  -0.2168  -0.2167  -0.2112  -0.2043  -0.1993  -0.1932  -0.1797  -0.1793   0.1793   0.1797   0.1932   0.1993   0.2043   0.2112   0.2167   0.2168   0.2172   0.2181   0.2194   0.2239   0.2243   0.2267   0.2267   0.2278   0.2284   0.2295   0.2384   0.2456   0.2497   0.2626   0.2635   0.2655   0.2676   0.2695   0.2711   0.2731   0.2766   0.2788   0.285    0.2895   0.2957   0.2982
+   0.3103   0.3129   0.3199   0.3211   0.3291   0.3304   0.3402   0.3575   0.359    0.3672   0.3722   0.3774   0.3838   0.3871   0.3921   0.4008   0.4015   0.4112   0.4203   0.4237   0.4352   0.4389   0.4411   0.4486   0.4486   0.4492   0.4493   0.4497   0.4622   0.4783   0.4819   0.4945   0.4945   0.4949   0.495    0.4967   0.4973   0.5022   0.5107   0.5137   0.5183   0.5199   0.5287   0.5358   0.5465   0.5623   0.5775   0.5798   0.5849   0.5879   0.588    0.5897   0.6039   0.6103   0.6314   0.633    0.6552   0.6558   0.6562   0.6741   0.675    0.6764   0.6789   0.6802   0.6812   0.6835   0.6866   0.6887   0.6896   0.7016   0.706    0.7313   0.7316   0.7349   0.7365   0.743    0.7455   0.7507   0.7662   0.7692   0.7741   0.7756   0.7775   0.8446   0.8493   0.8637   1.3168   1.3177   1.3187   1.3346   1.3599   1.376    1.3778   1.3837   1.3982   1.4163   1.4173   1.4328   1.5278   1.5306   1.5386   1.5523   1.9039   1.907    1.9542   1.9658   1.966    1.969    1.9726   1.9727   1.9933
+   1.9945   1.9994   2.0046   2.0263   2.0398   2.0445   2.0446   2.0806   2.0814   2.1075   2.1295   2.2135   2.2523   2.2625   2.2665   2.2833   2.3192   2.3271   2.4789   2.4861   2.4994   2.5579   2.5978   2.6682   2.673    2.6757   2.6758   2.7105   2.7563   2.7728   2.8219   3.2597   3.2988   3.2995   3.4018   3.4706   3.5896   3.5913   3.633   12.5022  12.5675  12.5957  12.9173]
+multiplicity <S^2> = 97.549326  2S+1 = 19.778708
+    Fermi level 5.836114924662184e-11  Sum mo_occ_kpts = 188.0  should equal nelec = 188
+    sigma = 0.001  Optimized mu = 5.836114924662184e-11  entropy = -0
+E1 = -271.2778486850068  E_coul = 12.071034418028862
+    Total E(T) = -259.206814266978  Free energy = -259.206814266978  E0 = -259.206814266978
+Extra cycle  E= -259.206814266978  delta_E= 1.71e-13  |g|= 2.6e-07  |ddm|= 5.99e-07
+    CPU time for scf_cycle     86.15 sec, wall time      5.71 sec
+    CPU time for SCF     86.37 sec, wall time      5.72 sec
+converged SCF energy = -259.206814266978  <S^2> = 97.549326  2S+1 = 19.778708
+HF solver: mean-field converged: True
+transform results:
+imp_idx_a: 0-17, 25-42, 50-67, 75-92, 100-106, 112-118, 124-130, 136-142, 148-154, 160-166, 172-178, 184-190 imp_idx_b: 268-285, 293-310, 318-335, 343-360, 368-374, 380-386, 392-398, 404-410, 416-422, 428-434, 440-446, 452-458
+impurity generalized density matrix:
+[[ 0.105  -0.     -0.     ... -0.      0.      0.    ]
+ [-0.      0.     -0.     ...  0.      0.     -0.    ]
+ [-0.     -0.      0.1058 ...  0.      0.     -0.    ]
+ ...
+ [-0.      0.      0.     ...  1.      0.      0.    ]
+ [ 0.      0.      0.     ...  0.      1.     -0.    ]
+ [ 0.     -0.     -0.     ...  0.     -0.      1.    ]]
+---------------------------------------------------------------------------------
+    CPU time for solve ham_emb 0     87.19 sec, wall time      5.78 sec
+    CPU time for solve_ham_emb_all    144.44 sec, wall time     77.55 sec
+mu fit: initial mu_glob =       0.000000000000
+mu fit: step 0: nelec =      83.407234250120 (target =      84.000000000000)
+mu fit: unnecessary
+mu fit: final mu_glob         0.0000000000
+saving chemical potential fitting history to mu_history.json
+
+DMET collect results:
+Build rdm1_glob, impurity 0, indices: 0-17, 25-42, 50-67, 75-92, 100-106, 112-118, 124-130, 136-142, 148-154, 160-166, 172-178, 184-190, sign: 1.0
+    CPU time for get_k_kpts   4331.50 sec, wall time    338.35 sec
+    CPU time for get_j    142.43 sec, wall time     26.90 sec
+
+DMET: get DMET energy:
+h0 =      -393.2373737208
+DMET: construct DMET Hamiltonian for impurity 0:
+imp_idx: 0-255
+env_idx: 256-375
+difference between vhf_glob and vhf_lo         3.04621
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: transform_trans_inv_k: has imag part 8.098808842896183e-07
+
+--------------------------------------------------------------------------------
+
+e_imp_0 =      -163.3014370093
+---------------------------------------------------------------------------------
+e_tot (DMET) =      -556.5388107301
+
+ ** Mulliken pop            alpha | beta         magnetism **
+pop of  0 Cu1 4s          0.10496 | 0.12203       -0.01707
+pop of  0 Cu1 5s          0.00000 | -0.00000       0.00000
+pop of  0 Cu1 4px         0.10579 | 0.12125       -0.01545
+pop of  0 Cu1 4py         0.10579 | 0.12125       -0.01545
+pop of  0 Cu1 4pz         0.09054 | 0.09234       -0.00180
+pop of  0 Cu1 5px         0.00000 | -0.00000       0.00000
+pop of  0 Cu1 5py         0.00000 | -0.00000       0.00000
+pop of  0 Cu1 5pz         0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 3dxy        0.99995 | 0.99994        0.00001
+pop of  0 Cu1 3dyz        0.99978 | 0.99970        0.00009
+pop of  0 Cu1 3dz^2       0.97513 | 0.97166        0.00347
+pop of  0 Cu1 3dxz        0.99978 | 0.99970        0.00009
+pop of  0 Cu1 3dx2-y2     0.97474 | 0.11801        0.85672
+pop of  0 Cu1 4dxy        0.00000 | -0.00000       0.00000
+pop of  0 Cu1 4dyz        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dxz        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f-3        0.00000 | 1.00000       -1.00000
+pop of  0 Cu1 4f-2        0.00000 | 1.00000       -1.00000
+pop of  0 Cu1 4f-1        0.00000 | 1.00000       -1.00000
+pop of  0 Cu1 4f+0        0.00000 | 1.00000       -1.00000
+pop of  0 Cu1 4f+1        0.00000 | 1.00000       -1.00000
+pop of  0 Cu1 4f+2        0.00000 | 1.00000       -1.00000
+pop of  0 Cu1 4f+3        0.00000 | 1.00000       -1.00000
+pop of  1 Cu1 4s          0.10496 | 0.12203       -0.01707
+pop of  1 Cu1 5s          0.00000 | -0.00000       0.00000
+pop of  1 Cu1 4px         0.10579 | 0.12125       -0.01545
+pop of  1 Cu1 4py         0.10579 | 0.12125       -0.01545
+pop of  1 Cu1 4pz         0.09054 | 0.09234       -0.00180
+pop of  1 Cu1 5px         0.00000 | -0.00000       0.00000
+pop of  1 Cu1 5py         0.00000 | -0.00000       0.00000
+pop of  1 Cu1 5pz         0.00000 | -0.00000       0.00000
+pop of  1 Cu1 3dxy        0.99995 | 0.99994        0.00001
+pop of  1 Cu1 3dyz        0.99978 | 0.99970        0.00009
+pop of  1 Cu1 3dz^2       0.97513 | 0.97166        0.00347
+pop of  1 Cu1 3dxz        0.99978 | 0.99970        0.00009
+pop of  1 Cu1 3dx2-y2     0.97474 | 0.11801        0.85672
+pop of  1 Cu1 4dxy        0.00000 | 0.00000        0.00000
+pop of  1 Cu1 4dyz        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dxz        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4f-3        0.00000 | 1.00000       -1.00000
+pop of  1 Cu1 4f-2        0.00000 | 1.00000       -1.00000
+pop of  1 Cu1 4f-1        0.00000 | 1.00000       -1.00000
+pop of  1 Cu1 4f+0        0.00000 | 1.00000       -1.00000
+pop of  1 Cu1 4f+1        0.00000 | 1.00000       -1.00000
+pop of  1 Cu1 4f+2        0.00000 | 1.00000       -1.00000
+pop of  1 Cu1 4f+3        0.00000 | 1.00000       -1.00000
+pop of  2 Cu2 4s          0.12203 | 0.10496        0.01707
+pop of  2 Cu2 5s          0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4px         0.12125 | 0.10579        0.01545
+pop of  2 Cu2 4py         0.12125 | 0.10579        0.01545
+pop of  2 Cu2 4pz         0.09234 | 0.09054        0.00180
+pop of  2 Cu2 5px         0.00000 | -0.00000       0.00000
+pop of  2 Cu2 5py         0.00000 | -0.00000       0.00000
+pop of  2 Cu2 5pz         0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 3dxy        0.99994 | 0.99995       -0.00001
+pop of  2 Cu2 3dyz        0.99970 | 0.99978       -0.00009
+pop of  2 Cu2 3dz^2       0.97166 | 0.97513       -0.00347
+pop of  2 Cu2 3dxz        0.99970 | 0.99978       -0.00009
+pop of  2 Cu2 3dx2-y2     0.11801 | 0.97474       -0.85672
+pop of  2 Cu2 4dxy        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dyz        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dz^2       0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dxz        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4f-3        0.00000 | 1.00000       -1.00000
+pop of  2 Cu2 4f-2        0.00000 | 1.00000       -1.00000
+pop of  2 Cu2 4f-1        0.00000 | 1.00000       -1.00000
+pop of  2 Cu2 4f+0        0.00000 | 1.00000       -1.00000
+pop of  2 Cu2 4f+1        0.00000 | 1.00000       -1.00000
+pop of  2 Cu2 4f+2        0.00000 | 1.00000       -1.00000
+pop of  2 Cu2 4f+3        0.00000 | 1.00000       -1.00000
+pop of  3 Cu2 4s          0.12203 | 0.10496        0.01707
+pop of  3 Cu2 5s          0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4px         0.12125 | 0.10579        0.01545
+pop of  3 Cu2 4py         0.12125 | 0.10579        0.01545
+pop of  3 Cu2 4pz         0.09234 | 0.09054        0.00180
+pop of  3 Cu2 5px         0.00000 | 0.00000       -0.00000
+pop of  3 Cu2 5py         0.00000 | -0.00000       0.00000
+pop of  3 Cu2 5pz         0.00000 | 0.00000       -0.00000
+pop of  3 Cu2 3dxy        0.99994 | 0.99995       -0.00001
+pop of  3 Cu2 3dyz        0.99970 | 0.99978       -0.00009
+pop of  3 Cu2 3dz^2       0.97166 | 0.97513       -0.00347
+pop of  3 Cu2 3dxz        0.99970 | 0.99978       -0.00009
+pop of  3 Cu2 3dx2-y2     0.11801 | 0.97474       -0.85672
+pop of  3 Cu2 4dxy        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4dyz        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dz^2       0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dxz        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4f-3        0.00000 | 1.00000       -1.00000
+pop of  3 Cu2 4f-2        0.00000 | 1.00000       -1.00000
+pop of  3 Cu2 4f-1        0.00000 | 1.00000       -1.00000
+pop of  3 Cu2 4f+0        0.00000 | 1.00000       -1.00000
+pop of  3 Cu2 4f+1        0.00000 | 1.00000       -1.00000
+pop of  3 Cu2 4f+2        0.00000 | 1.00000       -1.00000
+pop of  3 Cu2 4f+3        0.00000 | 1.00000       -1.00000
+pop of  4 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  4 O1 2px          0.97225 | 0.97225        0.00000
+pop of  4 O1 2py          0.82830 | 0.82830        0.00000
+pop of  4 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  4 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  4 O1 3py          0.00000 | 0.00000        0.00000
+pop of  4 O1 3pz          0.00000 | 0.00000       -0.00000
+pop of  4 O1 3dxy         0.00000 | 1.00000       -1.00000
+pop of  4 O1 3dyz         0.00000 | 1.00000       -1.00000
+pop of  4 O1 3dz^2        0.00000 | 1.00000       -1.00000
+pop of  4 O1 3dxz         0.00000 | 1.00000       -1.00000
+pop of  4 O1 3dx2-y2      0.00000 | 1.00000       -1.00000
+pop of  5 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  5 O1 2px          0.82830 | 0.82830       -0.00000
+pop of  5 O1 2py          0.97225 | 0.97225       -0.00000
+pop of  5 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  5 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  5 O1 3py          0.00000 | -0.00000       0.00000
+pop of  5 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  5 O1 3dxy         0.00000 | 1.00000       -1.00000
+pop of  5 O1 3dyz         0.00000 | 1.00000       -1.00000
+pop of  5 O1 3dz^2        0.00000 | 1.00000       -1.00000
+pop of  5 O1 3dxz         0.00000 | 1.00000       -1.00000
+pop of  5 O1 3dx2-y2      0.00000 | 1.00000       -1.00000
+pop of  6 O1 3s           0.00000 | -0.00000       0.00000
+pop of  6 O1 2px          0.97225 | 0.97225        0.00000
+pop of  6 O1 2py          0.82830 | 0.82830        0.00000
+pop of  6 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  6 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  6 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  6 O1 3pz          0.00000 | 0.00000       -0.00000
+pop of  6 O1 3dxy         0.00000 | 1.00000       -1.00000
+pop of  6 O1 3dyz         0.00000 | 1.00000       -1.00000
+pop of  6 O1 3dz^2        0.00000 | 1.00000       -1.00000
+pop of  6 O1 3dxz         0.00000 | 1.00000       -1.00000
+pop of  6 O1 3dx2-y2      0.00000 | 1.00000       -1.00000
+pop of  7 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  7 O1 2px          0.82830 | 0.82830       -0.00000
+pop of  7 O1 2py          0.97225 | 0.97225       -0.00000
+pop of  7 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  7 O1 3px          0.00000 | 0.00000        0.00000
+pop of  7 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  7 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  7 O1 3dxy         0.00000 | 1.00000       -1.00000
+pop of  7 O1 3dyz         0.00000 | 1.00000       -1.00000
+pop of  7 O1 3dz^2        0.00000 | 1.00000       -1.00000
+pop of  7 O1 3dxz         0.00000 | 1.00000       -1.00000
+pop of  7 O1 3dx2-y2      0.00000 | 1.00000       -1.00000
+pop of  8 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  8 O1 2px          0.82830 | 0.82830        0.00000
+pop of  8 O1 2py          0.97225 | 0.97225       -0.00000
+pop of  8 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  8 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  8 O1 3py          0.00000 | -0.00000       0.00000
+pop of  8 O1 3pz          0.00000 | -0.00000       0.00000
+pop of  8 O1 3dxy         0.00000 | 1.00000       -1.00000
+pop of  8 O1 3dyz         0.00000 | 1.00000       -1.00000
+pop of  8 O1 3dz^2        0.00000 | 1.00000       -1.00000
+pop of  8 O1 3dxz         0.00000 | 1.00000       -1.00000
+pop of  8 O1 3dx2-y2      0.00000 | 1.00000       -1.00000
+pop of  9 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  9 O1 2px          0.97225 | 0.97225        0.00000
+pop of  9 O1 2py          0.82830 | 0.82830       -0.00000
+pop of  9 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  9 O1 3px          0.00000 | -0.00000       0.00000
+pop of  9 O1 3py          0.00000 | 0.00000        0.00000
+pop of  9 O1 3pz          0.00000 | 0.00000       -0.00000
+pop of  9 O1 3dxy         0.00000 | 1.00000       -1.00000
+pop of  9 O1 3dyz         0.00000 | 1.00000       -1.00000
+pop of  9 O1 3dz^2        0.00000 | 1.00000       -1.00000
+pop of  9 O1 3dxz         0.00000 | 1.00000       -1.00000
+pop of  9 O1 3dx2-y2      0.00000 | 1.00000       -1.00000
+pop of  10 O1 3s          0.00000 | -0.00000       0.00000
+pop of  10 O1 2px         0.82830 | 0.82830        0.00000
+pop of  10 O1 2py         0.97225 | 0.97225       -0.00000
+pop of  10 O1 2pz         0.93682 | 0.93682        0.00000
+pop of  10 O1 3px         0.00000 | 0.00000       -0.00000
+pop of  10 O1 3py         0.00000 | 0.00000       -0.00000
+pop of  10 O1 3pz         0.00000 | 0.00000        0.00000
+pop of  10 O1 3dxy        0.00000 | 1.00000       -1.00000
+pop of  10 O1 3dyz        0.00000 | 1.00000       -1.00000
+pop of  10 O1 3dz^2       0.00000 | 1.00000       -1.00000
+pop of  10 O1 3dxz        0.00000 | 1.00000       -1.00000
+pop of  10 O1 3dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  11 O1 3s          0.00000 | 0.00000       -0.00000
+pop of  11 O1 2px         0.97225 | 0.97225        0.00000
+pop of  11 O1 2py         0.82830 | 0.82830       -0.00000
+pop of  11 O1 2pz         0.93682 | 0.93682       -0.00000
+pop of  11 O1 3px         0.00000 | 0.00000       -0.00000
+pop of  11 O1 3py         0.00000 | 0.00000       -0.00000
+pop of  11 O1 3pz         0.00000 | 0.00000        0.00000
+pop of  11 O1 3dxy        0.00000 | 1.00000       -1.00000
+pop of  11 O1 3dyz        0.00000 | 1.00000       -1.00000
+pop of  11 O1 3dz^2       0.00000 | 1.00000       -1.00000
+pop of  11 O1 3dxz        0.00000 | 1.00000       -1.00000
+pop of  11 O1 3dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4s          0.00000 | 1.00000       -1.00000
+pop of  12 Ca 5s          0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4px         0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4py         0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4pz         0.00000 | 1.00000       -1.00000
+pop of  12 Ca 5px         0.00000 | 1.00000       -1.00000
+pop of  12 Ca 5py         0.00000 | 1.00000       -1.00000
+pop of  12 Ca 5pz         0.00000 | 1.00000       -1.00000
+pop of  12 Ca 3dxy        0.00000 | 1.00000       -1.00000
+pop of  12 Ca 3dyz        0.00000 | 1.00000       -1.00000
+pop of  12 Ca 3dz^2       0.00000 | 1.00000       -1.00000
+pop of  12 Ca 3dxz        0.00000 | 1.00000       -1.00000
+pop of  12 Ca 3dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4dxy        0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4dyz        0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4dz^2       0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4dxz        0.00000 | 1.00000       -1.00000
+pop of  12 Ca 4dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4s          0.00000 | 1.00000       -1.00000
+pop of  13 Ca 5s          0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4px         0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4py         0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4pz         0.00000 | 1.00000       -1.00000
+pop of  13 Ca 5px         0.00000 | 1.00000       -1.00000
+pop of  13 Ca 5py         0.00000 | 1.00000       -1.00000
+pop of  13 Ca 5pz         0.00000 | 1.00000       -1.00000
+pop of  13 Ca 3dxy        0.00000 | 1.00000       -1.00000
+pop of  13 Ca 3dyz        0.00000 | 1.00000       -1.00000
+pop of  13 Ca 3dz^2       0.00000 | 1.00000       -1.00000
+pop of  13 Ca 3dxz        0.00000 | 1.00000       -1.00000
+pop of  13 Ca 3dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4dxy        0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4dyz        0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4dz^2       0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4dxz        0.00000 | 1.00000       -1.00000
+pop of  13 Ca 4dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4s          0.00000 | 1.00000       -1.00000
+pop of  14 Ca 5s          0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4px         0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4py         0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4pz         0.00000 | 1.00000       -1.00000
+pop of  14 Ca 5px         0.00000 | 1.00000       -1.00000
+pop of  14 Ca 5py         0.00000 | 1.00000       -1.00000
+pop of  14 Ca 5pz         0.00000 | 1.00000       -1.00000
+pop of  14 Ca 3dxy        0.00000 | 1.00000       -1.00000
+pop of  14 Ca 3dyz        0.00000 | 1.00000       -1.00000
+pop of  14 Ca 3dz^2       0.00000 | 1.00000       -1.00000
+pop of  14 Ca 3dxz        0.00000 | 1.00000       -1.00000
+pop of  14 Ca 3dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4dxy        0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4dyz        0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4dz^2       0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4dxz        0.00000 | 1.00000       -1.00000
+pop of  14 Ca 4dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4s          0.00000 | 1.00000       -1.00000
+pop of  15 Ca 5s          0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4px         0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4py         0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4pz         0.00000 | 1.00000       -1.00000
+pop of  15 Ca 5px         0.00000 | 1.00000       -1.00000
+pop of  15 Ca 5py         0.00000 | 1.00000       -1.00000
+pop of  15 Ca 5pz         0.00000 | 1.00000       -1.00000
+pop of  15 Ca 3dxy        0.00000 | 1.00000       -1.00000
+pop of  15 Ca 3dyz        0.00000 | 1.00000       -1.00000
+pop of  15 Ca 3dz^2       0.00000 | 1.00000       -1.00000
+pop of  15 Ca 3dxz        0.00000 | 1.00000       -1.00000
+pop of  15 Ca 3dx2-y2     0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4dxy        0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4dyz        0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4dz^2       0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4dxz        0.00000 | 1.00000       -1.00000
+pop of  15 Ca 4dx2-y2     0.00000 | 1.00000       -1.00000
+In total                 41.70362 | 181.70362   -140.00000
+ ** Mulliken atomic charges    ( Nelec_alpha | Nelec_beta )    magnetism **
+charge of    0Cu1 =      2.09767  (     5.35646     11.54587 )     -6.18941
+charge of    1Cu1 =      2.09767  (     5.35646     11.54587 )     -6.18941
+charge of    2Cu2 =      2.09767  (     4.54587     12.35646 )     -7.81059
+charge of    3Cu2 =      2.09767  (     4.54587     12.35646 )     -7.81059
+charge of    4O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of    5O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of    6O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of    7O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of    8O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of    9O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of   10O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of   11O1 =     -4.47474  (     2.73737      7.73737 )     -5.00000
+charge of   12Ca =     -8.00000  (     0.00000     18.00000 )    -18.00000
+charge of   13Ca =     -8.00000  (     0.00000     18.00000 )    -18.00000
+charge of   14Ca =     -8.00000  (     0.00000     18.00000 )    -18.00000
+charge of   15Ca =     -8.00000  (     0.00000     18.00000 )    -18.00000
+    CPU time for collect_results   5976.11 sec, wall time    885.53 sec
+
+DMET: Fit vcor by dual function.
+beta = None
+fitter.imp_idxs = ['12, 37, 62, 87, 102, 113, 126, 137, 149, 162, 173, 186']
+fitter.det_idxs = []
+only fit Bogoliubov part = False
+only fit magnetic part = False
+fitter.vcor_frags initialized from global vcor.
+rdm1 target:
+impurity index 12, 37, 62, 87, 102, 113, 126, 137, 149, 162, 173, 186 :
+     0.97474      0.00224     -0.00995     -0.00995      0.01806     -0.00368      0.00368     -0.01806      0.01806      0.00908     -0.00139     -0.00368     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000
+     0.00224      0.97474     -0.00995     -0.00995     -0.00368      0.01806     -0.01806      0.00368      0.00139      0.00368     -0.01806     -0.00908     -0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000
+    -0.00995     -0.00995      0.11801      0.00216      0.15690      0.15690     -0.00413     -0.00413      0.00413     -0.15690     -0.00145     -0.00072     -0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000
+    -0.00995     -0.00995      0.00216      0.11801      0.00413      0.00413     -0.15690     -0.15690      0.00145      0.00072     -0.00413      0.15690     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000
+     0.01806     -0.00368      0.15690      0.00413      0.82830      0.00679      0.01260     -0.03403      0.03403      0.00363      0.00471     -0.00083     -0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000
+    -0.00368      0.01806      0.15690      0.00413      0.00679      0.82830     -0.03403      0.01260     -0.00083     -0.00679     -0.02675     -0.00536     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000
+     0.00368     -0.01806     -0.00413     -0.15690      0.01260     -0.03403      0.82830      0.00679      0.00471     -0.00083      0.03403      0.00363      0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000
+    -0.01806      0.00368     -0.00413     -0.15690     -0.03403      0.01260      0.00679      0.82830     -0.02675     -0.00536     -0.00083     -0.00679      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000
+     0.01806      0.00139      0.00413      0.00145      0.03403     -0.00083      0.00471     -0.02675      0.82830      0.00536     -0.00029     -0.00471     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00908      0.00368     -0.15690      0.00072      0.00363     -0.00679     -0.00083     -0.00536      0.00536      0.82830     -0.00471     -0.00029     -0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000
+    -0.00139     -0.01806     -0.00145     -0.00413      0.00471     -0.02675      0.03403     -0.00083     -0.00029     -0.00471      0.82830      0.00536     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000
+    -0.00368     -0.00908     -0.00072      0.15690     -0.00083     -0.00536      0.00363     -0.00679     -0.00471     -0.00029      0.00536      0.82830     -0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000      0.00000
+    -0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.88199     -0.00216      0.00995      0.00995      0.15690      0.00413     -0.00413     -0.15690      0.15690     -0.00145      0.00072      0.00413
+     0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00216      0.88199      0.00995      0.00995      0.00413      0.15690     -0.15690     -0.00413     -0.00072     -0.00413     -0.15690      0.00145
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00995      0.00995      0.02526     -0.00224      0.01806      0.01806      0.00368      0.00368     -0.00368     -0.01806      0.00908      0.00139
+    -0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00995      0.00995     -0.00224      0.02526     -0.00368     -0.00368     -0.01806     -0.01806     -0.00908     -0.00139      0.00368      0.01806
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.15690      0.00413      0.01806     -0.00368      0.17170     -0.03403     -0.01260      0.00679     -0.00679      0.02675     -0.00536      0.00083
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000      0.00413      0.15690      0.01806     -0.00368     -0.03403      0.17170      0.00679     -0.01260      0.00083      0.03403     -0.00363      0.00471
+     0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00413     -0.15690      0.00368     -0.01806     -0.01260      0.00679      0.17170     -0.03403     -0.00536      0.00083     -0.00679      0.02675
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.15690     -0.00413      0.00368     -0.01806      0.00679     -0.01260     -0.03403      0.17170     -0.00363      0.00471      0.00083      0.03403
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.15690     -0.00072     -0.00368     -0.00908     -0.00679      0.00083     -0.00536     -0.00363      0.17170     -0.00471      0.00029      0.00536
+     0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00145     -0.00413     -0.01806     -0.00139      0.02675      0.03403      0.00083      0.00471     -0.00471      0.17170      0.00536      0.00029
+     0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00072     -0.15690      0.00908      0.00368     -0.00536     -0.00363     -0.00679      0.00083      0.00029      0.00536      0.17170     -0.00471
+    -0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000      0.00413      0.00145      0.00139      0.01806      0.00083      0.00471      0.02675      0.03403      0.00536      0.00029     -0.00471      0.17170
+
+Electron number will be fitted towards DMET settings.
+n_phys_target  =   8.400000000000e+01
+n_quasi_target =   2.680000000000e+02
+Simultaneously fit vcor and mu (call kernel_full_param).
+
+find_mus_2step: 
+final mu_quasi =  6.87274e-11
+final mu_phys  =  3.50000e-01
+
+mu_quasi =       0.000000000069 , mu_phys =       0.350000000000
+max_cycle      = 300
+Test gradients with 10 random finite differences:
+df = -4.133399e-12 (analytical) , -3.979039e-12 (numerical)
+df = 7.765278e-13 (analytical) , 1.136868e-12 (numerical)
+df = 6.087064e-12 (analytical) , 6.025402e-12 (numerical)
+df = 4.807505e-12 (analytical) , 4.888534e-12 (numerical)
+df = 2.235492e-12 (analytical) , 2.160050e-12 (numerical)
+df = 1.144016e-12 (analytical) , 1.136868e-12 (numerical)
+df = -2.315999e-12 (analytical) , -2.160050e-12 (numerical)
+df = -2.929678e-12 (analytical) , -3.069545e-12 (numerical)
+df = -4.478444e-12 (analytical) , -4.661160e-12 (numerical)
+df = 3.583133e-12 (analytical) , 3.637979e-12 (numerical)
+
+BFGS used in minimizer
+  Iter      Dual Value          Dual Grad              Fit error         Step relative
+---------------------------------------------------------------------------------------
+err begin =       0.000000000000
+err end   =       0.000000000000
+Fitting idx number 12 < nao 268 , vcor+mu gauge not fixed.
+vcor:
+impurity index 12, 37, 62, 87, 102, 113, 126, 137, 149, 162, 173, 186 :
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+
+rdm1 target:
+impurity index 12, 37, 62, 87, 102, 113, 126, 137, 149, 162, 173, 186 :
+     0.97474      0.00224     -0.00995     -0.00995      0.01806     -0.00368      0.00368     -0.01806      0.01806      0.00908     -0.00139     -0.00368     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000
+     0.00224      0.97474     -0.00995     -0.00995     -0.00368      0.01806     -0.01806      0.00368      0.00139      0.00368     -0.01806     -0.00908     -0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000
+    -0.00995     -0.00995      0.11801      0.00216      0.15690      0.15690     -0.00413     -0.00413      0.00413     -0.15690     -0.00145     -0.00072     -0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000
+    -0.00995     -0.00995      0.00216      0.11801      0.00413      0.00413     -0.15690     -0.15690      0.00145      0.00072     -0.00413      0.15690     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000
+     0.01806     -0.00368      0.15690      0.00413      0.82830      0.00679      0.01260     -0.03403      0.03403      0.00363      0.00471     -0.00083     -0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000
+    -0.00368      0.01806      0.15690      0.00413      0.00679      0.82830     -0.03403      0.01260     -0.00083     -0.00679     -0.02675     -0.00536     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000
+     0.00368     -0.01806     -0.00413     -0.15690      0.01260     -0.03403      0.82830      0.00679      0.00471     -0.00083      0.03403      0.00363      0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000
+    -0.01806      0.00368     -0.00413     -0.15690     -0.03403      0.01260      0.00679      0.82830     -0.02675     -0.00536     -0.00083     -0.00679      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000
+     0.01806      0.00139      0.00413      0.00145      0.03403     -0.00083      0.00471     -0.02675      0.82830      0.00536     -0.00029     -0.00471     -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00908      0.00368     -0.15690      0.00072      0.00363     -0.00679     -0.00083     -0.00536      0.00536      0.82830     -0.00471     -0.00029     -0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000
+    -0.00139     -0.01806     -0.00145     -0.00413      0.00471     -0.02675      0.03403     -0.00083     -0.00029     -0.00471      0.82830      0.00536     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000
+    -0.00368     -0.00908     -0.00072      0.15690     -0.00083     -0.00536      0.00363     -0.00679     -0.00471     -0.00029      0.00536      0.82830     -0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000      0.00000
+    -0.00000     -0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.88199     -0.00216      0.00995      0.00995      0.15690      0.00413     -0.00413     -0.15690      0.15690     -0.00145      0.00072      0.00413
+     0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000     -0.00216      0.88199      0.00995      0.00995      0.00413      0.15690     -0.15690     -0.00413     -0.00072     -0.00413     -0.15690      0.00145
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00995      0.00995      0.02526     -0.00224      0.01806      0.01806      0.00368      0.00368     -0.00368     -0.01806      0.00908      0.00139
+    -0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00995      0.00995     -0.00224      0.02526     -0.00368     -0.00368     -0.01806     -0.01806     -0.00908     -0.00139      0.00368      0.01806
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.15690      0.00413      0.01806     -0.00368      0.17170     -0.03403     -0.01260      0.00679     -0.00679      0.02675     -0.00536      0.00083
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000      0.00413      0.15690      0.01806     -0.00368     -0.03403      0.17170      0.00679     -0.01260      0.00083      0.03403     -0.00363      0.00471
+     0.00000      0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00413     -0.15690      0.00368     -0.01806     -0.01260      0.00679      0.17170     -0.03403     -0.00536      0.00083     -0.00679      0.02675
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.15690     -0.00413      0.00368     -0.01806      0.00679     -0.01260     -0.03403      0.17170     -0.00363      0.00471      0.00083      0.03403
+    -0.00000      0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.15690     -0.00072     -0.00368     -0.00908     -0.00679      0.00083     -0.00536     -0.00363      0.17170     -0.00471      0.00029      0.00536
+     0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00000     -0.00000     -0.00000     -0.00000     -0.00145     -0.00413     -0.01806     -0.00139      0.02675      0.03403      0.00083      0.00471     -0.00471      0.17170      0.00536      0.00029
+     0.00000     -0.00000     -0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000      0.00000     -0.00000     -0.00000      0.00000      0.00072     -0.15690      0.00908      0.00368     -0.00536     -0.00363     -0.00679      0.00083      0.00029      0.00536      0.17170     -0.00471
+    -0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000      0.00000     -0.00000      0.00000      0.00000      0.00413      0.00145      0.00139      0.01806      0.00083      0.00471      0.02675      0.03403      0.00536      0.00029     -0.00471      0.17170
+
+
+rdm1 fitted:
+impurity index 12, 37, 62, 87, 102, 113, 126, 137, 149, 162, 173, 186 :
+     0.97474      0.00224     -0.00995     -0.00995      0.01806     -0.00368      0.00368     -0.01806      0.01806      0.00908     -0.00139     -0.00368      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00224      0.97474     -0.00995     -0.00995     -0.00368      0.01806     -0.01806      0.00368      0.00139      0.00368     -0.01806     -0.00908      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+    -0.00995     -0.00995      0.11801      0.00216      0.15690      0.15690     -0.00413     -0.00413      0.00413     -0.15690     -0.00145     -0.00072      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+    -0.00995     -0.00995      0.00216      0.11801      0.00413      0.00413     -0.15690     -0.15690      0.00145      0.00072     -0.00413      0.15690      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.01806     -0.00368      0.15690      0.00413      0.82830      0.00679      0.01260     -0.03403      0.03403      0.00363      0.00471     -0.00083      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+    -0.00368      0.01806      0.15690      0.00413      0.00679      0.82830     -0.03403      0.01260     -0.00083     -0.00679     -0.02675     -0.00536      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00368     -0.01806     -0.00413     -0.15690      0.01260     -0.03403      0.82830      0.00679      0.00471     -0.00083      0.03403      0.00363      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+    -0.01806      0.00368     -0.00413     -0.15690     -0.03403      0.01260      0.00679      0.82830     -0.02675     -0.00536     -0.00083     -0.00679      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.01806      0.00139      0.00413      0.00145      0.03403     -0.00083      0.00471     -0.02675      0.82830      0.00536     -0.00029     -0.00471      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00908      0.00368     -0.15690      0.00072      0.00363     -0.00679     -0.00083     -0.00536      0.00536      0.82830     -0.00471     -0.00029      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+    -0.00139     -0.01806     -0.00145     -0.00413      0.00471     -0.02675      0.03403     -0.00083     -0.00029     -0.00471      0.82830      0.00536      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+    -0.00368     -0.00908     -0.00072      0.15690     -0.00083     -0.00536      0.00363     -0.00679     -0.00471     -0.00029      0.00536      0.82830      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.88199     -0.00216      0.00995      0.00995      0.15690      0.00413     -0.00413     -0.15690      0.15690     -0.00145      0.00072      0.00413
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.00216      0.88199      0.00995      0.00995      0.00413      0.15690     -0.15690     -0.00413     -0.00072     -0.00413     -0.15690      0.00145
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00995      0.00995      0.02526     -0.00224      0.01806      0.01806      0.00368      0.00368     -0.00368     -0.01806      0.00908      0.00139
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00995      0.00995     -0.00224      0.02526     -0.00368     -0.00368     -0.01806     -0.01806     -0.00908     -0.00139      0.00368      0.01806
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.15690      0.00413      0.01806     -0.00368      0.17170     -0.03403     -0.01260      0.00679     -0.00679      0.02675     -0.00536      0.00083
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00413      0.15690      0.01806     -0.00368     -0.03403      0.17170      0.00679     -0.01260      0.00083      0.03403     -0.00363      0.00471
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.00413     -0.15690      0.00368     -0.01806     -0.01260      0.00679      0.17170     -0.03403     -0.00536      0.00083     -0.00679      0.02675
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.15690     -0.00413      0.00368     -0.01806      0.00679     -0.01260     -0.03403      0.17170     -0.00363      0.00471      0.00083      0.03403
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.15690     -0.00072     -0.00368     -0.00908     -0.00679      0.00083     -0.00536     -0.00363      0.17170     -0.00471      0.00029      0.00536
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000     -0.00145     -0.00413     -0.01806     -0.00139      0.02675      0.03403      0.00083      0.00471     -0.00471      0.17170      0.00536      0.00029
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00072     -0.15690      0.00908      0.00368     -0.00536     -0.00363     -0.00679      0.00083      0.00029      0.00536      0.17170     -0.00471
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00000      0.00413      0.00145      0.00139      0.01806      0.00083      0.00471      0.02675      0.03403      0.00536      0.00029     -0.00471      0.17170
+
+mu_quasi =  6.87274e-11 , mu_phys =  3.50000e-01
+n_quasi  =  2.68000e+02 , n_phys  =  8.40000e+01
+    CPU time for fit vcor    623.12 sec, wall time     43.25 sec
+residue (begin) =       0.000000000000
+residue (end)   =       0.000000000000
+
+
+@-------------------------------------------------------------------------------@
+|---------------------------- DMET iteration history ---------------------------|
+@-------------------------------------------------------------------------------@
+
+cycle               energy               dE   rdm1 fit error            nelec            drdm1            dvcor
+    0      -556.5388107301       -5.565e+02        3.158e-13        8.341e+01        1.000e+00        0.000e+00
+---------------------------------------------------------------------------------
+
+    CPU time for cycle= 0   6784.12 sec, wall time   1008.92 sec
+Convergence of rdm1 with DIIS:        1.000e+00
+*****************************************************************************************************
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: DMET not converge after     1 cycles
+
+--------------------------------------------------------------------------------
+
+
+DMET: lattice mean-field problem (F + u):
+chemical potential fitting, target =       0.156716417910
+before fitting, mu =       0.434755296190
+before fitting, f(x) =       0.156716417910
+after fitting, mu =       0.434755296190
+after fitting, f(x) =       0.156716417910
+
+local density matrix (mean-field): alpha, beta and pairing 
+[[ 0.105  -0.      0.     ...  0.      0.      0.    ]
+ [-0.      0.     -0.     ...  0.     -0.      0.    ]
+ [ 0.     -0.      0.1058 ...  0.     -0.      0.    ]
+ ...
+ [ 0.      0.      0.     ...  0.      0.      0.    ]
+ [ 0.     -0.     -0.     ...  0.      0.      0.    ]
+ [ 0.      0.      0.     ...  0.      0.      0.    ]]
+[[ 0.122  -0.     -0.     ... -0.      0.     -0.    ]
+ [-0.      0.     -0.     ... -0.     -0.      0.    ]
+ [-0.     -0.      0.1212 ... -0.      0.     -0.    ]
+ ...
+ [-0.     -0.     -0.     ...  0.      0.      0.    ]
+ [ 0.     -0.      0.     ...  0.      0.     -0.    ]
+ [-0.      0.     -0.     ...  0.     -0.      0.    ]]
+[[ 0.  0.  0. ...  0.  0. -0.]
+ [ 0.  0.  0. ...  0.  0.  0.]
+ [ 0.  0.  0. ...  0.  0.  0.]
+ ...
+ [ 0.  0.  0. ...  0.  0.  0.]
+ [ 0.  0.  0. ...  0.  0.  0.]
+ [ 0.  0.  0. ...  0.  0.  0.]]
+e_mf  =      -1044.1286
+homo  =     -0.15018995
+lumo  =      0.15018995
+gap   =      0.30037989
+nelec =              84
+
+ ** Mulliken pop            alpha | beta         magnetism **
+pop of  0 Cu1 4s          0.10496 | 0.12203       -0.01707
+pop of  0 Cu1 5s          0.00000 | 0.00000        0.00000
+pop of  0 Cu1 4px         0.10579 | 0.12125       -0.01545
+pop of  0 Cu1 4py         0.10579 | 0.12125       -0.01545
+pop of  0 Cu1 4pz         0.09054 | 0.09234       -0.00180
+pop of  0 Cu1 5px         0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 5py         0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 5pz         0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 3dxy        0.99995 | 0.99994        0.00001
+pop of  0 Cu1 3dyz        0.99978 | 0.99970        0.00009
+pop of  0 Cu1 3dz^2       0.97513 | 0.97166        0.00347
+pop of  0 Cu1 3dxz        0.99978 | 0.99970        0.00009
+pop of  0 Cu1 3dx2-y2     0.97474 | 0.11801        0.85672
+pop of  0 Cu1 4dxy        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dyz        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dxz        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f-3        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f-2        0.00000 | -0.00000       0.00000
+pop of  0 Cu1 4f-1        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f+0        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f+1        0.00000 | 0.00000       -0.00000
+pop of  0 Cu1 4f+2        0.00000 | -0.00000       0.00000
+pop of  0 Cu1 4f+3        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4s          0.10496 | 0.12203       -0.01707
+pop of  1 Cu1 5s          0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4px         0.10579 | 0.12125       -0.01545
+pop of  1 Cu1 4py         0.10579 | 0.12125       -0.01545
+pop of  1 Cu1 4pz         0.09054 | 0.09234       -0.00180
+pop of  1 Cu1 5px         0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 5py         0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 5pz         0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 3dxy        0.99995 | 0.99994        0.00001
+pop of  1 Cu1 3dyz        0.99978 | 0.99970        0.00009
+pop of  1 Cu1 3dz^2       0.97513 | 0.97166        0.00347
+pop of  1 Cu1 3dxz        0.99978 | 0.99970        0.00009
+pop of  1 Cu1 3dx2-y2     0.97474 | 0.11801        0.85672
+pop of  1 Cu1 4dxy        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dyz        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dxz        0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  1 Cu1 4f-3        0.00000 | 0.00000        0.00000
+pop of  1 Cu1 4f-2        0.00000 | -0.00000       0.00000
+pop of  1 Cu1 4f-1        0.00000 | -0.00000       0.00000
+pop of  1 Cu1 4f+0        0.00000 | -0.00000       0.00000
+pop of  1 Cu1 4f+1        0.00000 | 0.00000        0.00000
+pop of  1 Cu1 4f+2        0.00000 | 0.00000        0.00000
+pop of  1 Cu1 4f+3        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4s          0.12203 | 0.10496        0.01707
+pop of  2 Cu2 5s          0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4px         0.12125 | 0.10579        0.01545
+pop of  2 Cu2 4py         0.12125 | 0.10579        0.01545
+pop of  2 Cu2 4pz         0.09234 | 0.09054        0.00180
+pop of  2 Cu2 5px         0.00000 | 0.00000        0.00000
+pop of  2 Cu2 5py         0.00000 | 0.00000        0.00000
+pop of  2 Cu2 5pz         0.00000 | 0.00000        0.00000
+pop of  2 Cu2 3dxy        0.99994 | 0.99995       -0.00001
+pop of  2 Cu2 3dyz        0.99970 | 0.99978       -0.00009
+pop of  2 Cu2 3dz^2       0.97166 | 0.97513       -0.00347
+pop of  2 Cu2 3dxz        0.99970 | 0.99978       -0.00009
+pop of  2 Cu2 3dx2-y2     0.11801 | 0.97474       -0.85672
+pop of  2 Cu2 4dxy        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dyz        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dz^2       0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dxz        0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  2 Cu2 4f-3        0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4f-2        0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4f-1        0.00000 | 0.00000       -0.00000
+pop of  2 Cu2 4f+0        0.00000 | -0.00000       0.00000
+pop of  2 Cu2 4f+1        0.00000 | -0.00000       0.00000
+pop of  2 Cu2 4f+2        0.00000 | -0.00000       0.00000
+pop of  2 Cu2 4f+3        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4s          0.12203 | 0.10496        0.01707
+pop of  3 Cu2 5s          0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4px         0.12125 | 0.10579        0.01545
+pop of  3 Cu2 4py         0.12125 | 0.10579        0.01545
+pop of  3 Cu2 4pz         0.09234 | 0.09054        0.00180
+pop of  3 Cu2 5px         0.00000 | 0.00000        0.00000
+pop of  3 Cu2 5py         0.00000 | 0.00000        0.00000
+pop of  3 Cu2 5pz         0.00000 | -0.00000       0.00000
+pop of  3 Cu2 3dxy        0.99994 | 0.99995       -0.00001
+pop of  3 Cu2 3dyz        0.99970 | 0.99978       -0.00009
+pop of  3 Cu2 3dz^2       0.97166 | 0.97513       -0.00347
+pop of  3 Cu2 3dxz        0.99970 | 0.99978       -0.00009
+pop of  3 Cu2 3dx2-y2     0.11801 | 0.97474       -0.85672
+pop of  3 Cu2 4dxy        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dyz        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dz^2       0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dxz        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4f-3        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f-2        0.00000 | 0.00000        0.00000
+pop of  3 Cu2 4f-1        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f+0        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f+1        0.00000 | -0.00000       0.00000
+pop of  3 Cu2 4f+2        0.00000 | 0.00000       -0.00000
+pop of  3 Cu2 4f+3        0.00000 | 0.00000       -0.00000
+pop of  4 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  4 O1 2px          0.97225 | 0.97225        0.00000
+pop of  4 O1 2py          0.82830 | 0.82830        0.00000
+pop of  4 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  4 O1 3px          0.00000 | 0.00000        0.00000
+pop of  4 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  4 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  4 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  4 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  4 O1 3dz^2        0.00000 | 0.00000        0.00000
+pop of  4 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  4 O1 3dx2-y2      0.00000 | 0.00000       -0.00000
+pop of  5 O1 3s           0.00000 | 0.00000        0.00000
+pop of  5 O1 2px          0.82830 | 0.82830        0.00000
+pop of  5 O1 2py          0.97225 | 0.97225       -0.00000
+pop of  5 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  5 O1 3px          0.00000 | 0.00000        0.00000
+pop of  5 O1 3py          0.00000 | 0.00000        0.00000
+pop of  5 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  5 O1 3dxy         0.00000 | -0.00000       0.00000
+pop of  5 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  5 O1 3dz^2        0.00000 | 0.00000       -0.00000
+pop of  5 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  5 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  6 O1 3s           0.00000 | 0.00000        0.00000
+pop of  6 O1 2px          0.97225 | 0.97225       -0.00000
+pop of  6 O1 2py          0.82830 | 0.82830        0.00000
+pop of  6 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  6 O1 3px          0.00000 | 0.00000        0.00000
+pop of  6 O1 3py          0.00000 | 0.00000        0.00000
+pop of  6 O1 3pz          0.00000 | 0.00000       -0.00000
+pop of  6 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  6 O1 3dyz         0.00000 | 0.00000       -0.00000
+pop of  6 O1 3dz^2        0.00000 | 0.00000       -0.00000
+pop of  6 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  6 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  7 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  7 O1 2px          0.82830 | 0.82830        0.00000
+pop of  7 O1 2py          0.97225 | 0.97225        0.00000
+pop of  7 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  7 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  7 O1 3py          0.00000 | 0.00000        0.00000
+pop of  7 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  7 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  7 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  7 O1 3dz^2        0.00000 | -0.00000       0.00000
+pop of  7 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  7 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  8 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  8 O1 2px          0.82830 | 0.82830        0.00000
+pop of  8 O1 2py          0.97225 | 0.97225       -0.00000
+pop of  8 O1 2pz          0.93682 | 0.93682        0.00000
+pop of  8 O1 3px          0.00000 | 0.00000       -0.00000
+pop of  8 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  8 O1 3pz          0.00000 | 0.00000       -0.00000
+pop of  8 O1 3dxy         0.00000 | 0.00000       -0.00000
+pop of  8 O1 3dyz         0.00000 | 0.00000        0.00000
+pop of  8 O1 3dz^2        0.00000 | 0.00000        0.00000
+pop of  8 O1 3dxz         0.00000 | 0.00000        0.00000
+pop of  8 O1 3dx2-y2      0.00000 | 0.00000        0.00000
+pop of  9 O1 3s           0.00000 | 0.00000       -0.00000
+pop of  9 O1 2px          0.97225 | 0.97225        0.00000
+pop of  9 O1 2py          0.82830 | 0.82830        0.00000
+pop of  9 O1 2pz          0.93682 | 0.93682       -0.00000
+pop of  9 O1 3px          0.00000 | 0.00000        0.00000
+pop of  9 O1 3py          0.00000 | 0.00000       -0.00000
+pop of  9 O1 3pz          0.00000 | 0.00000        0.00000
+pop of  9 O1 3dxy         0.00000 | 0.00000        0.00000
+pop of  9 O1 3dyz         0.00000 | -0.00000       0.00000
+pop of  9 O1 3dz^2        0.00000 | -0.00000       0.00000
+pop of  9 O1 3dxz         0.00000 | -0.00000       0.00000
+pop of  9 O1 3dx2-y2      0.00000 | 0.00000       -0.00000
+pop of  10 O1 3s          0.00000 | 0.00000        0.00000
+pop of  10 O1 2px         0.82830 | 0.82830        0.00000
+pop of  10 O1 2py         0.97225 | 0.97225        0.00000
+pop of  10 O1 2pz         0.93682 | 0.93682        0.00000
+pop of  10 O1 3px         0.00000 | 0.00000        0.00000
+pop of  10 O1 3py         0.00000 | 0.00000        0.00000
+pop of  10 O1 3pz         0.00000 | 0.00000        0.00000
+pop of  10 O1 3dxy        0.00000 | 0.00000        0.00000
+pop of  10 O1 3dyz        0.00000 | -0.00000       0.00000
+pop of  10 O1 3dz^2       0.00000 | 0.00000       -0.00000
+pop of  10 O1 3dxz        0.00000 | 0.00000        0.00000
+pop of  10 O1 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  11 O1 3s          0.00000 | 0.00000        0.00000
+pop of  11 O1 2px         0.97225 | 0.97225        0.00000
+pop of  11 O1 2py         0.82830 | 0.82830        0.00000
+pop of  11 O1 2pz         0.93682 | 0.93682        0.00000
+pop of  11 O1 3px         0.00000 | 0.00000       -0.00000
+pop of  11 O1 3py         0.00000 | 0.00000        0.00000
+pop of  11 O1 3pz         0.00000 | 0.00000        0.00000
+pop of  11 O1 3dxy        0.00000 | 0.00000        0.00000
+pop of  11 O1 3dyz        0.00000 | 0.00000        0.00000
+pop of  11 O1 3dz^2       0.00000 | 0.00000       -0.00000
+pop of  11 O1 3dxz        0.00000 | 0.00000        0.00000
+pop of  11 O1 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  12 Ca 4s          0.07410 | 0.07410       -0.00000
+pop of  12 Ca 5s          0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4px         0.00000 | 0.00000        0.00000
+pop of  12 Ca 4py         0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  12 Ca 5px         0.00000 | 0.00000        0.00000
+pop of  12 Ca 5py         0.00000 | 0.00000       -0.00000
+pop of  12 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  12 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  12 Ca 3dyz        0.00000 | 0.00000       -0.00000
+pop of  12 Ca 3dz^2       0.00000 | -0.00000       0.00000
+pop of  12 Ca 3dxz        0.00000 | 0.00000        0.00000
+pop of  12 Ca 3dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4dxy        0.00000 | 0.00000        0.00000
+pop of  12 Ca 4dyz        0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  12 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  12 Ca 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  13 Ca 4s          0.07410 | 0.07410        0.00000
+pop of  13 Ca 5s          0.00000 | -0.00000       0.00000
+pop of  13 Ca 4px         0.00000 | 0.00000       -0.00000
+pop of  13 Ca 4py         0.00000 | 0.00000        0.00000
+pop of  13 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  13 Ca 5px         0.00000 | 0.00000        0.00000
+pop of  13 Ca 5py         0.00000 | 0.00000       -0.00000
+pop of  13 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  13 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 3dyz        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 3dz^2       0.00000 | 0.00000        0.00000
+pop of  13 Ca 3dxz        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  13 Ca 4dxy        0.00000 | 0.00000       -0.00000
+pop of  13 Ca 4dyz        0.00000 | 0.00000        0.00000
+pop of  13 Ca 4dz^2       0.00000 | -0.00000       0.00000
+pop of  13 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  13 Ca 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  14 Ca 4s          0.07410 | 0.07410        0.00000
+pop of  14 Ca 5s          0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4px         0.00000 | 0.00000        0.00000
+pop of  14 Ca 4py         0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  14 Ca 5px         0.00000 | 0.00000        0.00000
+pop of  14 Ca 5py         0.00000 | 0.00000        0.00000
+pop of  14 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  14 Ca 3dyz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dz^2       0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dxz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 3dx2-y2     0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4dxy        0.00000 | 0.00000        0.00000
+pop of  14 Ca 4dyz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 4dz^2       0.00000 | 0.00000       -0.00000
+pop of  14 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  14 Ca 4dx2-y2     0.00000 | 0.00000        0.00000
+pop of  15 Ca 4s          0.07410 | 0.07410       -0.00000
+pop of  15 Ca 5s          0.00000 | 0.00000        0.00000
+pop of  15 Ca 4px         0.00000 | 0.00000       -0.00000
+pop of  15 Ca 4py         0.00000 | 0.00000        0.00000
+pop of  15 Ca 4pz         0.00000 | 0.00000        0.00000
+pop of  15 Ca 5px         0.00000 | 0.00000       -0.00000
+pop of  15 Ca 5py         0.00000 | 0.00000        0.00000
+pop of  15 Ca 5pz         0.00000 | 0.00000        0.00000
+pop of  15 Ca 3dxy        0.00000 | 0.00000       -0.00000
+pop of  15 Ca 3dyz        0.00000 | 0.00000       -0.00000
+pop of  15 Ca 3dz^2       0.00000 | 0.00000        0.00000
+pop of  15 Ca 3dxz        0.00000 | 0.00000       -0.00000
+pop of  15 Ca 3dx2-y2     0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dxy        0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dyz        0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dz^2       0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dxz        0.00000 | 0.00000        0.00000
+pop of  15 Ca 4dx2-y2     0.00000 | 0.00000       -0.00000
+In total                 42.00000 | 42.00000       0.00000
+ ** Mulliken atomic charges    ( Nelec_alpha | Nelec_beta )    magnetism **
+charge of    0Cu1 =      9.09767  (     5.35646      4.54587 )      0.81059
+charge of    1Cu1 =      9.09767  (     5.35646      4.54587 )      0.81059
+charge of    2Cu2 =      9.09767  (     4.54587      5.35646 )     -0.81059
+charge of    3Cu2 =      9.09767  (     4.54587      5.35646 )     -0.81059
+charge of    4O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of    5O1 =      0.52526  (     2.73737      2.73737 )     -0.00000
+charge of    6O1 =      0.52526  (     2.73737      2.73737 )     -0.00000
+charge of    7O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of    8O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of    9O1 =      0.52526  (     2.73737      2.73737 )     -0.00000
+charge of   10O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of   11O1 =      0.52526  (     2.73737      2.73737 )      0.00000
+charge of   12Ca =      9.85181  (     0.07410      0.07410 )     -0.00000
+charge of   13Ca =      9.85181  (     0.07410      0.07410 )      0.00000
+charge of   14Ca =      9.85181  (     0.07410      0.07410 )      0.00000
+charge of   15Ca =      9.85181  (     0.07410      0.07410 )     -0.00000
+
+    CPU time for dmet kernel   6824.53 sec, wall time   1011.55 sec
+
+E (DMET): -556.5388107301077 
+
+finished

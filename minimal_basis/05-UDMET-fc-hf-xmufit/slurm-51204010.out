@@ -1,0 +1,1174 @@
+/resnick/groups/changroup/members/syuan/data/beta-eff/CCO/0GPa/test-energy/minimal_basis/UDMET-fc-hf-xmufit
+Fri Jul  4 06:32:14 PM PDT 2025
+
+       libmamba version : 2.1.0
+          mamba version : 2.1.0
+           curl version : libcurl/8.13.0 OpenSSL/3.5.0 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.64.0
+     libarchive version : libarchive 3.7.7 zlib/1.3.1 liblzma/5.6.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.6
+       envs directories : /central/groups/changroup/scratch/syuan/miniconda3/envs
+          package cache : /central/groups/changroup/scratch/syuan/miniconda3/pkgs
+                          /central/home/syuan/.mamba/pkgs
+            environment : pyscf-v2.7.0 (active)
+           env location : /central/groups/changroup/scratch/syuan/miniconda3/envs/pyscf-v2.7.0
+      user config files : /home/syuan/.mambarc
+ populated config files : /home/syuan/.condarc
+                          /central/groups/changroup/scratch/syuan/miniconda3/.condarc
+       virtual packages : __unix=0=0
+                          __linux=5.14.0=0
+                          __glibc=2.34=0
+                          __archspec=1=x86_64_v4
+               channels : https://repo.anaconda.com/pkgs/main/linux-64
+                          https://repo.anaconda.com/pkgs/main/noarch
+                          https://repo.anaconda.com/pkgs/r/linux-64
+                          https://repo.anaconda.com/pkgs/r/noarch
+                          https://conda.anaconda.org/conda-forge/linux-64
+                          https://conda.anaconda.org/conda-forge/noarch
+                          https://repo.anaconda.com/pkgs/main/linux-64
+                          https://repo.anaconda.com/pkgs/main/noarch
+                          https://repo.anaconda.com/pkgs/r/linux-64
+                          https://repo.anaconda.com/pkgs/r/noarch
+       base environment : /central/groups/changroup/scratch/syuan/miniconda3
+               platform : linux-64
+List of packages in environment: "/central/groups/changroup/scratch/syuan/miniconda3/envs/pyscf-v2.7.0"
+
+  Name                       Version       Build                    Channel    
+─────────────────────────────────────────────────────────────────────────────────
+  _libgcc_mutex              0.1           conda_forge              conda-forge
+  _openmp_mutex              4.5           2_gnu                    conda-forge
+  alsa-lib                   1.2.14        hb9d3cd8_0               conda-forge
+  binutils_impl_linux-64     2.43          h4bf12b8_4               conda-forge
+  brotli                     1.1.0         hb9d3cd8_2               conda-forge
+  brotli-bin                 1.1.0         hb9d3cd8_2               conda-forge
+  bzip2                      1.0.8         h4bc722e_7               conda-forge
+  c-ares                     1.34.5        hb9d3cd8_0               conda-forge
+  ca-certificates            2025.4.26     hbd8a1cb_0               conda-forge
+  cached-property            1.5.2         hd8ed1ab_1               conda-forge
+  cached_property            1.5.2         pyha770c72_1             conda-forge
+  cairo                      1.18.4        h3394656_0               conda-forge
+  cmake                      4.0.2         h74e3db0_0               conda-forge
+  contourpy                  1.3.2         py310h3788b33_0          conda-forge
+  cycler                     0.12.1        pyhd8ed1ab_1             conda-forge
+  cyrus-sasl                 2.1.27        h54b06d7_7               conda-forge
+  dbus                       1.16.2        h3c4dab8_0               conda-forge
+  double-conversion          3.3.1         h5888daf_0               conda-forge
+  font-ttf-dejavu-sans-mono  2.37          hab24e00_0               conda-forge
+  font-ttf-inconsolata       3.000         h77eed37_0               conda-forge
+  font-ttf-source-code-pro   2.038         h77eed37_0               conda-forge
+  font-ttf-ubuntu            0.83          h77eed37_3               conda-forge
+  fontconfig                 2.15.0        h7e30c49_1               conda-forge
+  fonts-conda-ecosystem      1             0                        conda-forge
+  fonts-conda-forge          1             0                        conda-forge
+  fonttools                  4.58.0        py310h89163eb_0          conda-forge
+  freetype                   2.13.3        ha770c72_1               conda-forge
+  gcc                        13.3.0        h9576a4e_2               conda-forge
+  gcc_impl_linux-64          13.3.0        h1e990d8_2               conda-forge
+  gfortran                   13.3.0        h9576a4e_2               conda-forge
+  gfortran_impl_linux-64     13.3.0        h84c1745_2               conda-forge
+  graphite2                  1.3.13        h59595ed_1003            conda-forge
+  h5py                       3.13.0        nompi_py310h2a0e991_101  conda-forge
+  harfbuzz                   11.2.1        h3beb420_0               conda-forge
+  hdf5                       1.14.6        nompi_h2d575fe_101       conda-forge
+  icu                        75.1          he02047a_0               conda-forge
+  kernel-headers_linux-64    3.10.0        he073ed8_18              conda-forge
+  keyutils                   1.6.1         h166bdaf_0               conda-forge
+  kiwisolver                 1.4.7         py310h3788b33_0          conda-forge
+  krb5                       1.21.3        h659f571_0               conda-forge
+  lcms2                      2.17          h717163a_0               conda-forge
+  ld_impl_linux-64           2.43          h712a8e2_4               conda-forge
+  lerc                       4.0.0         h0aef613_1               conda-forge
+  libaec                     1.1.3         h59595ed_0               conda-forge
+  libblas                    3.9.0         31_h59b9bed_openblas     conda-forge
+  libbrotlicommon            1.1.0         hb9d3cd8_2               conda-forge
+  libbrotlidec               1.1.0         hb9d3cd8_2               conda-forge
+  libbrotlienc               1.1.0         hb9d3cd8_2               conda-forge
+  libcblas                   3.9.0         31_he106b2a_openblas     conda-forge
+  libclang-cpp20.1           20.1.5        default_h1df26ce_1       conda-forge
+  libclang13                 20.1.5        default_he06ed0a_1       conda-forge
+  libcups                    2.3.3         h4637d8d_4               conda-forge
+  libcurl                    8.13.0        h332b0f4_0               conda-forge
+  libdeflate                 1.24          h86f0d12_0               conda-forge
+  libdrm                     2.4.124       hb9d3cd8_0               conda-forge
+  libedit                    3.1.20250104  pl5321h7949ede_0         conda-forge
+  libegl                     1.7.0         ha4b6fd6_2               conda-forge
+  libev                      4.33          hd590300_2               conda-forge
+  libexpat                   2.7.0         h5888daf_0               conda-forge
+  libffi                     3.4.6         h2dba641_1               conda-forge
+  libfreetype                2.13.3        ha770c72_1               conda-forge
+  libfreetype6               2.13.3        h48d6fc4_1               conda-forge
+  libgcc                     15.1.0        h767d61c_2               conda-forge
+  libgcc-devel_linux-64      13.3.0        hc03c837_102             conda-forge
+  libgcc-ng                  15.1.0        h69a702a_2               conda-forge
+  libgfortran                15.1.0        h69a702a_2               conda-forge
+  libgfortran5               15.1.0        hcea5267_2               conda-forge
+  libgl                      1.7.0         ha4b6fd6_2               conda-forge
+  libglib                    2.84.2        h3618099_0               conda-forge
+  libglvnd                   1.7.0         ha4b6fd6_2               conda-forge
+  libglx                     1.7.0         ha4b6fd6_2               conda-forge
+  libgomp                    15.1.0        h767d61c_2               conda-forge
+  libiconv                   1.18          h4ce23a2_1               conda-forge
+  libjpeg-turbo              3.1.0         hb9d3cd8_0               conda-forge
+  liblapack                  3.9.0         31_h7ac8fdf_openblas     conda-forge
+  libllvm20                  20.1.5        he9d0ab4_0               conda-forge
+  liblzma                    5.8.1         hb9d3cd8_1               conda-forge
+  libnghttp2                 1.64.0        h161d5f1_0               conda-forge
+  libnsl                     2.0.1         hd590300_0               conda-forge
+  libntlm                    1.8           hb9d3cd8_0               conda-forge
+  libopenblas                0.3.29        pthreads_h94d23a6_0      conda-forge
+  libopengl                  1.7.0         ha4b6fd6_2               conda-forge
+  libpciaccess               0.18          hd590300_0               conda-forge
+  libpng                     1.6.47        h943b412_0               conda-forge
+  libpq                      17.5          h27ae623_0               conda-forge
+  libsanitizer               13.3.0        he8ea267_2               conda-forge
+  libsqlite                  3.49.2        hee588c1_0               conda-forge
+  libssh2                    1.11.1        hcf80075_0               conda-forge
+  libstdcxx                  15.1.0        h8f9b012_2               conda-forge
+  libstdcxx-ng               15.1.0        h4852527_2               conda-forge
+  libtiff                    4.7.0         hf01ce69_5               conda-forge
+  libuuid                    2.38.1        h0b41bf4_0               conda-forge
+  libuv                      1.50.0        hb9d3cd8_0               conda-forge
+  libwebp-base               1.5.0         h851e524_0               conda-forge
+  libxcb                     1.17.0        h8a09558_0               conda-forge
+  libxcrypt                  4.4.36        hd590300_1               conda-forge
+  libxkbcommon               1.10.0        h65c71a3_0               conda-forge
+  libxml2                    2.13.8        h4bc477f_0               conda-forge
+  libxslt                    1.1.39        h76b75d6_0               conda-forge
+  libzlib                    1.3.1         hb9d3cd8_2               conda-forge
+  matplotlib                 3.10.3        py310hff52083_0          conda-forge
+  matplotlib-base            3.10.3        py310h68603db_0          conda-forge
+  mpi4py                     4.0.3         pypi_0                   pypi       
+  munkres                    1.1.4         pyh9f0ad1d_0             conda-forge
+  ncurses                    6.5           h2d0b736_3               conda-forge
+  numpy                      2.2.6         py310hefbff90_0          conda-forge
+  openjpeg                   2.5.3         h5fbd93e_0               conda-forge
+  openldap                   2.6.10        he970967_0               conda-forge
+  openssl                    3.5.0         h7b32b05_1               conda-forge
+  packaging                  25.0          pyh29332c3_1             conda-forge
+  pandas                     2.2.3         py310h5eaa309_3          conda-forge
+  pcre2                      10.45         hc749103_0               conda-forge
+  pillow                     11.2.1        py310h7e6dc6c_0          conda-forge
+  pip                        25.1.1        pyh8b19718_0             conda-forge
+  pixman                     0.46.0        h29eaf8c_0               conda-forge
+  pthread-stubs              0.4           hb9d3cd8_1002            conda-forge
+  pyparsing                  3.2.3         pyhd8ed1ab_1             conda-forge
+  pyscf                      2.7.0         pypi_0                   pypi       
+  pyside6                    6.9.0         py310hfd10a26_0          conda-forge
+  python                     3.10.17       hd6af730_0_cpython       conda-forge
+  python-dateutil            2.9.0.post0   pyhff2d567_1             conda-forge
+  python-tzdata              2025.2        pyhd8ed1ab_0             conda-forge
+  python_abi                 3.10          7_cp310                  conda-forge
+  pytz                       2025.2        pyhd8ed1ab_0             conda-forge
+  qhull                      2020.2        h434a139_5               conda-forge
+  qt6-main                   6.9.0         h0384650_3               conda-forge
+  readline                   8.2           h8c095d6_2               conda-forge
+  rhash                      1.4.6         hb9d3cd8_0               conda-forge
+  scipy                      1.15.2        py310h1d65ade_0          conda-forge
+  setuptools                 80.8.0        pyhff2d567_0             conda-forge
+  six                        1.17.0        pyhd8ed1ab_0             conda-forge
+  sysroot_linux-64           2.17          h0157908_18              conda-forge
+  tk                         8.6.13        noxft_h4845f30_101       conda-forge
+  tornado                    6.5.1         py310ha75aee5_0          conda-forge
+  tzdata                     2025b         h78e105d_0               conda-forge
+  unicodedata2               16.0.0        py310ha75aee5_0          conda-forge
+  wayland                    1.23.1        h3e06ad9_1               conda-forge
+  wheel                      0.45.1        pyhd8ed1ab_1             conda-forge
+  xcb-util                   0.4.1         hb711507_2               conda-forge
+  xcb-util-cursor            0.1.5         hb9d3cd8_0               conda-forge
+  xcb-util-image             0.4.0         hb711507_2               conda-forge
+  xcb-util-keysyms           0.4.1         hb711507_0               conda-forge
+  xcb-util-renderutil        0.3.10        hb711507_0               conda-forge
+  xcb-util-wm                0.4.2         hb711507_0               conda-forge
+  xkeyboard-config           2.44          hb9d3cd8_0               conda-forge
+  xorg-libice                1.1.2         hb9d3cd8_0               conda-forge
+  xorg-libsm                 1.2.6         he73a12e_0               conda-forge
+  xorg-libx11                1.8.12        h4f16b4b_0               conda-forge
+  xorg-libxau                1.0.12        hb9d3cd8_0               conda-forge
+  xorg-libxcomposite         0.4.6         hb9d3cd8_2               conda-forge
+  xorg-libxcursor            1.2.3         hb9d3cd8_0               conda-forge
+  xorg-libxdamage            1.1.6         hb9d3cd8_0               conda-forge
+  xorg-libxdmcp              1.1.5         hb9d3cd8_0               conda-forge
+  xorg-libxext               1.3.6         hb9d3cd8_0               conda-forge
+  xorg-libxfixes             6.0.1         hb9d3cd8_0               conda-forge
+  xorg-libxi                 1.8.2         hb9d3cd8_0               conda-forge
+  xorg-libxrandr             1.5.4         hb9d3cd8_0               conda-forge
+  xorg-libxrender            0.9.12        hb9d3cd8_0               conda-forge
+  xorg-libxtst               1.2.5         hb9d3cd8_3               conda-forge
+  xorg-libxxf86vm            1.1.6         hb9d3cd8_0               conda-forge
+  zstd                       1.5.7         hb8e6e7a_2               conda-forge
+PYTHONPATH: /central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/fftisdf-main:/central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/libdmet2-20250207:/central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/fftisdf-for-dmet/src/scripts
+WARNING!
+  Very diffused basis functions are found in the basis set. They may lead to severe
+  linear dependence and numerical instability.  You can set  cell.exp_to_discard=0.1
+  to remove the diffused Gaussians whose exponents are less than 0.1.
+
+#INFO: **** input file is /resnick/groups/changroup/members/syuan/data/beta-eff/CCO/0GPa/test-energy/minimal_basis/UDMET-fc-hf-xmufit/CCO-UDMET.py ****
+#!/usr/bin/env python
+
+"""
+CCO using SC cell. UDMET. 
+"""
+
+use_mpi = False
+if use_mpi:
+    from mpi4pyscf.tools import mpi
+import os, sys
+import time
+import numpy as np
+from pyscf.pbc import gto, scf, df, dft, cc
+from pyscf import lib
+from pyscf.pbc.lib import chkfile
+
+from libdmet.system import lattice
+from libdmet.utils.misc import mdot, max_abs, search_idx1d
+from libdmet.utils.iotools import read_poscar
+import libdmet.utils.logger as log
+from libdmet.basis import trans_1e
+
+from libdmet.lo import iao, make_lo, lowdin
+from libdmet.lo.lowdin import check_orthogonal, check_orthonormal, check_span_same_space
+from libdmet.mean_field import pbc_helper as pbc_hp
+from libdmet.mean_field import mfd, vcor
+from libdmet.solver import scf_solver, cc_solver
+from libdmet.dmet import rdmet, udmet
+
+np.set_printoptions(4, linewidth=1000, suppress=True)
+log.verbose = "DEBUG1"
+lib.logger.TIMER_LEVEL = 5
+
+start = time.time()
+
+cell = read_poscar(fname="./CCO-2x2-frac.vasp")
+cell.basis = {'Cu':'gth-szv-molopt-sr', 'O1': 'gth-szv-molopt-sr',
+              'Ca':'gth-szv-molopt-sr'}
+cell.pseudo = 'gth-pbe'
+# cell.basis = {'Cu1':'cc-pvdz.dat', 'Cu2': 'cc-pvdz.dat', 'O1': 'cc-pvdz.dat',
+#               'Ca':'cc-pvdz.dat'}
+# cell.pseudo = {'Cu1': 'gth-pbe-q19', 'Cu2': 'gth-pbe-q19', 'O1': 'gth-pbe',
+#                'Ca': 'gth-pbe'}
+
+cell.spin = 0
+cell.verbose = 5
+cell.max_memory = 400000
+cell.precision = 1e-14
+cell.build()
+
+kmesh = [2, 2, 2]
+nkpts = np.prod(kmesh)
+ncell = 1
+
+# half-filling 
+x_dop = 0.0
+nelec_dop = np.round(x_dop * 4 * ncell * nkpts).astype(int)
+if nelec_dop > 0:
+    nelec_dop = nelec_dop // 2 * 2
+else:
+    nelec_dop = (nelec_dop + 1) // 2 * 2
+
+doping = nelec_dop / (nkpts * 4 * ncell)
+nelec0 = int(cell.nelectron)
+cell.nelectron = (nelec0 * nkpts - nelec_dop) / nkpts
+
+cell.space_group_symmetry = True
+cell.symmorphic = True
+cell.build(dump_input=False)
+
+print ("doping:             ", doping)
+print ("doping nelec:       ", nelec_dop)
+print ("total electrons:    ", cell.tot_electrons(nkpts))
+print ("nelec per cell:     ", cell.nelectron)
+print ("total spin:         ", cell.spin)
+print ("atom charges:       ", cell.atom_charges())
+print ("atom charges total: ", cell.atom_charges().sum())
+
+kpts_symm = cell.make_kpts(kmesh, with_gamma_point=True, wrap_around=True, 
+                           space_group_symmetry=True, time_reversal_symmetry=True)
+
+Lat = lattice.Lattice(cell, kmesh)
+kpts = Lat.kpts
+nao = Lat.nao
+nkpts = Lat.nkpts
+
+# gdf_fname = '/global/cfs/cdirs/m4010/zhcui/proj/cuprate_doping/pressure/CCO/gth-cc_new_2/ab_0.000_cmem/gdf_ints_CCO_442.h5'
+# gdf_fname = '/central/groups/changroup/scratch/zhcui/cuprate_doping/pressure/CCO/gth-cc_new_2/ab_0.000/gdf_ints_CCO_442.h5'
+gdf_fname = "../gdf_ints_szv.h5"
+gdf = df.GDF(cell, kpts)
+gdf._cderi_to_save = gdf_fname
+gdf.use_mpi = use_mpi
+
+# kmf = scf.KUKS(cell, kpts_symm, exxdiv=None).density_fit()
+# kmf.grids.level = 5
+# kmf.xc = "pbe0"
+kmf = scf.KUHF(cell, kpts, exxdiv=None).density_fit()
+kmf.init_guess_breaksym = False
+# from pyscf.data.nist import HARTREE2EV
+# sigma = 0.2 / HARTREE2EV
+# beta = 1000.0
+# kmf = pbc_hp.smearing_(kmf, sigma=sigma, method="fermi", tol=1e-12)
+kmf.with_df = gdf
+kmf.with_df._cderi = gdf_fname
+kmf.conv_tol = 1e-7
+chk_fname = './CCO_UHF.chk'
+kmf.chkfile = chk_fname
+kmf.diis_space = 15
+kmf.max_cycle = 1
+
+# kmf_no_symm = pbc_hp.kmf_symm_(kmf)
+# dm0 = kmf_no_symm.get_init_guess(key='atom')
+# dm0 = dm0[kpts_symm.ibz2bz]
+# print("dm0.shape", dm0.shape)
+
+# kmf.kernel(dm0=dm0)
+# kmf = pbc_hp.kmf_symm_(kmf)
+# np.save("ovlp_mf.npy", kmf.get_ovlp())
+# np.save("hcore_mf.npy", kmf.get_hcore())
+# assert False
+
+###########################################################################
+scf_path = "../"
+data = chkfile.load(scf_path + "/CCO_UHF.chk", "scf")
+kmf.__dict__.update(data)
+
+kmf = pbc_hp.kmf_symm_(kmf)
+
+kmf = Lat.symmetrize_kmf(kmf)
+ovlp = Lat.symmetrize_lo(np.load(scf_path+"./ovlp.npy"))
+hcore = Lat.symmetrize_lo(np.load(scf_path+"./hcore.npy"))
+rdm1 = np.asarray(kmf.make_rdm1())
+rdm1 = Lat.symmetrize_lo(rdm1)
+
+print("rdm1.shape", rdm1.shape) # (2, 32, 308, 308)
+
+kmf.get_hcore = lambda *args: hcore
+kmf.get_ovlp = lambda *args: ovlp
+
+mo_coeff = np.asarray(kmf.mo_coeff)
+mo_occ = np.asarray(kmf.mo_occ)
+
+# ***********************
+# Construct IAO
+# ***********************
+minao = 'gth-szv-molopt-sr'
+# freeze Ca 3s3p, O1 2s as core orbitals
+core_dic = {"Cu": [], "O1": ["2s"], "Ca": ["3s", "3p"]}
+val_dic = {"Cu": ["4s", "4p", "3d"],
+           "O1": ["2p"],
+           "Ca": ["4s"]}
+C_ao_iao, idx_core, idx_val, idx_virt = \
+        make_lo.get_iao(kmf, minao=minao,
+                        core_dic=core_dic, val_dic=val_dic, 
+                        tol=1e-9, full_return=True)
+ncore = len(idx_core)
+nval = len(idx_val)
+nvirt = len(idx_virt)
+print ("ncore: ", ncore) # 24
+print ("nval: ", nval) # 64
+print ("nvirt: ", nvirt) # 0
+print ("C_ao_iao shape: ", C_ao_iao.shape)
+
+# Prepare  and save integrals
+if os.path.exists("pre_xcore.npy"):
+    dump_res = np.load("pre_xcore.npy", allow_pickle=True)
+    (h0, h0_hf, hcore, hcore_hf, ovlp, 
+    rdm1_core, rdm1_xcore,
+    vj, vk, vxc, exc,
+    C_ao_lo_xcore, idx_val_xcore, idx_virt_xcore, labels_xcore,
+    nelec_xcore) = dump_res
+else: 
+    (h0, h0_hf, hcore, hcore_hf, ovlp, rdm1_core, rdm1_xcore,
+        vj, vk, vxc, exc,
+        C_ao_lo_xcore, idx_val_xcore, idx_virt_xcore, labels_xcore,
+        nelec_xcore) = \
+                udmet.prepare_integral(kmf, C_ao_iao, idx_core, idx_val, idx_virt)
+    # dump
+    dump_res = np.array([h0, h0_hf, hcore, hcore_hf, ovlp, 
+                        rdm1_core, rdm1_xcore,
+                        vj, vk, vxc, exc,
+                        C_ao_lo_xcore, idx_val_xcore, idx_virt_xcore, labels_xcore,
+                        nelec_xcore], dtype=object)
+    np.save('./pre_xcore.npy', dump_res)
+
+# check energy
+print("e_nuc = %s" % kmf.energy_nuc())
+print("h0 = %s" % h0)
+# print("exc = %s" % exc)
+E_ref = kmf.e_tot
+# omega, alpha, hyb = pbc_hp.get_hybrid_param(kmf)
+# print("omega = %s, alpha = %s, hyb = %s" % (omega, alpha, hyb))
+hyb = 1.0
+veff = vj[0] + vj[1] - vk * hyb
+E_test = h0 + np.einsum('skpq, skqp ->', (hcore + veff*0.5), rdm1_xcore).real / nkpts
+print("E_ref = %s" % E_ref)
+print("E_test = %s" % E_test)
+print("diff to E_ref = %s" % (E_test - E_ref))
+
+# ***********************
+# Prepare the indices of fitting orbitals
+# ***********************
+print("idx_val_xcore", idx_val_xcore)
+print("idx_virt_xcore", idx_virt_xcore)
+idx_spec_val = iao.get_idx_each(cell, labels=labels_xcore[idx_val_xcore], kind='atom')
+Cu_idx_val = list(idx_spec_val["Cu"])
+O1_idx_val = idx_spec_val["O1"]
+Cu_O1_idx_val = idx_val_xcore[:len(Cu_idx_val) + len(O1_idx_val)]
+ion_idx_val = idx_val_xcore[len(Cu_idx_val) + len(O1_idx_val):]
+
+# idx_spec_virt = iao.get_idx_each(cell, labels=labels_xcore[idx_virt_xcore], kind='atom')
+# print("len(idx_spec_virt)", len(idx_spec_virt)) # 0
+# ***********************
+# Separate Cu_O1 and Ca
+# ***********************
+NCORE = ncore
+NLO = nval + nvirt
+nlo = NLO
+
+cell_lo = cell.copy()
+cell_lo.nelectron = cell_lo.nelectron - NCORE * 2
+cell_lo.nao_nr = lambda *args: NLO
+cell_lo.build()
+print ("original nelectron (LO)", cell_lo.nelectron)
+
+Lat = lattice.Lattice(cell_lo, kmesh)
+Lat_ion = lattice.Lattice(cell_lo, kmesh)
+
+# SY FIXME: warning: imp_idx is beyond the first cell nlo
+Lat.build(idx_val=Cu_O1_idx_val, idx_virt=[], labels=labels_xcore)
+Lat_ion.build(idx_val=ion_idx_val, idx_virt=[], labels=labels_xcore)
+
+print("Lat.imp_idx", Lat.imp_idx)
+print("Lat_ion.imp_idx", Lat_ion.imp_idx)
+
+Cu_O1_vcor = vcor.UVcor(nao=nlo) # , imp_idx=tband_idx)
+print("Cu_O1_vcor.get().shape", Cu_O1_vcor.get().shape)
+
+# ***********************
+# DMET
+# ***********************
+beta = 1000
+common_kwargs = {'restricted': False, 'ghf': False,
+                 'verbose': cell.verbose, "max_memory": cell.max_memory}
+solver = cc_solver.CCSolver(beta=beta, 
+                            tol=1e-6, tol_normt=1e-4,
+                            level_shift=0.01, 
+                            alpha=1.0,
+                            diis_space=10, 
+                            krylov=True, 
+                            approx_l=False, 
+                            restart_ovlp_tol=0.5, 
+                            restart=True,
+                            use_mpi=use_mpi,
+                            **common_kwargs)
+solver_ion = cc_solver.CCSolver(beta=beta,
+                                tol=1e-6, tol_normt=1e-4,
+                                level_shift=0.01, alpha=1.0, diis_space=10,
+                                krylov=True, approx_l=False, restart=False, use_mpi=False,
+                                **common_kwargs)
+
+solver = scf_solver.SCFSolver(beta=beta, tol=1e-8, **common_kwargs)
+solvers = solver # , solver_ion]
+solver_argss = [["C_lo_eo", ("calc_e_tot", True)]] # ,
+                # ["C_lo_eo", ("calc_e_tot", True)]]
+
+
+mydmet = udmet.UDMET(Lat,
+                     kmf, 
+                     solvers=solvers, 
+                     C_ao_lo=C_ao_lo_xcore, 
+                     vcor=Cu_O1_vcor, 
+                     solver_argss=solver_argss, 
+                     h0=h0, ovlp_ao=ovlp, hcore_ao=hcore, rdm1_ao=rdm1_xcore,
+                     vj_ao=vj, vk_ao=vk, vxc_ao=vxc, nelec=nelec_xcore, 
+                     load_mu_history=True,
+                     rdm1_core_ao=rdm1_core
+                     )
+mydmet.beta = beta
+mydmet.verbose = 5
+mydmet.use_mpi = use_mpi
+
+mydmet.int_bath = True
+mydmet.charge_self_consistency = False
+mydmet.check_rdm1_without_diis = True
+
+mydmet.mu_fit = False
+mydmet.nelec_embs_given = 'val'
+# mydmet.mu_solver_args['init_step'] = 0.02
+# mydmet.mu_solver_args['max_step'] = 1.0
+# mydmet.mu_solver_args['tol'] = 1e-3
+# mydmet.mu_solver_args['nquad_max'] = 2
+
+# fit
+mydmet.fit_vcor_dual = True
+# mydmet.imp_idx = imp_idx_fit
+mydmet.imp_fit = True
+mydmet.fit_method = "BFGS"
+mydmet.ytol = 1e-1
+mydmet.gtol = 1e-1
+mydmet.fit_max_cycle = 300
+mydmet.fit_kwargs = {"max_stepsize": 0.001}
+mydmet.fit_kwargs["bogo_only"] = False
+mydmet.fit_kwargs["test_grad"] = True
+mydmet.fit_kwargs["full_param"] = True
+mydmet.fit_kwargs['fit_nelec_from_rdm1'] = False # SY NOTE: for dual fit
+
+mydmet.find_eff_beta = False
+
+# mydmet.calc_e_tot = False
+mydmet.max_cycle = 1
+mydmet.tol_energy = 1e-5
+mydmet.tol_rdm1 = 1e-4
+
+mydmet.dump_flags()
+
+mydmet.kernel()
+mydmet._finalize()
+
+print("\nE (DMET): %s \n" % (mydmet.e_tot))#INFO: ******************** input file end ********************
+
+
+System: uname_result(system='Linux', node='hpc-81-37.cm.cluster', release='5.14.0-427.13.1.el9_4.x86_64', version='#1 SMP PREEMPT_DYNAMIC Wed Apr 10 10:29:16 EDT 2024', machine='x86_64')  Threads 16
+Python 3.10.17 | packaged by conda-forge | (main, Apr 10 2025, 22:19:12) [GCC 13.3.0]
+numpy 2.2.6  scipy 1.15.2  h5py 3.13.0
+Date: Fri Jul  4 18:32:22 2025
+PySCF version 2.7.0
+PySCF path  /central/groups/changroup/scratch/syuan/miniconda3/envs/pyscf-v2.7.0/lib/python3.10/site-packages/pyscf
+
+[ENV] PYSCF_EXT_PATH /central/groups/changroup/members/syuan/pyscf-forge
+[CONFIG] conf_file None
+[INPUT] verbose = 5
+[INPUT] max_memory = 400000 
+[INPUT] num. atoms = 16
+[INPUT] num. electrons = 132
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = A
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 Cu     1.927800000000   1.927800000000   1.590250000000 AA    3.643014022937   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT]  2 Cu     5.783400000000   5.783400000000   1.590250000000 AA   10.929042068810  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT]  3 Cu     1.927800000000   5.783400000000   1.590250000000 AA    3.643014022937  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT]  4 Cu     5.783400000000   1.927800000000   1.590250000000 AA   10.929042068810   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT]  5 O1     1.927800000000   3.855600000000   1.590250000000 AA    3.643014022937   7.286028045873   3.005136969590 Bohr   0.0
+[INPUT]  6 O1     3.855600000000   5.783400000000   1.590250000000 AA    7.286028045873  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT]  7 O1     5.783400000000   3.855600000000   1.590250000000 AA   10.929042068810   7.286028045873   3.005136969590 Bohr   0.0
+[INPUT]  8 O1     3.855600000000   1.927800000000   1.590250000000 AA    7.286028045873   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT]  9 O1     0.000000000000   1.927800000000   1.590250000000 AA    0.000000000000   3.643014022937   3.005136969590 Bohr   0.0
+[INPUT] 10 O1     1.927800000000   7.711200000000   1.590250000000 AA    3.643014022937  14.572056091746   3.005136969590 Bohr   0.0
+[INPUT] 11 O1     7.711200000000   5.783400000000   1.590250000000 AA   14.572056091746  10.929042068810   3.005136969590 Bohr   0.0
+[INPUT] 12 O1     5.783400000000   0.000000000000   1.590250000000 AA   10.929042068810   0.000000000000   3.005136969590 Bohr   0.0
+[INPUT] 13 Ca     0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT] 14 Ca     3.855600000000   3.855600000000   0.000000000000 AA    7.286028045873   7.286028045873   0.000000000000 Bohr   0.0
+[INPUT] 15 Ca     7.711200000000   3.855600000000   0.000000000000 AA   14.572056091746   7.286028045873   0.000000000000 Bohr   0.0
+[INPUT] 16 Ca     3.855600000000   7.711200000000   0.000000000000 AA    7.286028045873  14.572056091746   0.000000000000 Bohr   0.0
+[INPUT] ---------------- BASIS SET ---------------- 
+[INPUT] l, kappa, [nprim/nctr], expnt,             c_1 c_2 ...
+[INPUT] Cu
+[INPUT] 0    0    [6    /1   ]  5.80405115073     0.02091810039
+                                2.94777759308     -0.106208582202
+                                1.27162120797     0.307397740339
+                                0.51717376786     0.240805274553
+                                0.198006620331    -0.798718095004
+                                0.061684232135    -0.738671023869
+[INPUT] 1    0    [6    /1   ]  5.80405115073     -0.004381592772
+                                2.94777759308     0.017185613995
+                                1.27162120797     -0.089805629814
+                                0.51717376786     0.05441512666
+                                0.198006620331    0.446326740476
+                                0.061684232135    0.468516012555
+[INPUT] 2    0    [6    /1   ]  5.80405115073     0.275442696345
+                                2.94777759308     0.351705110927
+                                1.27162120797     0.33163596964
+                                0.51717376786     0.259386540456
+                                0.198006620331    0.151105835782
+                                0.061684232135    0.030634833418
+[INPUT] O1
+[INPUT] 0    0    [5    /1   ]  10.3892280183     0.1262407229
+                                3.84962107201     0.1399337043
+                                1.38840118874     -0.4343482317
+                                0.496955043655    -0.8527917909
+                                0.16249161504     -0.2423515378
+[INPUT] 1    0    [5    /1   ]  10.3892280183     -0.0613020372
+                                3.84962107201     -0.1900875117
+                                1.38840118874     -0.3777269828
+                                0.496955043655    -0.454266086
+                                0.16249161504     -0.257388983
+[INPUT] Ca
+[INPUT] 0    0    [6    /2   ]  5.28498559656     -0.416182629697 -0.083912217567
+                                4.09175222912     0.887610504052 0.216895453968
+                                1.42952032176     -0.323549926958 -0.096935550443
+                                0.614375507986    -0.908395199325 -0.502206578258
+                                0.242970577562    -0.208971576432 -0.096821746914
+                                0.055000158016    0.039132482825 1.34256376269
+[INPUT] 1    0    [6    /1   ]  5.28498559656     0.064960038145
+                                4.09175222912     0.014546526081
+                                1.42952032176     -0.466720491908
+                                0.614375507986    -0.634030899528
+                                0.242970577562    -0.251681593814
+                                0.055000158016    -3.936848e-06
+
+Ewald components = 64.211945625108, -433.387263042099, 2.72230855539564
+nuclear repulsion = -366.453008861596
+number of shells = 36
+number of NR pGTOs = 472
+number of NR cGTOs = 88
+basis = {'Cu': 'gth-szv-molopt-sr', 'O1': 'gth-szv-molopt-sr', 'Ca': 'gth-szv-molopt-sr'}
+ecp = {}
+CPU time:         1.01
+lattice vectors  a1 [14.572056092, 0.000000000, 0.000000000]
+                 a2 [0.000000000, 14.572056092, 0.000000000]
+                 a3 [0.000000000, 0.000000000, 6.010273939]
+dimension = 3
+low_dim_ft_type = None
+Cell volume = 1276.25
+rcut = 37.25882472805715 (nimgs = [3 3 7])
+lattice sum = 999 cells
+precision = 1e-14
+pseudo = gth-pbe
+ke_cutoff = 1579.760686957895
+    = [263 263 109] mesh (7539421 PWs)
+WARNING!
+  Very diffused basis functions are found in the basis set. They may lead to severe
+  linear dependence and numerical instability.  You can set  cell.exp_to_discard=0.1
+  to remove the diffused Gaussians whose exponents are less than 0.1.
+
+doping:              0.0
+doping nelec:        0
+total electrons:     1056
+nelec per cell:      132.0
+total spin:          0
+atom charges:        [11 11 11 11  6  6  6  6  6  6  6  6 10 10 10 10]
+atom charges total:  132
+time reversal: False
+k-points in IBZ                         weights
+  0:  0.000000,  0.000000,  0.000000    1/8
+  1:  0.000000,  0.000000, -0.500000    1/8
+  2: -0.500000,  0.000000,  0.000000    2/8
+  3: -0.500000,  0.000000, -0.500000    2/8
+  4: -0.500000, -0.500000,  0.000000    1/8
+  5: -0.500000, -0.500000, -0.500000    1/8
+-----------------------------------------------------------
+Impose the reality and time reversal symm of orbitals.
+Maximal difference between k and -k orbitals: 0.00e+00
+Imaginary part of orbitals: 0.00e+00
+-----------------------------------------------------------
+-----------------------------------------------------------
+Impose the reality and time reversal symm of orbitals.
+Maximal difference between k and -k orbitals: 0.00e+00
+Imaginary part of orbitals: 0.00e+00
+-----------------------------------------------------------
+-----------------------------------------------------------
+Impose the reality and time reversal symm of orbitals.
+Maximal difference between k and -k orbitals: 0.00e+00
+Imaginary part of orbitals: 0.00e+00
+-----------------------------------------------------------
+rdm1.shape (2, 8, 88, 88)
+
+------------------------------------------------------------------------------------------------------------------------
+IAO info   ncore                  24       nval                   64       nvirt                  0        nao  88   
+------------------------------------------------------------------------------------------------------------------------
+ element   core shell                      valence shell                   virtual shell                           
+      Cu                                   4s 4p 3d                                                                
+      O1   2s                              2p                                                                      
+      Ca   3s 3p                           4s                                                                      
+------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+IAO core
+-------------------------------------------------------------------------------
+4 O1 2s    
+5 O1 2s    
+6 O1 2s    
+7 O1 2s    
+8 O1 2s    
+9 O1 2s    
+10 O1 2s    
+11 O1 2s    
+12 Ca 3s    
+12 Ca 3px   
+12 Ca 3py   
+12 Ca 3pz   
+13 Ca 3s    
+13 Ca 3px   
+13 Ca 3py   
+13 Ca 3pz   
+14 Ca 3s    
+14 Ca 3px   
+14 Ca 3py   
+14 Ca 3pz   
+15 Ca 3s    
+15 Ca 3px   
+15 Ca 3py   
+15 Ca 3pz   
+-------------------------------------------------------------------------------
+IAO valence
+-------------------------------------------------------------------------------
+0 Cu 4s    
+0 Cu 4px   
+0 Cu 4py   
+0 Cu 4pz   
+0 Cu 3dxy  
+0 Cu 3dyz  
+0 Cu 3dz^2 
+0 Cu 3dxz  
+0 Cu 3dx2-y2
+1 Cu 4s    
+1 Cu 4px   
+1 Cu 4py   
+1 Cu 4pz   
+1 Cu 3dxy  
+1 Cu 3dyz  
+1 Cu 3dz^2 
+1 Cu 3dxz  
+1 Cu 3dx2-y2
+2 Cu 4s    
+2 Cu 4px   
+2 Cu 4py   
+2 Cu 4pz   
+2 Cu 3dxy  
+2 Cu 3dyz  
+2 Cu 3dz^2 
+2 Cu 3dxz  
+2 Cu 3dx2-y2
+3 Cu 4s    
+3 Cu 4px   
+3 Cu 4py   
+3 Cu 4pz   
+3 Cu 3dxy  
+3 Cu 3dyz  
+3 Cu 3dz^2 
+3 Cu 3dxz  
+3 Cu 3dx2-y2
+4 O1 2px   
+4 O1 2py   
+4 O1 2pz   
+5 O1 2px   
+5 O1 2py   
+5 O1 2pz   
+6 O1 2px   
+6 O1 2py   
+6 O1 2pz   
+7 O1 2px   
+7 O1 2py   
+7 O1 2pz   
+8 O1 2px   
+8 O1 2py   
+8 O1 2pz   
+9 O1 2px   
+9 O1 2py   
+9 O1 2pz   
+10 O1 2px   
+10 O1 2py   
+10 O1 2pz   
+11 O1 2px   
+11 O1 2py   
+11 O1 2pz   
+12 Ca 4s    
+13 Ca 4s    
+14 Ca 4s    
+15 Ca 4s    
+IAO core electron number: [    24.00000000,     24.00000000]  reference [24, 24]
+IAO val  electron number: [    42.00000000,     42.00000000]  reference [42, 42]
+ncore:  24
+nval:  64
+nvirt:  0
+C_ao_iao shape:  (2, 8, 88, 88)
+
+udmet: prepare integral:
+Ewald components = 64.211945625108, -433.387263042099, 2.72230855539564
+    CPU time for get_k_kpts     72.10 sec, wall time     10.13 sec
+    CPU time for get_j      4.45 sec, wall time      1.71 sec
+    CPU time for vj and vk     76.56 sec, wall time     11.84 sec
+    CPU time for get_k_kpts     41.12 sec, wall time      8.17 sec
+    CPU time for get_j      4.66 sec, wall time      1.77 sec
+    CPU time for vj and vk     45.77 sec, wall time      9.94 sec
+    CPU time for prepare_integral    122.62 sec, wall time     21.81 sec
+Overwritten attributes  nao_nr  of <class 'pyscf.pbc.gto.cell.Cell'>
+WARNING!
+  Very diffused basis functions are found in the basis set. They may lead to severe
+  linear dependence and numerical instability.  You can set  cell.exp_to_discard=0.1
+  to remove the diffused Gaussians whose exponents are less than 0.1.
+
+e_nuc = -366.4530088615958
+h0 = -387.56251497289355
+E_ref = -449.52057445050343
+E_test = -449.52057445050326
+diff to E_ref = 1.7053025658242404e-13
+idx_val_xcore [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63]
+idx_virt_xcore []
+original nelectron (LO) 84.0
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: lattice build: ncore (0) + nval (60) + nvirt (0) != nlo (64)
+
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: lattice build: ncore (0) + nval (4) + nvirt (0) != nlo (64)
+
+--------------------------------------------------------------------------------
+
+Lat.imp_idx [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59]
+Lat_ion.imp_idx [60 61 62 63]
+Cu_O1_vcor.get().shape (2, 64, 64)
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: nlo 64 != nimp_tot 60 ([60])
+
+--------------------------------------------------------------------------------
+
+loading chemical potential fitting history from mu_history.json
+
+--------------------------------------------------------------------------------
+
+   W    W    AA    RRRRR   N    N  II  N    N   GGGG  
+   W    W   A  A   R    R  NN   N  II  NN   N  G    G 
+   W    W  A    A  R    R  N N  N  II  N N  N  G      
+   W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG 
+   WW  WW  A    A  R   R   N   NN  II  N   NN  G    G 
+   W    W  A    A  R    R  N    N  II  N    N   GGGG  
+
+    WARN: loading chemical potential fitting history fails,
+     file mu_history.json does not exists
+
+--------------------------------------------------------------------------------
+
+
+@---------------------------------------------------------------------------------------------------@
+|****************************************** DMET SETTINGS ******************************************|
+@---------------------------------------------------------------------------------------------------@
+
+nkpts          =               8
+nao            =              88
+nlo            =              64
+nelec per cell = (np.float64(42.0), np.float64(42.0))
+smearing beta  =            1000
+frac occ orbs  =            None
+h0             =      -387.56251
+tol_energy     =           1e-05
+tol_rdm1       =          0.0001
+max_cycle      =               1
+number of impurity problems =     1
+
+@-------------------------------------------------------------------------------@
+|-------------------------------- Impurity     0 -------------------------------|
+@-------------------------------------------------------------------------------@
+
+DMET lattice information:
+
+
+******** <class 'libdmet.system.lattice.Lattice'> ********
+model    = False
+kmesh    = [2, 2, 2]
+nkpts    = 8
+nao      = 64
+nao_latt = 512
+nlo      = 64
+nlo_latt = 512
+nimp     = 60
+imp_idx  = 0-59
+---------------------------------------------------------------------------------
+nval     = 60
+val_idx  = 0-59
+---------------------------------------------------------------------------------
+val idx   label          
+---------------------------------------------------------------------------------
+    0     0 Cu 4s        
+    1     0 Cu 4px       
+    2     0 Cu 4py       
+    3     0 Cu 4pz       
+    4     0 Cu 3dxy      
+    5     0 Cu 3dyz      
+    6     0 Cu 3dz^2     
+    7     0 Cu 3dxz      
+    8     0 Cu 3dx2-y2   
+    9     1 Cu 4s        
+    10    1 Cu 4px       
+    11    1 Cu 4py       
+    12    1 Cu 4pz       
+    13    1 Cu 3dxy      
+    14    1 Cu 3dyz      
+    15    1 Cu 3dz^2     
+    16    1 Cu 3dxz      
+    17    1 Cu 3dx2-y2   
+    18    2 Cu 4s        
+    19    2 Cu 4px       
+    20    2 Cu 4py       
+    21    2 Cu 4pz       
+    22    2 Cu 3dxy      
+    23    2 Cu 3dyz      
+    24    2 Cu 3dz^2     
+    25    2 Cu 3dxz      
+    26    2 Cu 3dx2-y2   
+    27    3 Cu 4s        
+    28    3 Cu 4px       
+    29    3 Cu 4py       
+    30    3 Cu 4pz       
+    31    3 Cu 3dxy      
+    32    3 Cu 3dyz      
+    33    3 Cu 3dz^2     
+    34    3 Cu 3dxz      
+    35    3 Cu 3dx2-y2   
+    36    4 O1 2px       
+    37    4 O1 2py       
+    38    4 O1 2pz       
+    39    5 O1 2px       
+    40    5 O1 2py       
+    41    5 O1 2pz       
+    42    6 O1 2px       
+    43    6 O1 2py       
+    44    6 O1 2pz       
+    45    7 O1 2px       
+    46    7 O1 2py       
+    47    7 O1 2pz       
+    48    8 O1 2px       
+    49    8 O1 2py       
+    50    8 O1 2pz       
+    51    9 O1 2px       
+    52    9 O1 2py       
+    53    9 O1 2pz       
+    54    10 O1 2px      
+    55    10 O1 2py      
+    56    10 O1 2pz      
+    57    11 O1 2px      
+    58    11 O1 2py      
+    59    11 O1 2pz      
+---------------------------------------------------------------------------------
+nvirt    = 0
+virt_idx = 
+---------------------------------------------------------------------------------
+virt idx   label          
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+DMET solver information:
+solver = <libdmet.solver.scf_solver.SCFSolver object at 0x7f8bb86f1ab0>
+---------------------------------------------------------------------------------
+DMET vcor information:
+<class 'libdmet.mean_field.vcor.UVcor'>
+norb = 64 
+idx_range = 0-63 length = 64
+res = False bogo = False bogo_res = False
+[[[0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  ...
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]]
+
+ [[0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  ...
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]]]
+*****************************************************************************************************
+    CPU time for initialize dmet kernel      0.04 sec, wall time      0.01 sec
+
+@---------------------------------------------------------------------------------------------------@
+|***************************************** ITERATION     0 *****************************************|
+@---------------------------------------------------------------------------------------------------@
+
+
+DMET: lattice mean-field problem (F + u):
+nkpts  =          8
+nlo    =         64
+nelec  = (np.float64(42.0), np.float64(42.0))
+beta   =       1000
+nfrac  =       None
+vcor   = 
+[[[0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  ...
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]]
+
+ [[0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  ...
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]
+  [0. 0. 0. ... 0. 0. 0.]]]
+
+e_mf =      -449.52054
+                 alpha            beta
+homo =      0.40877209      0.40877209
+lumo =      0.56857937      0.56857937
+gap  =      0.15980727      0.15980727
+
+ ** Mulliken pop            alpha | beta         magnetism **
+pop of  0 Cu 4s           0.20463 | 0.23063       -0.02600
+pop of  0 Cu 4px          0.11208 | 0.13360       -0.02152
+pop of  0 Cu 4py          0.11208 | 0.13360       -0.02152
+pop of  0 Cu 4pz          0.12047 | 0.12283       -0.00236
+pop of  0 Cu 3dxy         0.99988 | 0.99987        0.00001
+pop of  0 Cu 3dyz         0.99921 | 0.99909        0.00012
+pop of  0 Cu 3dz^2        0.95829 | 0.95575        0.00254
+pop of  0 Cu 3dxz         0.99921 | 0.99909        0.00012
+pop of  0 Cu 3dx2-y2      0.97574 | 0.17703        0.79872
+pop of  1 Cu 4s           0.20463 | 0.23063       -0.02600
+pop of  1 Cu 4px          0.11208 | 0.13360       -0.02152
+pop of  1 Cu 4py          0.11208 | 0.13360       -0.02152
+pop of  1 Cu 4pz          0.12047 | 0.12283       -0.00236
+pop of  1 Cu 3dxy         0.99988 | 0.99987        0.00001
+pop of  1 Cu 3dyz         0.99921 | 0.99909        0.00012
+pop of  1 Cu 3dz^2        0.95829 | 0.95575        0.00254
+pop of  1 Cu 3dxz         0.99921 | 0.99909        0.00012
+pop of  1 Cu 3dx2-y2      0.97574 | 0.17703        0.79872
+pop of  2 Cu 4s           0.23063 | 0.20463        0.02600
+pop of  2 Cu 4px          0.13360 | 0.11208        0.02152
+pop of  2 Cu 4py          0.13360 | 0.11208        0.02152
+pop of  2 Cu 4pz          0.12283 | 0.12047        0.00236
+pop of  2 Cu 3dxy         0.99987 | 0.99988       -0.00001
+pop of  2 Cu 3dyz         0.99909 | 0.99921       -0.00012
+pop of  2 Cu 3dz^2        0.95575 | 0.95829       -0.00254
+pop of  2 Cu 3dxz         0.99909 | 0.99921       -0.00012
+pop of  2 Cu 3dx2-y2      0.17703 | 0.97574       -0.79872
+pop of  3 Cu 4s           0.23063 | 0.20463        0.02600
+pop of  3 Cu 4px          0.13360 | 0.11208        0.02152
+pop of  3 Cu 4py          0.13360 | 0.11208        0.02152
+pop of  3 Cu 4pz          0.12283 | 0.12047        0.00236
+pop of  3 Cu 3dxy         0.99987 | 0.99988       -0.00001
+pop of  3 Cu 3dyz         0.99909 | 0.99921       -0.00012
+pop of  3 Cu 3dz^2        0.95575 | 0.95829       -0.00254
+pop of  3 Cu 3dxz         0.99909 | 0.99921       -0.00012
+pop of  3 Cu 3dx2-y2      0.17703 | 0.97574       -0.79872
+pop of  4 O1 2px          0.97105 | 0.97105        0.00000
+pop of  4 O1 2py          0.75501 | 0.75501       -0.00000
+pop of  4 O1 2pz          0.91130 | 0.91130       -0.00000
+pop of  5 O1 2px          0.75501 | 0.75501       -0.00000
+pop of  5 O1 2py          0.97105 | 0.97105       -0.00000
+pop of  5 O1 2pz          0.91130 | 0.91130       -0.00000
+pop of  6 O1 2px          0.97105 | 0.97105       -0.00000
+pop of  6 O1 2py          0.75501 | 0.75501        0.00000
+pop of  6 O1 2pz          0.91130 | 0.91130        0.00000
+pop of  7 O1 2px          0.75501 | 0.75501       -0.00000
+pop of  7 O1 2py          0.97105 | 0.97105        0.00000
+pop of  7 O1 2pz          0.91130 | 0.91130        0.00000
+pop of  8 O1 2px          0.75501 | 0.75501        0.00000
+pop of  8 O1 2py          0.97105 | 0.97105        0.00000
+pop of  8 O1 2pz          0.91130 | 0.91130        0.00000
+pop of  9 O1 2px          0.97105 | 0.97105       -0.00000
+pop of  9 O1 2py          0.75501 | 0.75501       -0.00000
+pop of  9 O1 2pz          0.91130 | 0.91130       -0.00000
+pop of  10 O1 2px         0.75501 | 0.75501       -0.00000
+pop of  10 O1 2py         0.97105 | 0.97105       -0.00000
+pop of  10 O1 2pz         0.91130 | 0.91130       -0.00000
+pop of  11 O1 2px         0.97105 | 0.97105        0.00000
+pop of  11 O1 2py         0.75501 | 0.75501       -0.00000
+pop of  11 O1 2pz         0.91130 | 0.91130        0.00000
+pop of  12 Ca 4s          0.10874 | 0.10874        0.00000
+pop of  13 Ca 4s          0.10874 | 0.10874       -0.00000
+pop of  14 Ca 4s          0.10874 | 0.10874       -0.00000
+pop of  15 Ca 4s          0.10874 | 0.10874        0.00000
+In total                 42.00000 | 42.00000       0.00000
+ ** Mulliken atomic charges    ( Nelec_alpha | Nelec_beta )    magnetism **
+charge of    0Cu =      0.76695  (     5.48158      4.75147 )      0.73011
+charge of    1Cu =      0.76695  (     5.48158      4.75147 )      0.73011
+charge of    2Cu =      0.76695  (     4.75147      5.48158 )     -0.73011
+charge of    3Cu =      0.76695  (     4.75147      5.48158 )     -0.73011
+charge of    4O1 =      0.72527  (     2.63737      2.63737 )     -0.00000
+charge of    5O1 =      0.72527  (     2.63737      2.63737 )     -0.00000
+charge of    6O1 =      0.72527  (     2.63737      2.63737 )      0.00000
+charge of    7O1 =      0.72527  (     2.63737      2.63737 )     -0.00000
+charge of    8O1 =      0.72527  (     2.63737      2.63737 )      0.00000
+charge of    9O1 =      0.72527  (     2.63737      2.63737 )     -0.00000
+charge of   10O1 =      0.72527  (     2.63737      2.63737 )     -0.00000
+charge of   11O1 =      0.72527  (     2.63737      2.63737 )      0.00000
+charge of   12Ca =      9.78252  (     0.10874      0.10874 )      0.00000
+charge of   13Ca =      9.78252  (     0.10874      0.10874 )     -0.00000
+charge of   14Ca =      9.78252  (     0.10874      0.10874 )     -0.00000
+charge of   15Ca =      9.78252  (     0.10874      0.10874 )      0.00000
+
+@-------------------------------------------------------------------------------@
+|---------------------- Iteration     0     Impurity     0 ---------------------|
+@-------------------------------------------------------------------------------@
+
+
+DMET: unrestricted bath: spin alpha
+
+DMET: bath construction using SVD:
+imp_idx for bath : 0-59            [val  : 0-59] 
+env_idx for bath : 60-511          [virt : ] 
+Singular values:
+[0.3643 0.3633 0.3629 0.3626 0.2973 0.2971 0.2969 0.2956 0.2834 0.2534 0.25   0.2483 0.2478 0.2346 0.2112 0.205  0.2029 0.1936 0.1809 0.1804 0.1723 0.1509 0.1391 0.1381 0.1105 0.1069 0.1043 0.1024 0.0971 0.0947 0.0906 0.0894 0.082  0.0714 0.0694 0.0591 0.0569 0.0535 0.0519 0.0486 0.0473 0.0403 0.0401 0.0373 0.0303 0.03   0.0271 0.0263 0.0249 0.0233 0.0206 0.0199 0.0196 0.0185 0.0176 0.0114 0.0069 0.0066 0.0061 0.0058]
+Singular values discarded (tol 0):
+[]
+Zero singular values number: 0
+nimp  =    60
+nbath =    60
+neo   =   120
+
+DMET: unrestricted bath: spin beta
+
+DMET: bath construction using SVD:
+imp_idx for bath : 0-59            [val  : 0-59] 
+env_idx for bath : 60-511          [virt : ] 
+Singular values:
+[0.3643 0.3633 0.3629 0.3626 0.2973 0.2971 0.2969 0.2956 0.2834 0.2534 0.25   0.2483 0.2478 0.2346 0.2112 0.205  0.2029 0.1936 0.1809 0.1804 0.1723 0.1509 0.1391 0.1381 0.1105 0.1069 0.1043 0.1024 0.0971 0.0947 0.0906 0.0894 0.082  0.0714 0.0694 0.0591 0.0569 0.0535 0.0519 0.0486 0.0473 0.0403 0.0401 0.0373 0.0303 0.03   0.0271 0.0263 0.0249 0.0233 0.0206 0.0199 0.0196 0.0185 0.0176 0.0114 0.0069 0.0066 0.0061 0.0058]
+Singular values discarded (tol 0):
+[]
+Zero singular values number: 0
+nimp  =    60
+nbath =    60
+neo   =   120
+
+DMET: construct embedding Hamiltonian:
+Get ERI from Lpq in AO
+ERI contraction for kL:     1 / 8     
+ERI contraction for kL:     2 / 8     
+ERI contraction for kL:     3 / 8     
+ERI contraction for kL:     4 / 8     
+ERI contraction for kL:     5 / 8     
+ERI contraction for kL:     6 / 8     
+ERI contraction for kL:     7 / 8     
+ERI contraction for kL:     8 / 8     
+h2 memory allocated size = 1 GB
+Get h1_emb: interacting bath, dft = False
+h0           =               0
+h1_emb shape =   (2, 120, 120)
+h2_emb shape = (3, 7260, 7260)
+Using given nelec and spin for embedding problem...
+    0 th embedding problem nelec = 120, spin = 0
+    CPU time for construct ham_emb 0    187.04 sec, wall time     19.79 sec
+Traceback (most recent call last):
+  File "/resnick/groups/changroup/members/syuan/data/beta-eff/CCO/0GPa/test-energy/minimal_basis/UDMET-fc-hf-xmufit/CCO-UDMET.py", line 317, in <module>
+    mydmet.kernel()
+  File "/central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/libdmet2-20250207/libdmet/dmet/rdmet.py", line 169, in kernel
+    mydmet.mu_solver(mydmet, **mydmet.mu_solver_args)
+  File "/central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/libdmet2-20250207/libdmet/dmet/mu_fit.py", line 72, in __call__
+    return self.kernel_fit_spin(mydmet, nelec_target=nelec_target,
+  File "/central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/libdmet2-20250207/libdmet/dmet/mu_fit.py", line 280, in kernel_fit_spin
+    C_lo_eos_old, ham_embs_old = solver_run(dmu=np.zeros(2))
+  File "/central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/libdmet2-20250207/libdmet/dmet/mu_fit.py", line 240, in solver_run
+    mydmet.solve_ham_emb_all(mu=mu_new, C_lo_eos_given=C_lo_eos,
+  File "/central/groups/changroup/members/syuan/20240529-test-libdmet2/202502_beta_eff/libdmet2-20250207/libdmet/dmet/rdmet.py", line 429, in solve_ham_emb_all
+    rdm1_emb_x, e_emb_x = solver_x.run(ham_emb, nelec=nelec_embs[x],
+TypeError: SCFSolver.run() got an unexpected keyword argument 'calc_e_tot'
+srun: error: hpc-81-37: task 0: Exited with exit code 1
+finished
